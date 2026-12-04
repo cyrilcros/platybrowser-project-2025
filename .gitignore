@@ -27,6 +27,9 @@ test_random_kimberly/
 # analysis plots
 tmp_plots/
 
+# submitted manuscript — kept locally, not part of the resource
+manuscript*.pdf
+
 .superpowers/
 
 # git worktrees
