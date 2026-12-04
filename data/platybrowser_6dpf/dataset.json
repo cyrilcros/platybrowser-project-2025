@@ -28834,7 +28834,7 @@
         }
       ]
     },
-    "mpgzST (nocladesub1)": {
+    "mpgzST nocladesub1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28846,12 +28846,12 @@
               0.0,
               1000.0
             ],
-            "name": "mpgzST (nocladesub1)"
+            "name": "mpgzST nocladesub1"
           }
         }
       ]
     },
-    "lowfg-EPI (nocladesub2)": {
+    "lowfg-EPI nocladesub2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28863,12 +28863,12 @@
               0.0,
               1000.0
             ],
-            "name": "lowfg-EPI (nocladesub2)"
+            "name": "lowfg-EPI nocladesub2"
           }
         }
       ]
     },
-    "prog (nocladesub3)": {
+    "prog nocladesub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28880,12 +28880,12 @@
               0.0,
               1000.0
             ],
-            "name": "prog (nocladesub3)"
+            "name": "prog nocladesub3"
           }
         }
       ]
     },
-    "progEPI 1 (nocladesub4)": {
+    "progEPI 1 nocladesub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28897,12 +28897,12 @@
               0.0,
               1000.0
             ],
-            "name": "progEPI 1 (nocladesub4)"
+            "name": "progEPI 1 nocladesub4"
           }
         }
       ]
     },
-    "ae-rPRC (nocladesub7)": {
+    "ae-rPRC nocladesub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28914,12 +28914,12 @@
               0.0,
               1000.0
             ],
-            "name": "ae-rPRC (nocladesub7)"
+            "name": "ae-rPRC nocladesub7"
           }
         }
       ]
     },
-    "progEPI 2 (nocladesub8)": {
+    "progEPI 2 nocladesub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28931,12 +28931,12 @@
               0.0,
               1000.0
             ],
-            "name": "progEPI 2 (nocladesub8)"
+            "name": "progEPI 2 nocladesub8"
           }
         }
       ]
     },
-    "meprCOE (nocladesub9)": {
+    "meprCOE nocladesub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28948,12 +28948,12 @@
               0.0,
               1000.0
             ],
-            "name": "meprCOE (nocladesub9)"
+            "name": "meprCOE nocladesub9"
           }
         }
       ]
     },
-    "upfg-EPI (nocladesub10)": {
+    "upfg-EPI nocladesub10": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28965,12 +28965,12 @@
               0.0,
               1000.0
             ],
-            "name": "upfg-EPI (nocladesub10)"
+            "name": "upfg-EPI nocladesub10"
           }
         }
       ]
     },
-    "gnat (nocladesub11)": {
+    "gnat nocladesub11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28982,12 +28982,12 @@
               0.0,
               1000.0
             ],
-            "name": "gnat (nocladesub11)"
+            "name": "gnat nocladesub11"
           }
         }
       ]
     },
-    "fg-EPI 2 (nocladesub12)": {
+    "fg-EPI 2 nocladesub12": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28999,12 +28999,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-EPI 2 (nocladesub12)"
+            "name": "fg-EPI 2 nocladesub12"
           }
         }
       ]
     },
-    "mucpfEP (nocladesub15)": {
+    "mucpfEP nocladesub15": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29016,12 +29016,12 @@
               0.0,
               1000.0
             ],
-            "name": "mucpfEP (nocladesub15)"
+            "name": "mucpfEP nocladesub15"
           }
         }
       ]
     },
-    "eensN 1 (nocladesub16)": {
+    "eensN 1 nocladesub16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29033,12 +29033,12 @@
               0.0,
               1000.0
             ],
-            "name": "eensN 1 (nocladesub16)"
+            "name": "eensN 1 nocladesub16"
           }
         }
       ]
     },
-    "PC (nocladesub18)": {
+    "PC nocladesub18": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29050,12 +29050,12 @@
               0.0,
               1000.0
             ],
-            "name": "PC (nocladesub18)"
+            "name": "PC nocladesub18"
           }
         }
       ]
     },
-    "MBprog-spolym (nocladesub19)": {
+    "MBprog-spolym nocladesub19": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29067,12 +29067,12 @@
               0.0,
               1000.0
             ],
-            "name": "MBprog-spolym (nocladesub19)"
+            "name": "MBprog-spolym nocladesub19"
           }
         }
       ]
     },
-    "m-EPI (nocladesub20)": {
+    "m-EPI nocladesub20": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29084,12 +29084,12 @@
               0.0,
               1000.0
             ],
-            "name": "m-EPI (nocladesub20)"
+            "name": "m-EPI nocladesub20"
           }
         }
       ]
     },
-    "eensN 2 (nocladesub21)": {
+    "eensN 2 nocladesub21": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29101,12 +29101,12 @@
               0.0,
               1000.0
             ],
-            "name": "eensN 2 (nocladesub21)"
+            "name": "eensN 2 nocladesub21"
           }
         }
       ]
     },
-    "fgmg-sphENT (nocladesub22)": {
+    "fgmg-sphENT nocladesub22": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29118,12 +29118,12 @@
               0.0,
               1000.0
             ],
-            "name": "fgmg-sphENT (nocladesub22)"
+            "name": "fgmg-sphENT nocladesub22"
           }
         }
       ]
     },
-    "chaeb (nocladesub24)": {
+    "chaeb nocladesub24": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29135,12 +29135,12 @@
               0.0,
               1000.0
             ],
-            "name": "chaeb (nocladesub24)"
+            "name": "chaeb nocladesub24"
           }
         }
       ]
     },
-    "chaes (nocladesub25)": {
+    "chaes nocladesub25": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29152,12 +29152,12 @@
               0.0,
               1000.0
             ],
-            "name": "chaes (nocladesub25)"
+            "name": "chaes nocladesub25"
           }
         }
       ]
     },
-    "fg-EPI 3 (nocladesub26)": {
+    "fg-EPI 3 nocladesub26": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29169,12 +29169,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-EPI 3 (nocladesub26)"
+            "name": "fg-EPI 3 nocladesub26"
           }
         }
       ]
     },
-    "crdNEPH (nocladesub29)": {
+    "crdNEPH nocladesub29": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29186,12 +29186,12 @@
               0.0,
               1000.0
             ],
-            "name": "crdNEPH (nocladesub29)"
+            "name": "crdNEPH nocladesub29"
           }
         }
       ]
     },
-    "eensN 3 (nocladesub30)": {
+    "eensN 3 nocladesub30": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29203,12 +29203,12 @@
               0.0,
               1000.0
             ],
-            "name": "eensN 3 (nocladesub30)"
+            "name": "eensN 3 nocladesub30"
           }
         }
       ]
     },
-    "eensN 4 (nocladesub32)": {
+    "eensN 4 nocladesub32": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29220,12 +29220,12 @@
               0.0,
               1000.0
             ],
-            "name": "eensN 4 (nocladesub32)"
+            "name": "eensN 4 nocladesub32"
           }
         }
       ]
     },
-    "fgmg-sphEPI (nocladesub33)": {
+    "fgmg-sphEPI nocladesub33": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29237,12 +29237,12 @@
               0.0,
               1000.0
             ],
-            "name": "fgmg-sphEPI (nocladesub33)"
+            "name": "fgmg-sphEPI nocladesub33"
           }
         }
       ]
     },
-    "glymfEP (nocladesub35)": {
+    "glymfEP nocladesub35": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -29254,7 +29254,7 @@
               0.0,
               1000.0
             ],
-            "name": "glymfEP (nocladesub35)"
+            "name": "glymfEP nocladesub35"
           }
         }
       ]
