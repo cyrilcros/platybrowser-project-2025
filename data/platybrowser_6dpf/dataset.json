@@ -24601,7 +24601,7 @@
         }
       ]
     },
-    "ENT_1-2 (clade1sub2)": {
+    "ENT_1-2 clade1sub2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24613,12 +24613,12 @@
               0.0,
               1000.0
             ],
-            "name": "ENT_1-2 (clade1sub2)"
+            "name": "ENT_1-2 clade1sub2"
           }
         }
       ]
     },
-    "ENT_1-3 (clade1sub3)": {
+    "ENT_1-3 clade1sub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24630,12 +24630,12 @@
               0.0,
               1000.0
             ],
-            "name": "ENT_1-3 (clade1sub3)"
+            "name": "ENT_1-3 clade1sub3"
           }
         }
       ]
     },
-    "digsENT (clade1sub4)": {
+    "digsENT clade1sub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24647,12 +24647,12 @@
               0.0,
               1000.0
             ],
-            "name": "digsENT (clade1sub4)"
+            "name": "digsENT clade1sub4"
           }
         }
       ]
     },
-    "hg-ENT (clade1sub7)": {
+    "hg-ENT clade1sub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24664,12 +24664,12 @@
               0.0,
               1000.0
             ],
-            "name": "hg-ENT (clade1sub7)"
+            "name": "hg-ENT clade1sub7"
           }
         }
       ]
     },
-    "ENT_1-11 (clade1sub11)": {
+    "ENT_1-11 clade1sub11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24681,12 +24681,12 @@
               0.0,
               1000.0
             ],
-            "name": "ENT_1-11 (clade1sub11)"
+            "name": "ENT_1-11 clade1sub11"
           }
         }
       ]
     },
-    "lipabsmENT (clade1sub12)": {
+    "lipabsmENT clade1sub12": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24698,12 +24698,12 @@
               0.0,
               1000.0
             ],
-            "name": "lipabsmENT (clade1sub12)"
+            "name": "lipabsmENT clade1sub12"
           }
         }
       ]
     },
-    "smENT 1 (clade1sub13)": {
+    "smENT 1 clade1sub13": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24715,12 +24715,12 @@
               0.0,
               1000.0
             ],
-            "name": "smENT 1 (clade1sub13)"
+            "name": "smENT 1 clade1sub13"
           }
         }
       ]
     },
-    "tdigbbENT (clade1sub14)": {
+    "tdigbbENT clade1sub14": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24732,12 +24732,12 @@
               0.0,
               1000.0
             ],
-            "name": "tdigbbENT (clade1sub14)"
+            "name": "tdigbbENT clade1sub14"
           }
         }
       ]
     },
-    "ENT_1-16 (clade1sub16)": {
+    "ENT_1-16 clade1sub16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24749,12 +24749,12 @@
               0.0,
               1000.0
             ],
-            "name": "ENT_1-16 (clade1sub16)"
+            "name": "ENT_1-16 clade1sub16"
           }
         }
       ]
     },
-    "smENT 2 (clade1sub17)": {
+    "smENT 2 clade1sub17": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24766,12 +24766,12 @@
               0.0,
               1000.0
             ],
-            "name": "smENT 2 (clade1sub17)"
+            "name": "smENT 2 clade1sub17"
           }
         }
       ]
     },
-    "smENT 3 (clade1sub18)": {
+    "smENT 3 clade1sub18": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24783,12 +24783,12 @@
               0.0,
               1000.0
             ],
-            "name": "smENT 3 (clade1sub18)"
+            "name": "smENT 3 clade1sub18"
           }
         }
       ]
     },
-    "eexcarbENT (clade1sub19)": {
+    "eexcarbENT clade1sub19": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24800,12 +24800,12 @@
               0.0,
               1000.0
             ],
-            "name": "eexcarbENT (clade1sub19)"
+            "name": "eexcarbENT clade1sub19"
           }
         }
       ]
     },
-    "GLI_2-2 (clade2sub2)": {
+    "GLI_2-2 clade2sub2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24817,12 +24817,12 @@
               0.0,
               1000.0
             ],
-            "name": "GLI_2-2 (clade2sub2)"
+            "name": "GLI_2-2 clade2sub2"
           }
         }
       ]
     },
-    "psypaxGLI (clade2sub3)": {
+    "psypaxGLI clade2sub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24834,12 +24834,12 @@
               0.0,
               1000.0
             ],
-            "name": "psypaxGLI (clade2sub3)"
+            "name": "psypaxGLI clade2sub3"
           }
         }
       ]
     },
-    "GLI_2-6 (clade2sub6)": {
+    "GLI_2-6 clade2sub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24851,12 +24851,12 @@
               0.0,
               1000.0
             ],
-            "name": "GLI_2-6 (clade2sub6)"
+            "name": "GLI_2-6 clade2sub6"
           }
         }
       ]
     },
-    "renimGLI (clade2sub7)": {
+    "renimGLI clade2sub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24868,12 +24868,12 @@
               0.0,
               1000.0
             ],
-            "name": "renimGLI (clade2sub7)"
+            "name": "renimGLI clade2sub7"
           }
         }
       ]
     },
-    "GLI_2-8 (clade2sub8)": {
+    "GLI_2-8 clade2sub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24885,12 +24885,12 @@
               0.0,
               1000.0
             ],
-            "name": "GLI_2-8 (clade2sub8)"
+            "name": "GLI_2-8 clade2sub8"
           }
         }
       ]
     },
-    "GLI_2-9 (clade2sub9)": {
+    "GLI_2-9 clade2sub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24902,12 +24902,12 @@
               0.0,
               1000.0
             ],
-            "name": "GLI_2-9 (clade2sub9)"
+            "name": "GLI_2-9 clade2sub9"
           }
         }
       ]
     },
-    "escaINIM (clade2sub10)": {
+    "escaINIM clade2sub10": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24919,12 +24919,12 @@
               0.0,
               1000.0
             ],
-            "name": "escaINIM (clade2sub10)"
+            "name": "escaINIM clade2sub10"
           }
         }
       ]
     },
-    "GLI_2-12 (clade2sub12)": {
+    "GLI_2-12 clade2sub12": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24936,12 +24936,12 @@
               0.0,
               1000.0
             ],
-            "name": "GLI_2-12 (clade2sub12)"
+            "name": "GLI_2-12 clade2sub12"
           }
         }
       ]
     },
-    "MYO_3'1-6 (clade3.1sub6)": {
+    "MYO_3'1-6 clade3.1sub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24953,12 +24953,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-6 (clade3.1sub6)"
+            "name": "MYO_3'1-6 clade3.1sub6"
           }
         }
       ]
     },
-    "tr-longMYO (clade3.1sub7-16)": {
+    "tr-longMYO clade3.1sub7-16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24970,12 +24970,12 @@
               0.0,
               1000.0
             ],
-            "name": "tr-longMYO (clade3.1sub7-16)"
+            "name": "tr-longMYO clade3.1sub7-16"
           }
         }
       ]
     },
-    "fg-longMYO (clade3.1sub11)": {
+    "fg-longMYO clade3.1sub11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24987,12 +24987,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-longMYO (clade3.1sub11)"
+            "name": "fg-longMYO clade3.1sub11"
           }
         }
       ]
     },
-    "fg-lringphMYO 1 (clade3.1sub14)": {
+    "fg-lringphMYO 1 clade3.1sub14": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25004,12 +25004,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-lringphMYO 1 (clade3.1sub14)"
+            "name": "fg-lringphMYO 1 clade3.1sub14"
           }
         }
       ]
     },
-    "hg-ringMYO (clade3.1sub18)": {
+    "hg-ringMYO clade3.1sub18": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25021,12 +25021,12 @@
               0.0,
               1000.0
             ],
-            "name": "hg-ringMYO (clade3.1sub18)"
+            "name": "hg-ringMYO clade3.1sub18"
           }
         }
       ]
     },
-    "fg-mringMYO (clade3.1sub23)": {
+    "fg-mringMYO clade3.1sub23": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25038,12 +25038,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-mringMYO (clade3.1sub23)"
+            "name": "fg-mringMYO clade3.1sub23"
           }
         }
       ]
     },
-    "MYO_3'1-24 (clade3.1sub24)": {
+    "MYO_3'1-24 clade3.1sub24": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25055,12 +25055,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-24 (clade3.1sub24)"
+            "name": "MYO_3'1-24 clade3.1sub24"
           }
         }
       ]
     },
-    "MYO_3'1-27 (clade3.1sub27)": {
+    "MYO_3'1-27 clade3.1sub27": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25072,12 +25072,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-27 (clade3.1sub27)"
+            "name": "MYO_3'1-27 clade3.1sub27"
           }
         }
       ]
     },
-    "MYO_3'1-32 (clade3.1sub32)": {
+    "MYO_3'1-32 clade3.1sub32": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25089,12 +25089,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-32 (clade3.1sub32)"
+            "name": "MYO_3'1-32 clade3.1sub32"
           }
         }
       ]
     },
-    "MYO_3'1-34 (clade3.1sub34)": {
+    "MYO_3'1-34 clade3.1sub34": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25106,12 +25106,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-34 (clade3.1sub34)"
+            "name": "MYO_3'1-34 clade3.1sub34"
           }
         }
       ]
     },
-    "MYO_3'1-38 (clade3.1sub38)": {
+    "MYO_3'1-38 clade3.1sub38": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25123,12 +25123,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-38 (clade3.1sub38)"
+            "name": "MYO_3'1-38 clade3.1sub38"
           }
         }
       ]
     },
-    "fg-lringphMYO 2 (clade3.1sub41)": {
+    "fg-lringphMYO 2 clade3.1sub41": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25140,12 +25140,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-lringphMYO 2 (clade3.1sub41)"
+            "name": "fg-lringphMYO 2 clade3.1sub41"
           }
         }
       ]
     },
-    "MYO_3'1-42 (clade3.1sub42)": {
+    "MYO_3'1-42 clade3.1sub42": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25157,12 +25157,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-42 (clade3.1sub42)"
+            "name": "MYO_3'1-42 clade3.1sub42"
           }
         }
       ]
     },
-    "fg-dvringphMYO (clade3.1sub44)": {
+    "fg-dvringphMYO clade3.1sub44": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25174,12 +25174,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-dvringphMYO (clade3.1sub44)"
+            "name": "fg-dvringphMYO clade3.1sub44"
           }
         }
       ]
     },
-    "MYO_3'1-45 (clade3.1sub45)": {
+    "MYO_3'1-45 clade3.1sub45": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25191,12 +25191,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-45 (clade3.1sub45)"
+            "name": "MYO_3'1-45 clade3.1sub45"
           }
         }
       ]
     },
-    "MYO_3'1-46 (clade3.1sub46)": {
+    "MYO_3'1-46 clade3.1sub46": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25208,12 +25208,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-46 (clade3.1sub46)"
+            "name": "MYO_3'1-46 clade3.1sub46"
           }
         }
       ]
     },
-    "MYO_3'1-47 (clade3.1sub47)": {
+    "MYO_3'1-47 clade3.1sub47": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25225,12 +25225,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-47 (clade3.1sub47)"
+            "name": "MYO_3'1-47 clade3.1sub47"
           }
         }
       ]
     },
-    "MYO_3'1-48 (clade3.1sub48)": {
+    "MYO_3'1-48 clade3.1sub48": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25242,12 +25242,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-48 (clade3.1sub48)"
+            "name": "MYO_3'1-48 clade3.1sub48"
           }
         }
       ]
     },
-    "MYO_3'1-49 (clade3.1sub49)": {
+    "MYO_3'1-49 clade3.1sub49": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25259,12 +25259,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-49 (clade3.1sub49)"
+            "name": "MYO_3'1-49 clade3.1sub49"
           }
         }
       ]
     },
-    "py-circanMYO (clade3.1sub50)": {
+    "py-circanMYO clade3.1sub50": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25276,12 +25276,12 @@
               0.0,
               1000.0
             ],
-            "name": "py-circanMYO (clade3.1sub50)"
+            "name": "py-circanMYO clade3.1sub50"
           }
         }
       ]
     },
-    "MYO_3'1-51 (clade3.1sub51)": {
+    "MYO_3'1-51 clade3.1sub51": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25293,12 +25293,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-51 (clade3.1sub51)"
+            "name": "MYO_3'1-51 clade3.1sub51"
           }
         }
       ]
     },
-    "circorMYO (clade3.1sub52)": {
+    "circorMYO clade3.1sub52": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25310,12 +25310,12 @@
               0.0,
               1000.0
             ],
-            "name": "circorMYO (clade3.1sub52)"
+            "name": "circorMYO clade3.1sub52"
           }
         }
       ]
     },
-    "MYO_3'1-53 (clade3.1sub53)": {
+    "MYO_3'1-53 clade3.1sub53": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25327,12 +25327,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-53 (clade3.1sub53)"
+            "name": "MYO_3'1-53 clade3.1sub53"
           }
         }
       ]
     },
-    "MYO_3'1-54 (clade3.1sub54)": {
+    "MYO_3'1-54 clade3.1sub54": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25344,12 +25344,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-54 (clade3.1sub54)"
+            "name": "MYO_3'1-54 clade3.1sub54"
           }
         }
       ]
     },
-    "MYO_3'1-55 (clade3.1sub55)": {
+    "MYO_3'1-55 clade3.1sub55": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25361,12 +25361,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-55 (clade3.1sub55)"
+            "name": "MYO_3'1-55 clade3.1sub55"
           }
         }
       ]
     },
-    "MYO_3'1-56 (clade3.1sub56)": {
+    "MYO_3'1-56 clade3.1sub56": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25378,12 +25378,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-56 (clade3.1sub56)"
+            "name": "MYO_3'1-56 clade3.1sub56"
           }
         }
       ]
     },
-    "MYO_3'1-57 (clade3.1sub57)": {
+    "MYO_3'1-57 clade3.1sub57": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25395,12 +25395,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-57 (clade3.1sub57)"
+            "name": "MYO_3'1-57 clade3.1sub57"
           }
         }
       ]
     },
-    "MYO_3'1-58 (clade3.1sub58)": {
+    "MYO_3'1-58 clade3.1sub58": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25412,12 +25412,12 @@
               0.0,
               1000.0
             ],
-            "name": "MYO_3'1-58 (clade3.1sub58)"
+            "name": "MYO_3'1-58 clade3.1sub58"
           }
         }
       ]
     },
-    "COE_3'2-6'7 (clade3.2sub6-7)": {
+    "COE_3'2-6'7 clade3.2sub6-7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25429,12 +25429,12 @@
               0.0,
               1000.0
             ],
-            "name": "COE_3'2-6'7 (clade3.2sub6-7)"
+            "name": "COE_3'2-6'7 clade3.2sub6-7"
           }
         }
       ]
     },
-    "entSM-MYO (clade3.2sub13)": {
+    "entSM-MYO clade3.2sub13": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25446,12 +25446,12 @@
               0.0,
               1000.0
             ],
-            "name": "entSM-MYO (clade3.2sub13)"
+            "name": "entSM-MYO clade3.2sub13"
           }
         }
       ]
     },
-    "COE_3'2-14 (clade3.2sub14)": {
+    "COE_3'2-14 clade3.2sub14": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25463,12 +25463,12 @@
               0.0,
               1000.0
             ],
-            "name": "COE_3'2-14 (clade3.2sub14)"
+            "name": "COE_3'2-14 clade3.2sub14"
           }
         }
       ]
     },
-    "axoSM-MYO (clade3.2sub15)": {
+    "axoSM-MYO clade3.2sub15": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25480,12 +25480,12 @@
               0.0,
               1000.0
             ],
-            "name": "axoSM-MYO (clade3.2sub15)"
+            "name": "axoSM-MYO clade3.2sub15"
           }
         }
       ]
     },
-    "COE_3'2-16 (clade3.2sub16)": {
+    "COE_3'2-16 clade3.2sub16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25497,12 +25497,12 @@
               0.0,
               1000.0
             ],
-            "name": "COE_3'2-16 (clade3.2sub16)"
+            "name": "COE_3'2-16 clade3.2sub16"
           }
         }
       ]
     },
-    "imrsCOE (clade3.2sub17)": {
+    "imrsCOE clade3.2sub17": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25514,12 +25514,12 @@
               0.0,
               1000.0
             ],
-            "name": "imrsCOE (clade3.2sub17)"
+            "name": "imrsCOE clade3.2sub17"
           }
         }
       ]
     },
-    "manchCOE (clade3.2sub18)": {
+    "manchCOE clade3.2sub18": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25531,12 +25531,12 @@
               0.0,
               1000.0
             ],
-            "name": "manchCOE (clade3.2sub18)"
+            "name": "manchCOE clade3.2sub18"
           }
         }
       ]
     },
-    "hvSM-MYO (clade3.2sub20)": {
+    "hvSM-MYO clade3.2sub20": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25548,12 +25548,12 @@
               0.0,
               1000.0
             ],
-            "name": "hvSM-MYO (clade3.2sub20)"
+            "name": "hvSM-MYO clade3.2sub20"
           }
         }
       ]
     },
-    "lipstCOE (clade3.2sub22)": {
+    "lipstCOE clade3.2sub22": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25565,12 +25565,12 @@
               0.0,
               1000.0
             ],
-            "name": "lipstCOE (clade3.2sub22)"
+            "name": "lipstCOE clade3.2sub22"
           }
         }
       ]
     },
-    "senMCC (clade4sub3)": {
+    "senMCC clade4sub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25582,12 +25582,12 @@
               0.0,
               1000.0
             ],
-            "name": "senMCC (clade4sub3)"
+            "name": "senMCC clade4sub3"
           }
         }
       ]
     },
-    "secMCC (clade4sub5)": {
+    "secMCC clade4sub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25599,12 +25599,12 @@
               0.0,
               1000.0
             ],
-            "name": "secMCC (clade4sub5)"
+            "name": "secMCC clade4sub5"
           }
         }
       ]
     },
-    "enepST (clade5sub5)": {
+    "enepST clade5sub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25616,12 +25616,12 @@
               0.0,
               1000.0
             ],
-            "name": "enepST (clade5sub5)"
+            "name": "enepST clade5sub5"
           }
         }
       ]
     },
-    "secprimPROG (clade5sub7)": {
+    "secprimPROG clade5sub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25633,12 +25633,12 @@
               0.0,
               1000.0
             ],
-            "name": "secprimPROG (clade5sub7)"
+            "name": "secprimPROG clade5sub7"
           }
         }
       ]
     },
-    "secmatPROG (clade5sub9)": {
+    "secmatPROG clade5sub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25650,12 +25650,12 @@
               0.0,
               1000.0
             ],
-            "name": "secmatPROG (clade5sub9)"
+            "name": "secmatPROG clade5sub9"
           }
         }
       ]
     },
-    "chaePROG (clade5sub12)": {
+    "chaePROG clade5sub12": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25667,12 +25667,12 @@
               0.0,
               1000.0
             ],
-            "name": "chaePROG (clade5sub12)"
+            "name": "chaePROG clade5sub12"
           }
         }
       ]
     },
-    "tustwaGLA (clade5sub13)": {
+    "tustwaGLA clade5sub13": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25684,12 +25684,12 @@
               0.0,
               1000.0
             ],
-            "name": "tustwaGLA (clade5sub13)"
+            "name": "tustwaGLA clade5sub13"
           }
         }
       ]
     },
-    "fg-secPROG (clade5sub16)": {
+    "fg-secPROG clade5sub16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25701,12 +25701,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-secPROG (clade5sub16)"
+            "name": "fg-secPROG clade5sub16"
           }
         }
       ]
     },
-    "EPI_6-7 (clade6sub7)": {
+    "EPI_6-7 clade6sub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25718,12 +25718,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-7 (clade6sub7)"
+            "name": "EPI_6-7 clade6sub7"
           }
         }
       ]
     },
-    "EPI_6-9 (clade6sub9)": {
+    "EPI_6-9 clade6sub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25735,12 +25735,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-9 (clade6sub9)"
+            "name": "EPI_6-9 clade6sub9"
           }
         }
       ]
     },
-    "EPI_6-11 (clade6sub11)": {
+    "EPI_6-11 clade6sub11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25752,12 +25752,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-11 (clade6sub11)"
+            "name": "EPI_6-11 clade6sub11"
           }
         }
       ]
     },
-    "EPI_6-13 (clade6sub13)": {
+    "EPI_6-13 clade6sub13": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25769,12 +25769,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-13 (clade6sub13)"
+            "name": "EPI_6-13 clade6sub13"
           }
         }
       ]
     },
-    "EPI_6-14 (clade6sub14)": {
+    "EPI_6-14 clade6sub14": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25786,12 +25786,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-14 (clade6sub14)"
+            "name": "EPI_6-14 clade6sub14"
           }
         }
       ]
     },
-    "palpalEP (clade6sub15)": {
+    "palpalEP clade6sub15": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25803,12 +25803,12 @@
               0.0,
               1000.0
             ],
-            "name": "palpalEP (clade6sub15)"
+            "name": "palpalEP clade6sub15"
           }
         }
       ]
     },
-    "EPI_6-16 (clade6sub16)": {
+    "EPI_6-16 clade6sub16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25820,12 +25820,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-16 (clade6sub16)"
+            "name": "EPI_6-16 clade6sub16"
           }
         }
       ]
     },
-    "EPI_6-17 (clade6sub17)": {
+    "EPI_6-17 clade6sub17": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25837,12 +25837,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-17 (clade6sub17)"
+            "name": "EPI_6-17 clade6sub17"
           }
         }
       ]
     },
-    "EPI_6-19 (clade6sub19)": {
+    "EPI_6-19 clade6sub19": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25854,12 +25854,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-19 (clade6sub19)"
+            "name": "EPI_6-19 clade6sub19"
           }
         }
       ]
     },
-    "EPI_6-21 (clade6sub21)": {
+    "EPI_6-21 clade6sub21": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25871,12 +25871,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-21 (clade6sub21)"
+            "name": "EPI_6-21 clade6sub21"
           }
         }
       ]
     },
-    "fg-EPI 1 (clade6sub22)": {
+    "fg-EPI 1 clade6sub22": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25888,12 +25888,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-EPI 1 (clade6sub22)"
+            "name": "fg-EPI 1 clade6sub22"
           }
         }
       ]
     },
-    "EPI_6-23 (clade6sub23)": {
+    "EPI_6-23 clade6sub23": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25905,12 +25905,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-23 (clade6sub23)"
+            "name": "EPI_6-23 clade6sub23"
           }
         }
       ]
     },
-    "EPI_6-23 (clade6sub24)": {
+    "EPI_6-23 clade6sub24": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25922,12 +25922,12 @@
               0.0,
               1000.0
             ],
-            "name": "EPI_6-23 (clade6sub24)"
+            "name": "EPI_6-23 clade6sub24"
           }
         }
       ]
     },
-    "aporemEP (clade6sub25)": {
+    "aporemEP clade6sub25": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25939,12 +25939,12 @@
               0.0,
               1000.0
             ],
-            "name": "aporemEP (clade6sub25)"
+            "name": "aporemEP clade6sub25"
           }
         }
       ]
     },
-    "metaEP (clade6sub26)": {
+    "metaEP clade6sub26": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25956,12 +25956,12 @@
               0.0,
               1000.0
             ],
-            "name": "metaEP (clade6sub26)"
+            "name": "metaEP clade6sub26"
           }
         }
       ]
     },
-    "strrEP (clade6sub27)": {
+    "strrEP clade6sub27": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25973,12 +25973,12 @@
               0.0,
               1000.0
             ],
-            "name": "strrEP (clade6sub27)"
+            "name": "strrEP clade6sub27"
           }
         }
       ]
     },
-    "cassEP (clade6sub28)": {
+    "cassEP clade6sub28": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25990,12 +25990,12 @@
               0.0,
               1000.0
             ],
-            "name": "cassEP (clade6sub28)"
+            "name": "cassEP clade6sub28"
           }
         }
       ]
     },
-    "ebsINIM (clade7sub6)": {
+    "ebsINIM clade7sub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26007,12 +26007,12 @@
               0.0,
               1000.0
             ],
-            "name": "ebsINIM (clade7sub6)"
+            "name": "ebsINIM clade7sub6"
           }
         }
       ]
     },
-    "strtrEP (clade7sub7)": {
+    "strtrEP clade7sub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26024,12 +26024,12 @@
               0.0,
               1000.0
             ],
-            "name": "strtrEP (clade7sub7)"
+            "name": "strtrEP clade7sub7"
           }
         }
       ]
     },
-    "sglyrEP (clade7sub8)": {
+    "sglyrEP clade7sub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26041,12 +26041,12 @@
               0.0,
               1000.0
             ],
-            "name": "sglyrEP (clade7sub8)"
+            "name": "sglyrEP clade7sub8"
           }
         }
       ]
     },
-    "macINIM (clade7sub10)": {
+    "macINIM clade7sub10": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26058,12 +26058,12 @@
               0.0,
               1000.0
             ],
-            "name": "macINIM (clade7sub10)"
+            "name": "macINIM clade7sub10"
           }
         }
       ]
     },
-    "d-cPRC (clade8sub60)": {
+    "d-cPRC clade8sub60": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26075,12 +26075,12 @@
               0.0,
               1000.0
             ],
-            "name": "d-cPRC (clade8sub60)"
+            "name": "d-cPRC clade8sub60"
           }
         }
       ]
     },
-    "SNSC 13 (clade8sub63)": {
+    "SNSC 13 clade8sub63": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26092,12 +26092,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 13 (clade8sub63)"
+            "name": "SNSC 13 clade8sub63"
           }
         }
       ]
     },
-    "MBdcvpN 2 (clade9sub4)": {
+    "MBdcvpN 2 clade9sub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26109,12 +26109,12 @@
               0.0,
               1000.0
             ],
-            "name": "MBdcvpN 2 (clade9sub4)"
+            "name": "MBdcvpN 2 clade9sub4"
           }
         }
       ]
     },
-    "compN 7 (clade9sub7)": {
+    "compN 7 clade9sub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26126,12 +26126,12 @@
               0.0,
               1000.0
             ],
-            "name": "compN 7 (clade9sub7)"
+            "name": "compN 7 clade9sub7"
           }
         }
       ]
     },
-    "N_9-8 (clade9sub8)": {
+    "N_9-8 clade9sub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26143,12 +26143,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_9-8 (clade9sub8)"
+            "name": "N_9-8 clade9sub8"
           }
         }
       ]
     },
-    "MBdcvpN 1 (clade9sub10)": {
+    "MBdcvpN 1 clade9sub10": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26160,12 +26160,12 @@
               0.0,
               1000.0
             ],
-            "name": "MBdcvpN 1 (clade9sub10)"
+            "name": "MBdcvpN 1 clade9sub10"
           }
         }
       ]
     },
-    "compN 1 (clade9sub11)": {
+    "compN 1 clade9sub11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26177,12 +26177,12 @@
               0.0,
               1000.0
             ],
-            "name": "compN 1 (clade9sub11)"
+            "name": "compN 1 clade9sub11"
           }
         }
       ]
     },
-    "compN 2 (clade9sub12)": {
+    "compN 2 clade9sub12": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26194,12 +26194,12 @@
               0.0,
               1000.0
             ],
-            "name": "compN 2 (clade9sub12)"
+            "name": "compN 2 clade9sub12"
           }
         }
       ]
     },
-    "compN 3 (clade9sub13)": {
+    "compN 3 clade9sub13": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26211,12 +26211,12 @@
               0.0,
               1000.0
             ],
-            "name": "compN 3 (clade9sub13)"
+            "name": "compN 3 clade9sub13"
           }
         }
       ]
     },
-    "compN 4 (clade9sub14)": {
+    "compN 4 clade9sub14": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26228,12 +26228,12 @@
               0.0,
               1000.0
             ],
-            "name": "compN 4 (clade9sub14)"
+            "name": "compN 4 clade9sub14"
           }
         }
       ]
     },
-    "progPRC (clade9sub15)": {
+    "progPRC clade9sub15": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26245,12 +26245,12 @@
               0.0,
               1000.0
             ],
-            "name": "progPRC (clade9sub15)"
+            "name": "progPRC clade9sub15"
           }
         }
       ]
     },
-    "SNSC 16 (clade9sub16)": {
+    "SNSC 16 clade9sub16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26262,12 +26262,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 16 (clade9sub16)"
+            "name": "SNSC 16 clade9sub16"
           }
         }
       ]
     },
-    "SNSC 17 (clade9sub17)": {
+    "SNSC 17 clade9sub17": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26279,12 +26279,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 17 (clade9sub17)"
+            "name": "SNSC 17 clade9sub17"
           }
         }
       ]
     },
-    "N_9-19 (clade9sub19)": {
+    "N_9-19 clade9sub19": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26296,12 +26296,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_9-19 (clade9sub19)"
+            "name": "N_9-19 clade9sub19"
           }
         }
       ]
     },
-    "compN 5 (clade9sub20)": {
+    "compN 5 clade9sub20": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26313,12 +26313,12 @@
               0.0,
               1000.0
             ],
-            "name": "compN 5 (clade9sub20)"
+            "name": "compN 5 clade9sub20"
           }
         }
       ]
     },
-    "compN 6 (clade9sub21)": {
+    "compN 6 clade9sub21": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26330,12 +26330,12 @@
               0.0,
               1000.0
             ],
-            "name": "compN 6 (clade9sub21)"
+            "name": "compN 6 clade9sub21"
           }
         }
       ]
     },
-    "modpIN (clade9sub22)": {
+    "modpIN clade9sub22": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26347,12 +26347,12 @@
               0.0,
               1000.0
             ],
-            "name": "modpIN (clade9sub22)"
+            "name": "modpIN clade9sub22"
           }
         }
       ]
     },
-    "colR (clade10sub3subsub5-9)": {
+    "colR clade10sub3subsub5-9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26364,12 +26364,12 @@
               0.0,
               1000.0
             ],
-            "name": "colR (clade10sub3subsub5-9)"
+            "name": "colR clade10sub3subsub5-9"
           }
         }
       ]
     },
-    "MB-DA-tmecR (clade10sub7subsub4)": {
+    "MB-DA-tmecR clade10sub7subsub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26381,12 +26381,12 @@
               0.0,
               1000.0
             ],
-            "name": "MB-DA-tmecR (clade10sub7subsub4)"
+            "name": "MB-DA-tmecR clade10sub7subsub4"
           }
         }
       ]
     },
-    "progmecR 3 (clade10sub8)": {
+    "progmecR 3 clade10sub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26398,12 +26398,12 @@
               0.0,
               1000.0
             ],
-            "name": "progmecR 3 (clade10sub8)"
+            "name": "progmecR 3 clade10sub8"
           }
         }
       ]
     },
-    "polmmecR (clade10sub9)": {
+    "polmmecR clade10sub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26415,12 +26415,12 @@
               0.0,
               1000.0
             ],
-            "name": "polmmecR (clade10sub9)"
+            "name": "polmmecR clade10sub9"
           }
         }
       ]
     },
-    "ll-tmecR (clade10sub10)": {
+    "ll-tmecR clade10sub10": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26432,12 +26432,12 @@
               0.0,
               1000.0
             ],
-            "name": "ll-tmecR (clade10sub10)"
+            "name": "ll-tmecR clade10sub10"
           }
         }
       ]
     },
-    "vs-tmecR (clade10sub11)": {
+    "vs-tmecR clade10sub11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26449,12 +26449,12 @@
               0.0,
               1000.0
             ],
-            "name": "vs-tmecR (clade10sub11)"
+            "name": "vs-tmecR clade10sub11"
           }
         }
       ]
     },
-    "emecR 1 (clade10sub13)": {
+    "emecR 1 clade10sub13": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26466,12 +26466,12 @@
               0.0,
               1000.0
             ],
-            "name": "emecR 1 (clade10sub13)"
+            "name": "emecR 1 clade10sub13"
           }
         }
       ]
     },
-    "m-tmecR (clade10sub14)": {
+    "m-tmecR clade10sub14": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26483,12 +26483,12 @@
               0.0,
               1000.0
             ],
-            "name": "m-tmecR (clade10sub14)"
+            "name": "m-tmecR clade10sub14"
           }
         }
       ]
     },
-    "progmecR 1 (clade10sub15)": {
+    "progmecR 1 clade10sub15": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26500,12 +26500,12 @@
               0.0,
               1000.0
             ],
-            "name": "progmecR 1 (clade10sub15)"
+            "name": "progmecR 1 clade10sub15"
           }
         }
       ]
     },
-    "emecR 3 (clade10sub19)": {
+    "emecR 3 clade10sub19": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26517,12 +26517,12 @@
               0.0,
               1000.0
             ],
-            "name": "emecR 3 (clade10sub19)"
+            "name": "emecR 3 clade10sub19"
           }
         }
       ]
     },
-    "emecR 2 (clade10sub20)": {
+    "emecR 2 clade10sub20": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26534,12 +26534,12 @@
               0.0,
               1000.0
             ],
-            "name": "emecR 2 (clade10sub20)"
+            "name": "emecR 2 clade10sub20"
           }
         }
       ]
     },
-    "progmecR 2 (clade10sub21)": {
+    "progmecR 2 clade10sub21": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26551,12 +26551,12 @@
               0.0,
               1000.0
             ],
-            "name": "progmecR 2 (clade10sub21)"
+            "name": "progmecR 2 clade10sub21"
           }
         }
       ]
     },
-    "inhR (clade10sub22)": {
+    "inhR clade10sub22": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26568,12 +26568,12 @@
               0.0,
               1000.0
             ],
-            "name": "inhR (clade10sub22)"
+            "name": "inhR clade10sub22"
           }
         }
       ]
     },
-    "actmecR (clade10sub24)": {
+    "actmecR clade10sub24": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26585,12 +26585,12 @@
               0.0,
               1000.0
             ],
-            "name": "actmecR (clade10sub24)"
+            "name": "actmecR clade10sub24"
           }
         }
       ]
     },
-    "fg-tmecR (clade10sub25)": {
+    "fg-tmecR clade10sub25": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26602,12 +26602,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-tmecR (clade10sub25)"
+            "name": "fg-tmecR clade10sub25"
           }
         }
       ]
     },
-    "N_11-1-9 (clade11sub1subsub9)": {
+    "N_11-1-9 clade11sub1subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26619,12 +26619,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-1-9 (clade11sub1subsub9)"
+            "name": "N_11-1-9 clade11sub1subsub9"
           }
         }
       ]
     },
-    "N_11-1-10 (clade11sub1subsub10)": {
+    "N_11-1-10 clade11sub1subsub10": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26636,12 +26636,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-1-10 (clade11sub1subsub10)"
+            "name": "N_11-1-10 clade11sub1subsub10"
           }
         }
       ]
     },
-    "SNSC 4 (clade11sub3subsub7)": {
+    "SNSC 4 clade11sub3subsub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26653,12 +26653,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 4 (clade11sub3subsub7)"
+            "name": "SNSC 4 clade11sub3subsub7"
           }
         }
       ]
     },
-    "SNSC 5 (clade11sub3subsub8)": {
+    "SNSC 5 clade11sub3subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26670,12 +26670,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 5 (clade11sub3subsub8)"
+            "name": "SNSC 5 clade11sub3subsub8"
           }
         }
       ]
     },
-    "SNSC 6 (clade11sub3subsub9)": {
+    "SNSC 6 clade11sub3subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26687,12 +26687,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 6 (clade11sub3subsub9)"
+            "name": "SNSC 6 clade11sub3subsub9"
           }
         }
       ]
     },
-    "NOsPRC (clade11sub4subsub2-5-8)": {
+    "NOsPRC clade11sub4subsub2-5-8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26704,12 +26704,12 @@
               0.0,
               1000.0
             ],
-            "name": "NOsPRC (clade11sub4subsub2-5-8)"
+            "name": "NOsPRC clade11sub4subsub2-5-8"
           }
         }
       ]
     },
-    "LLE-cPRC3-4 (clade11sub4subsub6)": {
+    "LLE-cPRC3-4 clade11sub4subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26721,12 +26721,12 @@
               0.0,
               1000.0
             ],
-            "name": "LLE-cPRC3-4 (clade11sub4subsub6)"
+            "name": "LLE-cPRC3-4 clade11sub4subsub6"
           }
         }
       ]
     },
-    "PRC 2 (clade11sub4subsub7)": {
+    "PRC 2 clade11sub4subsub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26738,12 +26738,12 @@
               0.0,
               1000.0
             ],
-            "name": "PRC 2 (clade11sub4subsub7)"
+            "name": "PRC 2 clade11sub4subsub7"
           }
         }
       ]
     },
-    "MBpcdpN (clade11sub4subsub9)": {
+    "MBpcdpN clade11sub4subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26755,12 +26755,12 @@
               0.0,
               1000.0
             ],
-            "name": "MBpcdpN (clade11sub4subsub9)"
+            "name": "MBpcdpN clade11sub4subsub9"
           }
         }
       ]
     },
-    "N_11-5-4 (clade11sub5subsub4)": {
+    "N_11-5-4 clade11sub5subsub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26772,12 +26772,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-5-4 (clade11sub5subsub4)"
+            "name": "N_11-5-4 clade11sub5subsub4"
           }
         }
       ]
     },
-    "N_11-5-5 (clade11sub5subsub5)": {
+    "N_11-5-5 clade11sub5subsub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26789,12 +26789,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-5-5 (clade11sub5subsub5)"
+            "name": "N_11-5-5 clade11sub5subsub5"
           }
         }
       ]
     },
-    "fg-myoMN (clade11sub5subsub8)": {
+    "fg-myoMN clade11sub5subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26806,12 +26806,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-myoMN (clade11sub5subsub8)"
+            "name": "fg-myoMN clade11sub5subsub8"
           }
         }
       ]
     },
-    "N_11-5-9 (clade11sub5subsub9)": {
+    "N_11-5-9 clade11sub5subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26823,12 +26823,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-5-9 (clade11sub5subsub9)"
+            "name": "N_11-5-9 clade11sub5subsub9"
           }
         }
       ]
     },
-    "ls-cIN (clade11sub5subsub10)": {
+    "ls-cIN clade11sub5subsub10": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26840,12 +26840,12 @@
               0.0,
               1000.0
             ],
-            "name": "ls-cIN (clade11sub5subsub10)"
+            "name": "ls-cIN clade11sub5subsub10"
           }
         }
       ]
     },
-    "pyg-envmcSN (clade11sub6subsub6)": {
+    "pyg-envmcSN clade11sub6subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26857,12 +26857,12 @@
               0.0,
               1000.0
             ],
-            "name": "pyg-envmcSN (clade11sub6subsub6)"
+            "name": "pyg-envmcSN clade11sub6subsub6"
           }
         }
       ]
     },
-    "envmpSN 1 (clade11sub6subsub7)": {
+    "envmpSN 1 clade11sub6subsub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26874,12 +26874,12 @@
               0.0,
               1000.0
             ],
-            "name": "envmpSN 1 (clade11sub6subsub7)"
+            "name": "envmpSN 1 clade11sub6subsub7"
           }
         }
       ]
     },
-    "hd-envmcSN (clade11sub6subsub8)": {
+    "hd-envmcSN clade11sub6subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26891,12 +26891,12 @@
               0.0,
               1000.0
             ],
-            "name": "hd-envmcSN (clade11sub6subsub8)"
+            "name": "hd-envmcSN clade11sub6subsub8"
           }
         }
       ]
     },
-    "senIN 2 (clade11sub6subsub9)": {
+    "senIN 2 clade11sub6subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26908,12 +26908,12 @@
               0.0,
               1000.0
             ],
-            "name": "senIN 2 (clade11sub6subsub9)"
+            "name": "senIN 2 clade11sub6subsub9"
           }
         }
       ]
     },
-    "N_11-6-10 (clade11sub6subsub10)": {
+    "N_11-6-10 clade11sub6subsub10": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26925,12 +26925,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-6-10 (clade11sub6subsub10)"
+            "name": "N_11-6-10 clade11sub6subsub10"
           }
         }
       ]
     },
-    "viscmodSN 4 (clade11sub6subsub11)": {
+    "viscmodSN 4 clade11sub6subsub11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26942,12 +26942,12 @@
               0.0,
               1000.0
             ],
-            "name": "viscmodSN 4 (clade11sub6subsub11)"
+            "name": "viscmodSN 4 clade11sub6subsub11"
           }
         }
       ]
     },
-    "senIN 3 (clade11sub6subsub12)": {
+    "senIN 3 clade11sub6subsub12": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26959,12 +26959,12 @@
               0.0,
               1000.0
             ],
-            "name": "senIN 3 (clade11sub6subsub12)"
+            "name": "senIN 3 clade11sub6subsub12"
           }
         }
       ]
     },
-    "N_11-7-1'4 (clade11sub7subsub1-4)": {
+    "N_11-7-1'4 clade11sub7subsub1-4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26976,12 +26976,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-7-1'4 (clade11sub7subsub1-4)"
+            "name": "N_11-7-1'4 clade11sub7subsub1-4"
           }
         }
       ]
     },
-    "scompN (clade11sub7subsub6)": {
+    "scompN clade11sub7subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26993,12 +26993,12 @@
               0.0,
               1000.0
             ],
-            "name": "scompN (clade11sub7subsub6)"
+            "name": "scompN clade11sub7subsub6"
           }
         }
       ]
     },
-    "modSNSC (clade11sub7subsub7)": {
+    "modSNSC clade11sub7subsub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27010,12 +27010,12 @@
               0.0,
               1000.0
             ],
-            "name": "modSNSC (clade11sub7subsub7)"
+            "name": "modSNSC clade11sub7subsub7"
           }
         }
       ]
     },
-    "N_11-7-9 (clade11sub7subsub9)": {
+    "N_11-7-9 clade11sub7subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27027,12 +27027,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-7-9 (clade11sub7subsub9)"
+            "name": "N_11-7-9 clade11sub7subsub9"
           }
         }
       ]
     },
-    "N_11-8-0 (clade11sub8subsub0)": {
+    "N_11-8-0 clade11sub8subsub0": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27044,12 +27044,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-8-0 (clade11sub8subsub0)"
+            "name": "N_11-8-0 clade11sub8subsub0"
           }
         }
       ]
     },
-    "brMN (clade11sub8subsub1-4)": {
+    "brMN clade11sub8subsub1-4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27061,12 +27061,12 @@
               0.0,
               1000.0
             ],
-            "name": "brMN (clade11sub8subsub1-4)"
+            "name": "brMN clade11sub8subsub1-4"
           }
         }
       ]
     },
-    "5HT-MBpdMN (clade11sub8subsub8)": {
+    "5HT-MBpdMN clade11sub8subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27078,12 +27078,12 @@
               0.0,
               1000.0
             ],
-            "name": "5HT-MBpdMN (clade11sub8subsub8)"
+            "name": "5HT-MBpdMN clade11sub8subsub8"
           }
         }
       ]
     },
-    "N_11-8-9 (clade11sub8subsub9)": {
+    "N_11-8-9 clade11sub8subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27095,12 +27095,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-8-9 (clade11sub8subsub9)"
+            "name": "N_11-8-9 clade11sub8subsub9"
           }
         }
       ]
     },
-    "N_11-9-3 (clade11sub9subsub3)": {
+    "N_11-9-3 clade11sub9subsub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27112,12 +27112,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-9-3 (clade11sub9subsub3)"
+            "name": "N_11-9-3 clade11sub9subsub3"
           }
         }
       ]
     },
-    "N_11-9-4 (clade11sub9subsub4)": {
+    "N_11-9-4 clade11sub9subsub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27129,12 +27129,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-9-4 (clade11sub9subsub4)"
+            "name": "N_11-9-4 clade11sub9subsub4"
           }
         }
       ]
     },
-    "N_11-9-8 (clade11sub9subsub8)": {
+    "N_11-9-8 clade11sub9subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27146,12 +27146,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-9-8 (clade11sub9subsub8)"
+            "name": "N_11-9-8 clade11sub9subsub8"
           }
         }
       ]
     },
-    "intmcSN 1 (clade11sub11subsub0-4)": {
+    "intmcSN 1 clade11sub11subsub0-4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27163,12 +27163,12 @@
               0.0,
               1000.0
             ],
-            "name": "intmcSN 1 (clade11sub11subsub0-4)"
+            "name": "intmcSN 1 clade11sub11subsub0-4"
           }
         }
       ]
     },
-    "5HT-cMN 1 (clade11sub11subsub1)": {
+    "5HT-cMN 1 clade11sub11subsub1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27180,12 +27180,12 @@
               0.0,
               1000.0
             ],
-            "name": "5HT-cMN 1 (clade11sub11subsub1)"
+            "name": "5HT-cMN 1 clade11sub11subsub1"
           }
         }
       ]
     },
-    "intmcSN 2 (clade11sub11subsub2-3)": {
+    "intmcSN 2 clade11sub11subsub2-3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27197,12 +27197,12 @@
               0.0,
               1000.0
             ],
-            "name": "intmcSN 2 (clade11sub11subsub2-3)"
+            "name": "intmcSN 2 clade11sub11subsub2-3"
           }
         }
       ]
     },
-    "N_11-13-3 (clade11sub13subsub3)": {
+    "N_11-13-3 clade11sub13subsub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27214,12 +27214,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-13-3 (clade11sub13subsub3)"
+            "name": "N_11-13-3 clade11sub13subsub3"
           }
         }
       ]
     },
-    "somMN 9 (clade11sub13subsub4)": {
+    "somMN 9 clade11sub13subsub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27231,12 +27231,12 @@
               0.0,
               1000.0
             ],
-            "name": "somMN 9 (clade11sub13subsub4)"
+            "name": "somMN 9 clade11sub13subsub4"
           }
         }
       ]
     },
-    "sencIN (clade11sub13subsub5)": {
+    "sencIN clade11sub13subsub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27248,12 +27248,12 @@
               0.0,
               1000.0
             ],
-            "name": "sencIN (clade11sub13subsub5)"
+            "name": "sencIN clade11sub13subsub5"
           }
         }
       ]
     },
-    "senIN 1 (clade11sub13subsub6)": {
+    "senIN 1 clade11sub13subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27265,12 +27265,12 @@
               0.0,
               1000.0
             ],
-            "name": "senIN 1 (clade11sub13subsub6)"
+            "name": "senIN 1 clade11sub13subsub6"
           }
         }
       ]
     },
-    "N_11-14-8 (clade11sub14subsub8)": {
+    "N_11-14-8 clade11sub14subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27282,12 +27282,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-14-8 (clade11sub14subsub8)"
+            "name": "N_11-14-8 clade11sub14subsub8"
           }
         }
       ]
     },
-    "fg-cIN 1 (clade11sub14subsub9)": {
+    "fg-cIN 1 clade11sub14subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27299,12 +27299,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-cIN 1 (clade11sub14subsub9)"
+            "name": "fg-cIN 1 clade11sub14subsub9"
           }
         }
       ]
     },
-    "N_11-15-4 (clade11sub15subsub4)": {
+    "N_11-15-4 clade11sub15subsub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27316,12 +27316,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-15-4 (clade11sub15subsub4)"
+            "name": "N_11-15-4 clade11sub15subsub4"
           }
         }
       ]
     },
-    "N_11-15-6 (clade11sub15subsub6)": {
+    "N_11-15-6 clade11sub15subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27333,12 +27333,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-15-6 (clade11sub15subsub6)"
+            "name": "N_11-15-6 clade11sub15subsub6"
           }
         }
       ]
     },
-    "N_11-15-8 (clade11sub15subsub8)": {
+    "N_11-15-8 clade11sub15subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27350,12 +27350,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-15-8 (clade11sub15subsub8)"
+            "name": "N_11-15-8 clade11sub15subsub8"
           }
         }
       ]
     },
-    "N_11-15-9 (clade11sub15subsub9)": {
+    "N_11-15-9 clade11sub15subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27367,12 +27367,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-15-9 (clade11sub15subsub9)"
+            "name": "N_11-15-9 clade11sub15subsub9"
           }
         }
       ]
     },
-    "pGABAcIN 2 (clade11sub16subsub6)": {
+    "pGABAcIN 2 clade11sub16subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27384,12 +27384,12 @@
               0.0,
               1000.0
             ],
-            "name": "pGABAcIN 2 (clade11sub16subsub6)"
+            "name": "pGABAcIN 2 clade11sub16subsub6"
           }
         }
       ]
     },
-    "brGABAcIN (clade11sub16subsub7)": {
+    "brGABAcIN clade11sub16subsub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27401,12 +27401,12 @@
               0.0,
               1000.0
             ],
-            "name": "brGABAcIN (clade11sub16subsub7)"
+            "name": "brGABAcIN clade11sub16subsub7"
           }
         }
       ]
     },
-    "modpIN 1 (clade11sub16subsub8)": {
+    "modpIN 1 clade11sub16subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27418,12 +27418,12 @@
               0.0,
               1000.0
             ],
-            "name": "modpIN 1 (clade11sub16subsub8)"
+            "name": "modpIN 1 clade11sub16subsub8"
           }
         }
       ]
     },
-    "SNSC 15 (clade11sub16subsub9)": {
+    "SNSC 15 clade11sub16subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27435,12 +27435,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 15 (clade11sub16subsub9)"
+            "name": "SNSC 15 clade11sub16subsub9"
           }
         }
       ]
     },
-    "MBm-empcSN (clade11sub17subsub6)": {
+    "MBm-empcSN clade11sub17subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27452,12 +27452,12 @@
               0.0,
               1000.0
             ],
-            "name": "MBm-empcSN (clade11sub17subsub6)"
+            "name": "MBm-empcSN clade11sub17subsub6"
           }
         }
       ]
     },
-    "progSNSC (clade11sub18subsub2)": {
+    "progSNSC clade11sub18subsub2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27469,12 +27469,12 @@
               0.0,
               1000.0
             ],
-            "name": "progSNSC (clade11sub18subsub2)"
+            "name": "progSNSC clade11sub18subsub2"
           }
         }
       ]
     },
-    "fg-polmspMN 1 (clade11sub18subsub6)": {
+    "fg-polmspMN 1 clade11sub18subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27486,12 +27486,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-polmspMN 1 (clade11sub18subsub6)"
+            "name": "fg-polmspMN 1 clade11sub18subsub6"
           }
         }
       ]
     },
-    "N_11-18-7 (clade11sub18subsub7)": {
+    "N_11-18-7 clade11sub18subsub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27503,12 +27503,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-18-7 (clade11sub18subsub7)"
+            "name": "N_11-18-7 clade11sub18subsub7"
           }
         }
       ]
     },
-    "metupSN (clade11sub18subsub8)": {
+    "metupSN clade11sub18subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27520,12 +27520,12 @@
               0.0,
               1000.0
             ],
-            "name": "metupSN (clade11sub18subsub8)"
+            "name": "metupSN clade11sub18subsub8"
           }
         }
       ]
     },
-    "photmodSNSC (clade11sub18subsub9)": {
+    "photmodSNSC clade11sub18subsub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27537,12 +27537,12 @@
               0.0,
               1000.0
             ],
-            "name": "photmodSNSC (clade11sub18subsub9)"
+            "name": "photmodSNSC clade11sub18subsub9"
           }
         }
       ]
     },
-    "5HT-cMN 2 (clade11sub20subsub0-1-2-4-6)": {
+    "5HT-cMN 2 clade11sub20subsub0-1-2-4-6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27554,12 +27554,12 @@
               0.0,
               1000.0
             ],
-            "name": "5HT-cMN 2 (clade11sub20subsub0-1-2-4-6)"
+            "name": "5HT-cMN 2 clade11sub20subsub0-1-2-4-6"
           }
         }
       ]
     },
-    "5HT-cMN 3 (clade11sub20subsub3)": {
+    "5HT-cMN 3 clade11sub20subsub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27571,12 +27571,12 @@
               0.0,
               1000.0
             ],
-            "name": "5HT-cMN 3 (clade11sub20subsub3)"
+            "name": "5HT-cMN 3 clade11sub20subsub3"
           }
         }
       ]
     },
-    "5HT-IN (clade11sub20subsub5)": {
+    "5HT-IN clade11sub20subsub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27588,12 +27588,12 @@
               0.0,
               1000.0
             ],
-            "name": "5HT-IN (clade11sub20subsub5)"
+            "name": "5HT-IN clade11sub20subsub5"
           }
         }
       ]
     },
-    "intmpSN 1 (clade11sub21)": {
+    "intmpSN 1 clade11sub21": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27605,12 +27605,12 @@
               0.0,
               1000.0
             ],
-            "name": "intmpSN 1 (clade11sub21)"
+            "name": "intmpSN 1 clade11sub21"
           }
         }
       ]
     },
-    "visccSN (clade11sub22subsub4)": {
+    "visccSN clade11sub22subsub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27622,12 +27622,12 @@
               0.0,
               1000.0
             ],
-            "name": "visccSN (clade11sub22subsub4)"
+            "name": "visccSN clade11sub22subsub4"
           }
         }
       ]
     },
-    "viscSN (clade11sub22subsub5)": {
+    "viscSN clade11sub22subsub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27639,12 +27639,12 @@
               0.0,
               1000.0
             ],
-            "name": "viscSN (clade11sub22subsub5)"
+            "name": "viscSN clade11sub22subsub5"
           }
         }
       ]
     },
-    "N_11-22-6 (clade11sub22subsub6)": {
+    "N_11-22-6 clade11sub22subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27656,12 +27656,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-22-6 (clade11sub22subsub6)"
+            "name": "N_11-22-6 clade11sub22subsub6"
           }
         }
       ]
     },
-    "viscmodSN 2 (clade11sub22subsub7)": {
+    "viscmodSN 2 clade11sub22subsub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27673,12 +27673,12 @@
               0.0,
               1000.0
             ],
-            "name": "viscmodSN 2 (clade11sub22subsub7)"
+            "name": "viscmodSN 2 clade11sub22subsub7"
           }
         }
       ]
     },
-    "GABAintpIN (clade11sub23)": {
+    "GABAintpIN clade11sub23": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27690,12 +27690,12 @@
               0.0,
               1000.0
             ],
-            "name": "GABAintpIN (clade11sub23)"
+            "name": "GABAintpIN clade11sub23"
           }
         }
       ]
     },
-    "somMN 2 (clade11sub25subsub2)": {
+    "somMN 2 clade11sub25subsub2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27707,12 +27707,12 @@
               0.0,
               1000.0
             ],
-            "name": "somMN 2 (clade11sub25subsub2)"
+            "name": "somMN 2 clade11sub25subsub2"
           }
         }
       ]
     },
-    "ctrMN 4 (clade11sub25subsub3)": {
+    "ctrMN 4 clade11sub25subsub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27724,12 +27724,12 @@
               0.0,
               1000.0
             ],
-            "name": "ctrMN 4 (clade11sub25subsub3)"
+            "name": "ctrMN 4 clade11sub25subsub3"
           }
         }
       ]
     },
-    "5HT-MN 2 (clade11sub25subsub5)": {
+    "5HT-MN 2 clade11sub25subsub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27741,12 +27741,12 @@
               0.0,
               1000.0
             ],
-            "name": "5HT-MN 2 (clade11sub25subsub5)"
+            "name": "5HT-MN 2 clade11sub25subsub5"
           }
         }
       ]
     },
-    "modpN 4 (clade11sub25subsub6)": {
+    "modpN 4 clade11sub25subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27758,12 +27758,12 @@
               0.0,
               1000.0
             ],
-            "name": "modpN 4 (clade11sub25subsub6)"
+            "name": "modpN 4 clade11sub25subsub6"
           }
         }
       ]
     },
-    "vismodN (clade11sub25subsub7)": {
+    "vismodN clade11sub25subsub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27775,12 +27775,12 @@
               0.0,
               1000.0
             ],
-            "name": "vismodN (clade11sub25subsub7)"
+            "name": "vismodN clade11sub25subsub7"
           }
         }
       ]
     },
-    "intpN (clade11sub25subsub8)": {
+    "intpN clade11sub25subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27792,12 +27792,12 @@
               0.0,
               1000.0
             ],
-            "name": "intpN (clade11sub25subsub8)"
+            "name": "intpN clade11sub25subsub8"
           }
         }
       ]
     },
-    "N_11-27-1 (clade11sub27subsub1)": {
+    "N_11-27-1 clade11sub27subsub1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27809,12 +27809,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-27-1 (clade11sub27subsub1)"
+            "name": "N_11-27-1 clade11sub27subsub1"
           }
         }
       ]
     },
-    "N_11-27-4 (clade11sub27subsub4)": {
+    "N_11-27-4 clade11sub27subsub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27826,12 +27826,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-27-4 (clade11sub27subsub4)"
+            "name": "N_11-27-4 clade11sub27subsub4"
           }
         }
       ]
     },
-    "SNSC 14 (clade11sub27subsub5)": {
+    "SNSC 14 clade11sub27subsub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27843,12 +27843,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 14 (clade11sub27subsub5)"
+            "name": "SNSC 14 clade11sub27subsub5"
           }
         }
       ]
     },
-    "N_11-27-6 (clade11sub27subsub6)": {
+    "N_11-27-6 clade11sub27subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27860,12 +27860,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-27-6 (clade11sub27subsub6)"
+            "name": "N_11-27-6 clade11sub27subsub6"
           }
         }
       ]
     },
-    "SNSC 1 (clade11sub27subsub7)": {
+    "SNSC 1 clade11sub27subsub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27877,12 +27877,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 1 (clade11sub27subsub7)"
+            "name": "SNSC 1 clade11sub27subsub7"
           }
         }
       ]
     },
-    "DA-cSN (clade11sub27subsub8)": {
+    "DA-cSN clade11sub27subsub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27894,12 +27894,12 @@
               0.0,
               1000.0
             ],
-            "name": "DA-cSN (clade11sub27subsub8)"
+            "name": "DA-cSN clade11sub27subsub8"
           }
         }
       ]
     },
-    "N_11-28-2 (clade11sub28subsub2)": {
+    "N_11-28-2 clade11sub28subsub2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27911,12 +27911,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-28-2 (clade11sub28subsub2)"
+            "name": "N_11-28-2 clade11sub28subsub2"
           }
         }
       ]
     },
-    "fg-cIN 2 (clade11sub28subsub3)": {
+    "fg-cIN 2 clade11sub28subsub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27928,12 +27928,12 @@
               0.0,
               1000.0
             ],
-            "name": "fg-cIN 2 (clade11sub28subsub3)"
+            "name": "fg-cIN 2 clade11sub28subsub3"
           }
         }
       ]
     },
-    "N_11-28-4 (clade11sub28subsub4)": {
+    "N_11-28-4 clade11sub28subsub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27945,12 +27945,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-28-4 (clade11sub28subsub4)"
+            "name": "N_11-28-4 clade11sub28subsub4"
           }
         }
       ]
     },
-    "N_11-28-5 (clade11sub28subsub5)": {
+    "N_11-28-5 clade11sub28subsub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27962,12 +27962,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-28-5 (clade11sub28subsub5)"
+            "name": "N_11-28-5 clade11sub28subsub5"
           }
         }
       ]
     },
-    "N_11-29-3 (clade11sub29subsub3)": {
+    "N_11-29-3 clade11sub29subsub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27979,12 +27979,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-29-3 (clade11sub29subsub3)"
+            "name": "N_11-29-3 clade11sub29subsub3"
           }
         }
       ]
     },
-    "premintN (clade11sub29subsub5)": {
+    "premintN clade11sub29subsub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27996,12 +27996,12 @@
               0.0,
               1000.0
             ],
-            "name": "premintN (clade11sub29subsub5)"
+            "name": "premintN clade11sub29subsub5"
           }
         }
       ]
     },
-    "N_11-29-6 (clade11sub29subsub6)": {
+    "N_11-29-6 clade11sub29subsub6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28013,12 +28013,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-29-6 (clade11sub29subsub6)"
+            "name": "N_11-29-6 clade11sub29subsub6"
           }
         }
       ]
     },
-    "N_11-30 (clade11sub30)": {
+    "N_11-30 clade11sub30": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28030,12 +28030,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-30 (clade11sub30)"
+            "name": "N_11-30 clade11sub30"
           }
         }
       ]
     },
-    "mtrcN 1 (clade11sub32subsub0)": {
+    "mtrcN 1 clade11sub32subsub0": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28047,12 +28047,12 @@
               0.0,
               1000.0
             ],
-            "name": "mtrcN 1 (clade11sub32subsub0)"
+            "name": "mtrcN 1 clade11sub32subsub0"
           }
         }
       ]
     },
-    "N_11-32-1 (clade11sub32subsub1)": {
+    "N_11-32-1 clade11sub32subsub1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28064,12 +28064,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-32-1 (clade11sub32subsub1)"
+            "name": "N_11-32-1 clade11sub32subsub1"
           }
         }
       ]
     },
-    "mctrN 2 (clade11sub32subsub3)": {
+    "mctrN 2 clade11sub32subsub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28081,12 +28081,12 @@
               0.0,
               1000.0
             ],
-            "name": "mctrN 2 (clade11sub32subsub3)"
+            "name": "mctrN 2 clade11sub32subsub3"
           }
         }
       ]
     },
-    "SNSC 2 (clade11sub32subsub4)": {
+    "SNSC 2 clade11sub32subsub4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28098,12 +28098,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 2 (clade11sub32subsub4)"
+            "name": "SNSC 2 clade11sub32subsub4"
           }
         }
       ]
     },
-    "mtrcN 3 (clade11sub32subsub5)": {
+    "mtrcN 3 clade11sub32subsub5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28115,12 +28115,12 @@
               0.0,
               1000.0
             ],
-            "name": "mtrcN 3 (clade11sub32subsub5)"
+            "name": "mtrcN 3 clade11sub32subsub5"
           }
         }
       ]
     },
-    "somMN 7 (clade11sub33subsub2-3-4)": {
+    "somMN 7 clade11sub33subsub2-3-4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28132,12 +28132,12 @@
               0.0,
               1000.0
             ],
-            "name": "somMN 7 (clade11sub33subsub2-3-4)"
+            "name": "somMN 7 clade11sub33subsub2-3-4"
           }
         }
       ]
     },
-    "intmpSN 2 (clade11sub34)": {
+    "intmpSN 2 clade11sub34": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28149,12 +28149,12 @@
               0.0,
               1000.0
             ],
-            "name": "intmpSN 2 (clade11sub34)"
+            "name": "intmpSN 2 clade11sub34"
           }
         }
       ]
     },
-    "N_11-35 (clade11sub35)": {
+    "N_11-35 clade11sub35": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28166,12 +28166,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-35 (clade11sub35)"
+            "name": "N_11-35 clade11sub35"
           }
         }
       ]
     },
-    "ldesccMN (clade11sub37)": {
+    "ldesccMN clade11sub37": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28183,12 +28183,12 @@
               0.0,
               1000.0
             ],
-            "name": "ldesccMN (clade11sub37)"
+            "name": "ldesccMN clade11sub37"
           }
         }
       ]
     },
-    "SNSC 3 (clade11sub38)": {
+    "SNSC 3 clade11sub38": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28200,12 +28200,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 3 (clade11sub38)"
+            "name": "SNSC 3 clade11sub38"
           }
         }
       ]
     },
-    "N_11-41-1 (clade11sub41subsub1)": {
+    "N_11-41-1 clade11sub41subsub1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28217,12 +28217,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-41-1 (clade11sub41subsub1)"
+            "name": "N_11-41-1 clade11sub41subsub1"
           }
         }
       ]
     },
-    "N_11-42 (clade11sub42)": {
+    "N_11-42 clade11sub42": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28234,12 +28234,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-42 (clade11sub42)"
+            "name": "N_11-42 clade11sub42"
           }
         }
       ]
     },
-    "N_11-44 (clade11sub44)": {
+    "N_11-44 clade11sub44": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28251,12 +28251,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-44 (clade11sub44)"
+            "name": "N_11-44 clade11sub44"
           }
         }
       ]
     },
-    "LLE-rPRC (clade11sub45subsub0)": {
+    "LLE-rPRC clade11sub45subsub0": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28268,12 +28268,12 @@
               0.0,
               1000.0
             ],
-            "name": "LLE-rPRC (clade11sub45subsub0)"
+            "name": "LLE-rPRC clade11sub45subsub0"
           }
         }
       ]
     },
-    "SNSC 7 (clade11sub45subsub1)": {
+    "SNSC 7 clade11sub45subsub1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28285,12 +28285,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 7 (clade11sub45subsub1)"
+            "name": "SNSC 7 clade11sub45subsub1"
           }
         }
       ]
     },
-    "SNSC 8 (clade11sub45subsub2)": {
+    "SNSC 8 clade11sub45subsub2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28302,12 +28302,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 8 (clade11sub45subsub2)"
+            "name": "SNSC 8 clade11sub45subsub2"
           }
         }
       ]
     },
-    "mbdclpN (clade11sub48)": {
+    "mbdclpN clade11sub48": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28319,12 +28319,12 @@
               0.0,
               1000.0
             ],
-            "name": "mbdclpN (clade11sub48)"
+            "name": "mbdclpN clade11sub48"
           }
         }
       ]
     },
-    "PRC 1 (clade11sub49)": {
+    "PRC 1 clade11sub49": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28336,12 +28336,12 @@
               0.0,
               1000.0
             ],
-            "name": "PRC 1 (clade11sub49)"
+            "name": "PRC 1 clade11sub49"
           }
         }
       ]
     },
-    "pMN (clade11sub51)": {
+    "pMN clade11sub51": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28353,12 +28353,12 @@
               0.0,
               1000.0
             ],
-            "name": "pMN (clade11sub51)"
+            "name": "pMN clade11sub51"
           }
         }
       ]
     },
-    "dmunpSNSC (clade11sub52)": {
+    "dmunpSNSC clade11sub52": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28370,12 +28370,12 @@
               0.0,
               1000.0
             ],
-            "name": "dmunpSNSC (clade11sub52)"
+            "name": "dmunpSNSC clade11sub52"
           }
         }
       ]
     },
-    "somMN 5 (clade11sub54subsub0)": {
+    "somMN 5 clade11sub54subsub0": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28387,12 +28387,12 @@
               0.0,
               1000.0
             ],
-            "name": "somMN 5 (clade11sub54subsub0)"
+            "name": "somMN 5 clade11sub54subsub0"
           }
         }
       ]
     },
-    "viscmodSN 3 (clade11sub54subsub1)": {
+    "viscmodSN 3 clade11sub54subsub1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28404,12 +28404,12 @@
               0.0,
               1000.0
             ],
-            "name": "viscmodSN 3 (clade11sub54subsub1)"
+            "name": "viscmodSN 3 clade11sub54subsub1"
           }
         }
       ]
     },
-    "N_11-55 (clade11sub55)": {
+    "N_11-55 clade11sub55": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28421,12 +28421,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-55 (clade11sub55)"
+            "name": "N_11-55 clade11sub55"
           }
         }
       ]
     },
-    "N_11-56 (clade11sub56)": {
+    "N_11-56 clade11sub56": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28438,12 +28438,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-56 (clade11sub56)"
+            "name": "N_11-56 clade11sub56"
           }
         }
       ]
     },
-    "SNSC 9 (clade11sub57)": {
+    "SNSC 9 clade11sub57": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28455,12 +28455,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 9 (clade11sub57)"
+            "name": "SNSC 9 clade11sub57"
           }
         }
       ]
     },
-    "N_11-58 (clade11sub58)": {
+    "N_11-58 clade11sub58": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28472,12 +28472,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-58 (clade11sub58)"
+            "name": "N_11-58 clade11sub58"
           }
         }
       ]
     },
-    "PRC 3 (clade11sub59)": {
+    "PRC 3 clade11sub59": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28489,12 +28489,12 @@
               0.0,
               1000.0
             ],
-            "name": "PRC 3 (clade11sub59)"
+            "name": "PRC 3 clade11sub59"
           }
         }
       ]
     },
-    "SNSC 11 (clade11sub60)": {
+    "SNSC 11 clade11sub60": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28506,12 +28506,12 @@
               0.0,
               1000.0
             ],
-            "name": "SNSC 11 (clade11sub60)"
+            "name": "SNSC 11 clade11sub60"
           }
         }
       ]
     },
-    "nosIN (clade11sub63)": {
+    "nosIN clade11sub63": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28523,12 +28523,12 @@
               0.0,
               1000.0
             ],
-            "name": "nosIN (clade11sub63)"
+            "name": "nosIN clade11sub63"
           }
         }
       ]
     },
-    "nuchR (clade11sub64)": {
+    "nuchR clade11sub64": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28540,12 +28540,12 @@
               0.0,
               1000.0
             ],
-            "name": "nuchR (clade11sub64)"
+            "name": "nuchR clade11sub64"
           }
         }
       ]
     },
-    "N_11-65 (clade11sub65)": {
+    "N_11-65 clade11sub65": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28557,12 +28557,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_11-65 (clade11sub65)"
+            "name": "N_11-65 clade11sub65"
           }
         }
       ]
     },
-    "somMN 4 (clade11sub66)": {
+    "somMN 4 clade11sub66": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28574,12 +28574,12 @@
               0.0,
               1000.0
             ],
-            "name": "somMN 4 (clade11sub66)"
+            "name": "somMN 4 clade11sub66"
           }
         }
       ]
     },
-    "N_12-61 (clade12sub61)": {
+    "N_12-61 clade12sub61": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28591,12 +28591,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_12-61 (clade12sub61)"
+            "name": "N_12-61 clade12sub61"
           }
         }
       ]
     },
-    "N_12-62 (clade12sub62)": {
+    "N_12-62 clade12sub62": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28608,12 +28608,12 @@
               0.0,
               1000.0
             ],
-            "name": "N_12-62 (clade12sub62)"
+            "name": "N_12-62 clade12sub62"
           }
         }
       ]
     },
-    "chemSN (clade12sub64)": {
+    "chemSN clade12sub64": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28625,12 +28625,12 @@
               0.0,
               1000.0
             ],
-            "name": "chemSN (clade12sub64)"
+            "name": "chemSN clade12sub64"
           }
         }
       ]
     },
-    "GLA_13-3 (clade13sub3)": {
+    "GLA_13-3 clade13sub3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28642,12 +28642,12 @@
               0.0,
               1000.0
             ],
-            "name": "GLA_13-3 (clade13sub3)"
+            "name": "GLA_13-3 clade13sub3"
           }
         }
       ]
     },
-    "mucglycGLA (clade13sub7)": {
+    "mucglycGLA clade13sub7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28659,12 +28659,12 @@
               0.0,
               1000.0
             ],
-            "name": "mucglycGLA (clade13sub7)"
+            "name": "mucglycGLA clade13sub7"
           }
         }
       ]
     },
-    "glysecGLA (clade13sub8)": {
+    "glysecGLA clade13sub8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28676,12 +28676,12 @@
               0.0,
               1000.0
             ],
-            "name": "glysecGLA (clade13sub8)"
+            "name": "glysecGLA clade13sub8"
           }
         }
       ]
     },
-    "secPROG (clade13sub9)": {
+    "secPROG clade13sub9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28693,12 +28693,12 @@
               0.0,
               1000.0
             ],
-            "name": "secPROG (clade13sub9)"
+            "name": "secPROG clade13sub9"
           }
         }
       ]
     },
-    "essGLA 1 (clade13sub11)": {
+    "essGLA 1 clade13sub11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28710,12 +28710,12 @@
               0.0,
               1000.0
             ],
-            "name": "essGLA 1 (clade13sub11)"
+            "name": "essGLA 1 clade13sub11"
           }
         }
       ]
     },
-    "essGLA 2 (clade13sub12)": {
+    "essGLA 2 clade13sub12": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28727,12 +28727,12 @@
               0.0,
               1000.0
             ],
-            "name": "essGLA 2 (clade13sub12)"
+            "name": "essGLA 2 clade13sub12"
           }
         }
       ]
     },
-    "metamoGLA (clade13sub16)": {
+    "metamoGLA clade13sub16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28744,12 +28744,12 @@
               0.0,
               1000.0
             ],
-            "name": "metamoGLA (clade13sub16)"
+            "name": "metamoGLA clade13sub16"
           }
         }
       ]
     },
-    "tueremGLA (clade13sub17)": {
+    "tueremGLA clade13sub17": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28761,12 +28761,12 @@
               0.0,
               1000.0
             ],
-            "name": "tueremGLA (clade13sub17)"
+            "name": "tueremGLA clade13sub17"
           }
         }
       ]
     },
-    "glyproGLA (clade13sub18)": {
+    "glyproGLA clade13sub18": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28778,12 +28778,12 @@
               0.0,
               1000.0
             ],
-            "name": "glyproGLA (clade13sub18)"
+            "name": "glyproGLA clade13sub18"
           }
         }
       ]
     },
-    "tustscaGLA (clade13sub19)": {
+    "tustscaGLA clade13sub19": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28795,12 +28795,12 @@
               0.0,
               1000.0
             ],
-            "name": "tustscaGLA (clade13sub19)"
+            "name": "tustscaGLA clade13sub19"
           }
         }
       ]
     },
-    "casGLA (clade13sub20)": {
+    "casGLA clade13sub20": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28812,12 +28812,12 @@
               0.0,
               1000.0
             ],
-            "name": "casGLA (clade13sub20)"
+            "name": "casGLA clade13sub20"
           }
         }
       ]
     },
-    "mosalGLA (clade13sub21)": {
+    "mosalGLA clade13sub21": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28829,7 +28829,7 @@
               0.0,
               1000.0
             ],
-            "name": "mosalGLA (clade13sub21)"
+            "name": "mosalGLA clade13sub21"
           }
         }
       ]
