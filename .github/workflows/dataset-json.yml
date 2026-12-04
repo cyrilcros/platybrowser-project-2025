@@ -10,11 +10,13 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      # 3.9 is not published for current Ubuntu runner images, which makes
+      # setup-python fail before any step runs. 3.12 runs the scripts unchanged.
+      - uses: actions/setup-python@v6
         with:
-          python-version: "3.9"
+          python-version: "3.12"
 
       - name: Validate dataset.json structure
         run: python 2025_scripts/validate_dataset_json.py
