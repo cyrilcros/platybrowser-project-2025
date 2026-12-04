@@ -8,11 +8,23 @@ It is implemented using [MoBIE](https://github.com/mobie/mobie), a platform for 
 
 **If you are new to MoBIE:**
 
-- Please install the [MoBIE Fiji plugin](https://github.com/mobie/mobie-viewer-fiji?tab=readme-ov-file#install)
-- Please enter this Github repo URL (https://github.com/cyrilcros/platybrowser-project-2025) as your MoBIE project
+1. Please install the "stable" distribution of Fiji on your computer: 
+- [Download Fiji stable for MacOs](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-macosx-jdk.zip)
+- [Download Fiji stable for Linux](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-linux64-jdk.zip)
+- [Download Fiji stable for Windows](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-win64-jdk.zip)
 
-The default Platybrowser MoBIE dataset is https://github.com/mobie/platybrowser-project. What you have here is currently a fork of this repository.
-**Just clicking *Open Platybrowser* in Mobie won't work until we merge, when we publish.**
+2. After starting Fiji please install the MoBIE update site ([how to install an update site](https://imagej.net/Following_an_update_site#Introduction)).
+    - [X] `MoBIE`
+
+3. Restart Fiji
+
+4. In Fiji go to `Plugins › MoBIE › Open › Open MoBIE Project...` and enter:
+- `Project URI`: https://github.com/cyrilcros/platybrowser-project-2025
+- `Fetch Data Preferentially From`: Remote
+- `( S3 Access key )`: _Leave empty_
+- `( S3 Secret key )`: _Leave empty_
+
+Please note that the Fiji Menu entry *Open Platybrowser* will open an old version that does not contain the new unpublished data.
 
 ## Data storage - edited August 6th 2025
 
