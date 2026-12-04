@@ -31,3 +31,6 @@ tmp_plots/
 
 # git worktrees
 .worktrees/
+
+# submitted manuscript — kept locally, not part of the resource
+manuscript*.pdf
