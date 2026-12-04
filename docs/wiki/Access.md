@@ -6,8 +6,13 @@ or, when editing, point MoBIE at a local clone.
 
 ## 1. Install Fiji
 
-Download Fiji for your platform from <https://fiji.sc> and unpack it. Fiji ships
-its own Java, so no separate JDK is needed.
+Install the **stable** distribution of Fiji:
+
+- [macOS](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-macosx-jdk.zip)
+- [Linux](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-linux64-jdk.zip)
+- [Windows](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-win64-jdk.zip)
+
+Fiji ships its own Java, so no separate JDK is needed.
 
 ## 2. Add the MoBIE update site
 
@@ -20,21 +25,33 @@ In Fiji: `Help › Update…`, then:
 
 ![Help › Update…, Manage Update Sites, tick MoBIE](docs_images/installing_mobie.png)
 
-`Plugins › MoBIE › Open MoBIE Project…` should then appear in the menu.
+`Plugins › MoBIE › Open › Open MoBIE Project…` should then appear in the menu.
 
-<!-- TODO(cyril): minimum MoBIE version the project needs. Reviewers may be on an
-     older Fiji from their institution's mirror. -->
+## 3. Open the project
 
-## 3. Open the published project
+`Plugins › MoBIE › Open › Open MoBIE Project…` and enter:
 
-`Plugins › MoBIE › Open MoBIE Project…` and enter the project URL:
-
-```
-https://github.com/mobie/platybrowser-project
-```
+| Field | Value |
+|---|---|
+| Project URI | `https://github.com/cyrilcros/platybrowser-project-2025` |
+| Fetch Data Preferentially From | `Remote` |
+| S3 Access key | *leave empty* |
+| S3 Secret key | *leave empty* |
 
 The default dataset is `platybrowser_6dpf`. MoBIE reads `data/project.json`,
 then the dataset's `dataset.json`, and only then the image voxels.
+
+**Note:** the Fiji menu entry *Open Platybrowser* opens the old published
+version, without the new data. Use the project URI above.
+
+## Before publication
+
+This project is served from the 2025 repository while the following are still
+open:
+
+- move the image data to OME-Zarr v3
+- host the data at EBI BioImaging
+- serve from the main PlatyBrowser path, so *Open Platybrowser* opens this data
 
 ## Where the voxels come from
 
@@ -55,7 +72,7 @@ EM volume is large.
 Useful when editing views or tables:
 
 ```bash
-git clone https://github.com/mobie/platybrowser-project.git
+git clone https://github.com/cyrilcros/platybrowser-project-2025.git
 ```
 
 ```

@@ -13,7 +13,8 @@ The project follows the [MoBIE project specification](https://mobie.github.io/sp
   - `dataset.json` — sources and views,
   - `images/local/` — BDV XML metadata for images on EMBL filesystems,
   - `images/bdv-n5-s3/` — BDV XML metadata for the same images in object storage,
-  - `tables/` — one directory per segmentation, TSV files of derived attributes.
+  - `tables/` — one directory per segmentation, TSV files of derived attributes,
+  - `misc/` — miscellaneous data (bookmarks, extra views).
 - `2025_scripts/` — generators for views, tables and probe metadata.
 - `2026_views_curated/` — handcrafted cell type views, synced into `dataset.json`.
 - `docs/wiki/` — this documentation.
@@ -43,6 +44,9 @@ table directory needs a `default.tsv` with the spatial columns: `label_id`,
 `anchor_x/y/z`, `bb_min_x/y/z`, `bb_max_x/y/z`. Additional columns carry gene
 expression, morphology clusters, cell type probabilities, and so on.
 `label_id` is the segmentation mask identifier and must never change.
+
+When tables do not change between dataset versions, they can be relative
+soft-links into the older version instead of copies.
 
 ## Legacy scripts (2019–2021)
 
