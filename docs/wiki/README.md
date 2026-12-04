@@ -18,9 +18,22 @@ wiki is populated by copying this directory over:
 
 ```bash
 git clone https://github.com/cyrilcros/platybrowser-project-2025.wiki.git /tmp/pb-wiki
-cp docs/wiki/*.md /tmp/pb-wiki/        # DRAFT.md and this README excluded
+cp docs/wiki/*.md /tmp/pb-wiki/             # DRAFT.md and this README excluded
+cp -r docs/wiki/docs_images /tmp/pb-wiki/
 cd /tmp/pb-wiki && git add -A && git commit -m "Sync wiki from docs/wiki" && git push
 ```
+
+## Images
+
+Put screenshots and figures in **`docs_images/`** — drop them in as they come,
+any filename. Reference them from a page with a relative path:
+
+```markdown
+![The display panel](docs_images/display-panel.png)
+```
+
+`docs_images/` is copied along with the pages, so the same relative path works
+in the repository and in the published wiki.
 
 The wiki repository does not exist yet — it is created when the first page is
 saved in the web UI (or by pushing to that URL).

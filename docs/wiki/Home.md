@@ -17,9 +17,9 @@ The viewer originally built for this project was spun off as its own thing in a
 Here we introduce a large update: nuclei have been assigned a cell type identity
 by a spatial transcriptomics approach. We combined the EM atlas with a single
 nucleus transcriptomics atlas, using cleverly registered HCR as a bridging
-modality.
-
-<!-- TODO(cyril): citation for the 2025 update, once it is public. -->
+modality (Oel, Cros *et al.*, "A whole-body cell type atlas mapped into an
+electron microscopy volume of an annelid worm", bioRxiv 2025,
+[doi:10.1101/2025.10.30.685666](https://www.biorxiv.org/content/10.1101/2025.10.30.685666v1)).
 
 ## Start here
 
