@@ -6885,6 +6885,842 @@
       "description": "",
       "uiSelectionGroup": "Figures 2026 Submission"
     },
+    "Fig 4A: fg-polmspMN": {
+      "uiSelectionGroup": "example Figure panels",
+      "sourceDisplays": [
+        {
+          "segmentationDisplay": {
+            "sources": [
+              "nuclei"
+            ],
+            "selectedSegmentIds": [
+              "nuclei;0;2848",
+              "nuclei;0;2977",
+              "nuclei;0;3393",
+              "nuclei;0;3440",
+              "nuclei;0;3441",
+              "nuclei;0;6465",
+              "nuclei;0;6466",
+              "nuclei;0;6718",
+              "nuclei;0;6931",
+              "nuclei;0;6937",
+              "nuclei;0;6983",
+              "nuclei;0;7960",
+              "nuclei;0;8257",
+              "nuclei;0;8484",
+              "nuclei;0;8486",
+              "nuclei;0;9671",
+              "nuclei;0;9702"
+            ],
+            "name": "nuclei"
+          }
+        }
+      ]
+    },
+    "Fig 4B: fg-myoMN": {
+      "uiSelectionGroup": "example Figure panels",
+      "sourceDisplays": [
+        {
+          "segmentationDisplay": {
+            "sources": [
+              "nuclei"
+            ],
+            "selectedSegmentIds": [
+              "nuclei;0;6669",
+              "nuclei;0;6671",
+              "nuclei;0;6672",
+              "nuclei;0;6700",
+              "nuclei;0;6703",
+              "nuclei;0;6710",
+              "nuclei;0;6714",
+              "nuclei;0;6717",
+              "nuclei;0;6743",
+              "nuclei;0;6744",
+              "nuclei;0;6745",
+              "nuclei;0;6746",
+              "nuclei;0;6747",
+              "nuclei;0;6748",
+              "nuclei;0;6749",
+              "nuclei;0;6751",
+              "nuclei;0;6752",
+              "nuclei;0;6754",
+              "nuclei;0;6755",
+              "nuclei;0;6760",
+              "nuclei;0;6896",
+              "nuclei;0;6945",
+              "nuclei;0;6947",
+              "nuclei;0;6948",
+              "nuclei;0;6951",
+              "nuclei;0;6953",
+              "nuclei;0;6957",
+              "nuclei;0;6977",
+              "nuclei;0;6978",
+              "nuclei;0;6979",
+              "nuclei;0;6980",
+              "nuclei;0;6981",
+              "nuclei;0;7174",
+              "nuclei;0;7176",
+              "nuclei;0;7177",
+              "nuclei;0;7195",
+              "nuclei;0;7196",
+              "nuclei;0;7201",
+              "nuclei;0;9645",
+              "nuclei;0;9807",
+              "nuclei;0;9810"
+            ],
+            "name": "nuclei"
+          }
+        }
+      ]
+    },
+    "Fig 4C: lringphMYO": {
+      "uiSelectionGroup": "example Figure panels",
+      "sourceDisplays": [
+        {
+          "segmentationDisplay": {
+            "sources": [
+              "nuclei"
+            ],
+            "selectedSegmentIds": [
+              "nuclei;0;111",
+              "nuclei;0;138",
+              "nuclei;0;163",
+              "nuclei;0;192",
+              "nuclei;0;372",
+              "nuclei;0;2612",
+              "nuclei;0;3297",
+              "nuclei;0;3549",
+              "nuclei;0;3601",
+              "nuclei;0;3618",
+              "nuclei;0;3924",
+              "nuclei;0;3992",
+              "nuclei;0;3999",
+              "nuclei;0;4008",
+              "nuclei;0;4201",
+              "nuclei;0;4207",
+              "nuclei;0;4212",
+              "nuclei;0;4256",
+              "nuclei;0;4288",
+              "nuclei;0;4290",
+              "nuclei;0;4327",
+              "nuclei;0;4329",
+              "nuclei;0;4332",
+              "nuclei;0;4344",
+              "nuclei;0;4349",
+              "nuclei;0;4360",
+              "nuclei;0;4540",
+              "nuclei;0;4543",
+              "nuclei;0;4546",
+              "nuclei;0;4550",
+              "nuclei;0;4553",
+              "nuclei;0;4554",
+              "nuclei;0;4584",
+              "nuclei;0;4586",
+              "nuclei;0;4623",
+              "nuclei;0;4656",
+              "nuclei;0;4659",
+              "nuclei;0;4660",
+              "nuclei;0;4671",
+              "nuclei;0;4689",
+              "nuclei;0;4723",
+              "nuclei;0;4726",
+              "nuclei;0;4733",
+              "nuclei;0;4848",
+              "nuclei;0;4852",
+              "nuclei;0;4854",
+              "nuclei;0;4873",
+              "nuclei;0;4954",
+              "nuclei;0;4979",
+              "nuclei;0;4988",
+              "nuclei;0;5153",
+              "nuclei;0;5290",
+              "nuclei;0;5291",
+              "nuclei;0;5426",
+              "nuclei;0;5511",
+              "nuclei;0;5513",
+              "nuclei;0;5516",
+              "nuclei;0;5543",
+              "nuclei;0;5589",
+              "nuclei;0;5591",
+              "nuclei;0;5627",
+              "nuclei;0;5687",
+              "nuclei;0;5712",
+              "nuclei;0;5713",
+              "nuclei;0;5784",
+              "nuclei;0;5790",
+              "nuclei;0;5791",
+              "nuclei;0;5797",
+              "nuclei;0;5881",
+              "nuclei;0;5910",
+              "nuclei;0;5927",
+              "nuclei;0;5966",
+              "nuclei;0;6044",
+              "nuclei;0;6048",
+              "nuclei;0;6219",
+              "nuclei;0;6299",
+              "nuclei;0;6411",
+              "nuclei;0;6418",
+              "nuclei;0;6484",
+              "nuclei;0;6556",
+              "nuclei;0;6560",
+              "nuclei;0;6673",
+              "nuclei;0;6727",
+              "nuclei;0;6742",
+              "nuclei;0;6778",
+              "nuclei;0;6779",
+              "nuclei;0;6788",
+              "nuclei;0;6795",
+              "nuclei;0;6797",
+              "nuclei;0;7001",
+              "nuclei;0;7024",
+              "nuclei;0;7189",
+              "nuclei;0;7221",
+              "nuclei;0;7222",
+              "nuclei;0;7232",
+              "nuclei;0;7234",
+              "nuclei;0;7235",
+              "nuclei;0;7340",
+              "nuclei;0;7525",
+              "nuclei;0;7786",
+              "nuclei;0;9373",
+              "nuclei;0;9805",
+              "nuclei;0;9991",
+              "nuclei;0;10030",
+              "nuclei;0;10427",
+              "nuclei;0;10690",
+              "nuclei;0;10942",
+              "nuclei;0;11037",
+              "nuclei;0;11096",
+              "nuclei;0;11220",
+              "nuclei;0;11221",
+              "nuclei;0;110",
+              "nuclei;0;122",
+              "nuclei;0;128",
+              "nuclei;0;134",
+              "nuclei;0;146",
+              "nuclei;0;165",
+              "nuclei;0;187",
+              "nuclei;0;3925",
+              "nuclei;0;4064",
+              "nuclei;0;4335",
+              "nuclei;0;4336",
+              "nuclei;0;4342",
+              "nuclei;0;4549",
+              "nuclei;0;4552",
+              "nuclei;0;4567",
+              "nuclei;0;4612",
+              "nuclei;0;4622",
+              "nuclei;0;4662",
+              "nuclei;0;4663",
+              "nuclei;0;4664",
+              "nuclei;0;4864",
+              "nuclei;0;4865",
+              "nuclei;0;4868",
+              "nuclei;0;4872",
+              "nuclei;0;4924",
+              "nuclei;0;4955",
+              "nuclei;0;5018",
+              "nuclei;0;5166",
+              "nuclei;0;5170",
+              "nuclei;0;5171",
+              "nuclei;0;5173",
+              "nuclei;0;5207",
+              "nuclei;0;5210",
+              "nuclei;0;5235",
+              "nuclei;0;5236",
+              "nuclei;0;5247",
+              "nuclei;0;5262",
+              "nuclei;0;5285",
+              "nuclei;0;5287",
+              "nuclei;0;5432",
+              "nuclei;0;5436",
+              "nuclei;0;5439",
+              "nuclei;0;5478",
+              "nuclei;0;5479",
+              "nuclei;0;5503",
+              "nuclei;0;5504",
+              "nuclei;0;5505",
+              "nuclei;0;5545",
+              "nuclei;0;5546",
+              "nuclei;0;5664",
+              "nuclei;0;5692",
+              "nuclei;0;5709",
+              "nuclei;0;5710",
+              "nuclei;0;5711",
+              "nuclei;0;5737",
+              "nuclei;0;5761",
+              "nuclei;0;5793",
+              "nuclei;0;5913",
+              "nuclei;0;5922",
+              "nuclei;0;5926",
+              "nuclei;0;5967",
+              "nuclei;0;5987",
+              "nuclei;0;5988",
+              "nuclei;0;6014",
+              "nuclei;0;6041",
+              "nuclei;0;6047",
+              "nuclei;0;6049",
+              "nuclei;0;6162",
+              "nuclei;0;6164",
+              "nuclei;0;6167",
+              "nuclei;0;6168",
+              "nuclei;0;6222",
+              "nuclei;0;6244",
+              "nuclei;0;6245",
+              "nuclei;0;6247",
+              "nuclei;0;6294",
+              "nuclei;0;6296",
+              "nuclei;0;6298",
+              "nuclei;0;6301",
+              "nuclei;0;6416",
+              "nuclei;0;6482",
+              "nuclei;0;6483",
+              "nuclei;0;6486",
+              "nuclei;0;6501",
+              "nuclei;0;6531",
+              "nuclei;0;6552",
+              "nuclei;0;6557",
+              "nuclei;0;6561",
+              "nuclei;0;6563",
+              "nuclei;0;6725",
+              "nuclei;0;6726",
+              "nuclei;0;6777",
+              "nuclei;0;6780",
+              "nuclei;0;6799",
+              "nuclei;0;6962",
+              "nuclei;0;6963",
+              "nuclei;0;7002",
+              "nuclei;0;7005",
+              "nuclei;0;7020",
+              "nuclei;0;7021",
+              "nuclei;0;7023",
+              "nuclei;0;7025",
+              "nuclei;0;7027",
+              "nuclei;0;7229",
+              "nuclei;0;7341",
+              "nuclei;0;7357",
+              "nuclei;0;8901",
+              "nuclei;0;8982",
+              "nuclei;0;9122",
+              "nuclei;0;9172"
+            ],
+            "name": "nuclei"
+          }
+        }
+      ]
+    },
+    "Fig 4D: gnathoblasts": {
+      "uiSelectionGroup": "example Figure panels",
+      "sourceDisplays": [
+        {
+          "segmentationDisplay": {
+            "sources": [
+              "nuclei"
+            ],
+            "selectedSegmentIds": [
+              "nuclei;0;129",
+              "nuclei;0;143",
+              "nuclei;0;152",
+              "nuclei;0;154",
+              "nuclei;0;170",
+              "nuclei;0;4860",
+              "nuclei;0;4862",
+              "nuclei;0;4910",
+              "nuclei;0;4958",
+              "nuclei;0;4962",
+              "nuclei;0;4971",
+              "nuclei;0;5196",
+              "nuclei;0;5202",
+              "nuclei;0;5204",
+              "nuclei;0;5205",
+              "nuclei;0;5240",
+              "nuclei;0;5474",
+              "nuclei;0;5475",
+              "nuclei;0;5496",
+              "nuclei;0;5508",
+              "nuclei;0;5509",
+              "nuclei;0;5510",
+              "nuclei;0;5693",
+              "nuclei;0;5697",
+              "nuclei;0;5698",
+              "nuclei;0;5700",
+              "nuclei;0;5701",
+              "nuclei;0;5704",
+              "nuclei;0;5705",
+              "nuclei;0;5706",
+              "nuclei;0;5707",
+              "nuclei;0;5731",
+              "nuclei;0;5743",
+              "nuclei;0;5744",
+              "nuclei;0;5746",
+              "nuclei;0;5747",
+              "nuclei;0;5749",
+              "nuclei;0;5750",
+              "nuclei;0;5757",
+              "nuclei;0;5788",
+              "nuclei;0;5919",
+              "nuclei;0;5956",
+              "nuclei;0;5958",
+              "nuclei;0;5960",
+              "nuclei;0;5961",
+              "nuclei;0;5962",
+              "nuclei;0;5964",
+              "nuclei;0;5965",
+              "nuclei;0;5992",
+              "nuclei;0;5994",
+              "nuclei;0;5996",
+              "nuclei;0;5997",
+              "nuclei;0;5999",
+              "nuclei;0;6001",
+              "nuclei;0;6002",
+              "nuclei;0;6045",
+              "nuclei;0;6046",
+              "nuclei;0;6204",
+              "nuclei;0;6256",
+              "nuclei;0;6267",
+              "nuclei;0;6458",
+              "nuclei;0;6462",
+              "nuclei;0;6464",
+              "nuclei;0;6470",
+              "nuclei;0;6471",
+              "nuclei;0;6473",
+              "nuclei;0;6474",
+              "nuclei;0;6705",
+              "nuclei;0;6708",
+              "nuclei;0;6709",
+              "nuclei;0;6753",
+              "nuclei;0;6767",
+              "nuclei;0;6939",
+              "nuclei;0;10773"
+            ],
+            "name": "nuclei"
+          }
+        }
+      ]
+    },
+    "Fig 4E: actmecR": {
+      "uiSelectionGroup": "example Figure panels",
+      "sourceDisplays": [
+        {
+          "segmentationDisplay": {
+            "sources": [
+              "nuclei"
+            ],
+            "selectedSegmentIds": [
+              "nuclei;0;263",
+              "nuclei;0;545",
+              "nuclei;0;3117",
+              "nuclei;0;3299",
+              "nuclei;0;3310",
+              "nuclei;0;3312",
+              "nuclei;0;3492",
+              "nuclei;0;3495",
+              "nuclei;0;3546",
+              "nuclei;0;3619",
+              "nuclei;0;3844",
+              "nuclei;0;3848",
+              "nuclei;0;3918",
+              "nuclei;0;3986",
+              "nuclei;0;3989",
+              "nuclei;0;4189",
+              "nuclei;0;4264",
+              "nuclei;0;8083"
+            ],
+            "name": "nuclei"
+          }
+        }
+      ]
+    },
+    "Fig 4F: circorMYO": {
+      "uiSelectionGroup": "example Figure panels",
+      "sourceDisplays": [
+        {
+          "segmentationDisplay": {
+            "sources": [
+              "nuclei"
+            ],
+            "selectedSegmentIds": [
+              "nuclei;0;102",
+              "nuclei;0;133",
+              "nuclei;0;135",
+              "nuclei;0;137",
+              "nuclei;0;158",
+              "nuclei;0;811",
+              "nuclei;0;886",
+              "nuclei;0;1040",
+              "nuclei;0;1043",
+              "nuclei;0;1329",
+              "nuclei;0;2643",
+              "nuclei;0;3929",
+              "nuclei;0;4547",
+              "nuclei;0;4653",
+              "nuclei;0;4654",
+              "nuclei;0;4866",
+              "nuclei;0;4953",
+              "nuclei;0;4981",
+              "nuclei;0;4984",
+              "nuclei;0;5016",
+              "nuclei;0;5022",
+              "nuclei;0;5209",
+              "nuclei;0;5211",
+              "nuclei;0;5250",
+              "nuclei;0;5284",
+              "nuclei;0;5440",
+              "nuclei;0;5464",
+              "nuclei;0;5477",
+              "nuclei;0;5506",
+              "nuclei;0;5507",
+              "nuclei;0;5514",
+              "nuclei;0;5515",
+              "nuclei;0;5552",
+              "nuclei;0;5660",
+              "nuclei;0;5666",
+              "nuclei;0;5689",
+              "nuclei;0;5738",
+              "nuclei;0;5783",
+              "nuclei;0;5787",
+              "nuclei;0;5917",
+              "nuclei;0;5920",
+              "nuclei;0;5947",
+              "nuclei;0;5989",
+              "nuclei;0;5993",
+              "nuclei;0;6170",
+              "nuclei;0;6415",
+              "nuclei;0;6443",
+              "nuclei;0;6447",
+              "nuclei;0;7188",
+              "nuclei;0;7194",
+              "nuclei;0;7202",
+              "nuclei;0;7352",
+              "nuclei;0;7540",
+              "nuclei;0;8785",
+              "nuclei;0;8787",
+              "nuclei;0;9592"
+            ],
+            "name": "nuclei"
+          }
+        }
+      ]
+    },
+    "Fig 4G: ll-tmecR": {
+      "uiSelectionGroup": "example Figure panels",
+      "sourceDisplays": [
+        {
+          "segmentationDisplay": {
+            "sources": [
+              "nuclei"
+            ],
+            "selectedSegmentIds": [
+              "nuclei;0;917",
+              "nuclei;0;979",
+              "nuclei;0;2655",
+              "nuclei;0;2691",
+              "nuclei;0;3021",
+              "nuclei;0;3334",
+              "nuclei;0;3634",
+              "nuclei;0;3655",
+              "nuclei;0;4188",
+              "nuclei;0;4191",
+              "nuclei;0;4194",
+              "nuclei;0;4197",
+              "nuclei;0;4199",
+              "nuclei;0;4260",
+              "nuclei;0;4263",
+              "nuclei;0;4531",
+              "nuclei;0;4534",
+              "nuclei;0;4588",
+              "nuclei;0;4589",
+              "nuclei;0;4591",
+              "nuclei;0;5760",
+              "nuclei;0;11325"
+            ],
+            "name": "nuclei"
+          }
+        }
+      ]
+    },
+    "Fig 4H: GABAintpIN + fg-cIN": {
+      "uiSelectionGroup": "example Figure panels",
+      "sourceDisplays": [
+        {
+          "segmentationDisplay": {
+            "sources": [
+              "nuclei"
+            ],
+            "selectedSegmentIds": [
+              "nuclei;0;24",
+              "nuclei;0;25",
+              "nuclei;0;29",
+              "nuclei;0;31",
+              "nuclei;0;167",
+              "nuclei;0;641",
+              "nuclei;0;646",
+              "nuclei;0;679",
+              "nuclei;0;689",
+              "nuclei;0;693",
+              "nuclei;0;698",
+              "nuclei;0;701",
+              "nuclei;0;702",
+              "nuclei;0;814",
+              "nuclei;0;815",
+              "nuclei;0;817",
+              "nuclei;0;818",
+              "nuclei;0;822",
+              "nuclei;0;824",
+              "nuclei;0;825",
+              "nuclei;0;876",
+              "nuclei;0;879",
+              "nuclei;0;880",
+              "nuclei;0;881",
+              "nuclei;0;882",
+              "nuclei;0;884",
+              "nuclei;0;887",
+              "nuclei;0;888",
+              "nuclei;0;889",
+              "nuclei;0;890",
+              "nuclei;0;896",
+              "nuclei;0;1050",
+              "nuclei;0;1051",
+              "nuclei;0;1052",
+              "nuclei;0;1054",
+              "nuclei;0;1055",
+              "nuclei;0;1056",
+              "nuclei;0;1059",
+              "nuclei;0;1061",
+              "nuclei;0;1123",
+              "nuclei;0;1124",
+              "nuclei;0;1125",
+              "nuclei;0;1127",
+              "nuclei;0;1128",
+              "nuclei;0;1130",
+              "nuclei;0;1131",
+              "nuclei;0;1132",
+              "nuclei;0;1133",
+              "nuclei;0;1134",
+              "nuclei;0;1136",
+              "nuclei;0;1138",
+              "nuclei;0;1140",
+              "nuclei;0;1143",
+              "nuclei;0;1149",
+              "nuclei;0;1209",
+              "nuclei;0;1334",
+              "nuclei;0;1335",
+              "nuclei;0;1336",
+              "nuclei;0;1338",
+              "nuclei;0;1341",
+              "nuclei;0;1343",
+              "nuclei;0;1344",
+              "nuclei;0;1346",
+              "nuclei;0;1347",
+              "nuclei;0;1349",
+              "nuclei;0;1350",
+              "nuclei;0;1351",
+              "nuclei;0;1414",
+              "nuclei;0;1416",
+              "nuclei;0;1418",
+              "nuclei;0;1419",
+              "nuclei;0;1420",
+              "nuclei;0;1425",
+              "nuclei;0;1426",
+              "nuclei;0;1428",
+              "nuclei;0;1429",
+              "nuclei;0;1430",
+              "nuclei;0;1432",
+              "nuclei;0;1438",
+              "nuclei;0;1443",
+              "nuclei;0;1465",
+              "nuclei;0;1667",
+              "nuclei;0;1670",
+              "nuclei;0;1674",
+              "nuclei;0;1677",
+              "nuclei;0;1678",
+              "nuclei;0;1680",
+              "nuclei;0;1685",
+              "nuclei;0;1687",
+              "nuclei;0;1765",
+              "nuclei;0;1766",
+              "nuclei;0;1768",
+              "nuclei;0;1769",
+              "nuclei;0;1800",
+              "nuclei;0;1810",
+              "nuclei;0;1870",
+              "nuclei;0;1876",
+              "nuclei;0;1877",
+              "nuclei;0;2031",
+              "nuclei;0;2034",
+              "nuclei;0;2037",
+              "nuclei;0;2038",
+              "nuclei;0;2041",
+              "nuclei;0;2044",
+              "nuclei;0;2045",
+              "nuclei;0;2093",
+              "nuclei;0;2094",
+              "nuclei;0;2095",
+              "nuclei;0;2098",
+              "nuclei;0;2119",
+              "nuclei;0;2120",
+              "nuclei;0;2122",
+              "nuclei;0;2140",
+              "nuclei;0;2142",
+              "nuclei;0;2145",
+              "nuclei;0;2148",
+              "nuclei;0;2154",
+              "nuclei;0;2212",
+              "nuclei;0;2269",
+              "nuclei;0;2273",
+              "nuclei;0;2316",
+              "nuclei;0;2378",
+              "nuclei;0;2384",
+              "nuclei;0;2385",
+              "nuclei;0;2414",
+              "nuclei;0;2436",
+              "nuclei;0;2441",
+              "nuclei;0;2443",
+              "nuclei;0;2445",
+              "nuclei;0;2454",
+              "nuclei;0;2457",
+              "nuclei;0;2460",
+              "nuclei;0;2462",
+              "nuclei;0;2463",
+              "nuclei;0;2480",
+              "nuclei;0;2483",
+              "nuclei;0;2489",
+              "nuclei;0;2492",
+              "nuclei;0;2545",
+              "nuclei;0;2548",
+              "nuclei;0;2594",
+              "nuclei;0;2645",
+              "nuclei;0;2646",
+              "nuclei;0;2649",
+              "nuclei;0;2650",
+              "nuclei;0;2651",
+              "nuclei;0;2652",
+              "nuclei;0;2710",
+              "nuclei;0;2711",
+              "nuclei;0;2749",
+              "nuclei;0;2754",
+              "nuclei;0;2760",
+              "nuclei;0;2761",
+              "nuclei;0;2764",
+              "nuclei;0;2767",
+              "nuclei;0;2842",
+              "nuclei;0;2862",
+              "nuclei;0;3201",
+              "nuclei;0;4581",
+              "nuclei;0;4582",
+              "nuclei;0;4674",
+              "nuclei;0;4678",
+              "nuclei;0;4690",
+              "nuclei;0;4976",
+              "nuclei;0;5638",
+              "nuclei;0;5932",
+              "nuclei;0;6092",
+              "nuclei;0;6125",
+              "nuclei;0;6175",
+              "nuclei;0;6178",
+              "nuclei;0;6349",
+              "nuclei;0;6480",
+              "nuclei;0;6517",
+              "nuclei;0;6720",
+              "nuclei;0;6762",
+              "nuclei;0;6763",
+              "nuclei;0;6768",
+              "nuclei;0;6770",
+              "nuclei;0;6796",
+              "nuclei;0;6952",
+              "nuclei;0;6954",
+              "nuclei;0;6955",
+              "nuclei;0;6958",
+              "nuclei;0;6959",
+              "nuclei;0;6986",
+              "nuclei;0;6988",
+              "nuclei;0;6991",
+              "nuclei;0;6992",
+              "nuclei;0;6994",
+              "nuclei;0;6995",
+              "nuclei;0;6996",
+              "nuclei;0;6999",
+              "nuclei;0;7003",
+              "nuclei;0;7180",
+              "nuclei;0;7183",
+              "nuclei;0;7187",
+              "nuclei;0;7207",
+              "nuclei;0;7208",
+              "nuclei;0;7211",
+              "nuclei;0;7407",
+              "nuclei;0;8102",
+              "nuclei;0;8103",
+              "nuclei;0;8131",
+              "nuclei;0;8353",
+              "nuclei;0;8381",
+              "nuclei;0;8588",
+              "nuclei;0;8603",
+              "nuclei;0;8795",
+              "nuclei;0;10140",
+              "nuclei;0;10842",
+              "nuclei;0;10979",
+              "nuclei;0;11185",
+              "nuclei;0;4276",
+              "nuclei;0;4350",
+              "nuclei;0;4604",
+              "nuclei;0;4605",
+              "nuclei;0;5163",
+              "nuclei;0;5195",
+              "nuclei;0;6251",
+              "nuclei;0;6513",
+              "nuclei;0;2930",
+              "nuclei;0;3190",
+              "nuclei;0;4594",
+              "nuclei;0;4599",
+              "nuclei;0;4601",
+              "nuclei;0;4897",
+              "nuclei;0;4963"
+            ],
+            "name": "nuclei"
+          }
+        }
+      ]
+    },
+    "Fig 4K: essGLA": {
+      "uiSelectionGroup": "example Figure panels",
+      "sourceDisplays": [
+        {
+          "segmentationDisplay": {
+            "sources": [
+              "nuclei"
+            ],
+            "selectedSegmentIds": [
+              "nuclei;0;4680",
+              "nuclei;0;7320",
+              "nuclei;0;7397",
+              "nuclei;0;8001",
+              "nuclei;0;10046",
+              "nuclei;0;183",
+              "nuclei;0;3159",
+              "nuclei;0;3785",
+              "nuclei;0;4187",
+              "nuclei;0;4200",
+              "nuclei;0;4254",
+              "nuclei;0;4686",
+              "nuclei;0;6137",
+              "nuclei;0;6262",
+              "nuclei;0;6263",
+              "nuclei;0;6454",
+              "nuclei;0;6524",
+              "nuclei;0;6757",
+              "nuclei;0;6989",
+              "nuclei;0;7931",
+              "nuclei;0;8759",
+              "nuclei;0;8761",
+              "nuclei;0;8892",
+              "nuclei;0;9010",
+              "nuclei;0;10101"
+            ],
+            "name": "nuclei"
+          }
+        }
+      ]
+    },
     "clade10sub11__brain_palpae_Glu_mechSN_Pax258_Dach_detlev": {
       "sourceDisplays": [
         {
@@ -23765,7 +24601,7 @@
         }
       ]
     },
-    "clade1sub2": {
+    "ENT_1-2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23777,12 +24613,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub2"
+            "name": "ENT_1-2"
           }
         }
       ]
     },
-    "clade1sub3": {
+    "ENT_1-3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23794,12 +24630,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub3"
+            "name": "ENT_1-3"
           }
         }
       ]
     },
-    "clade1sub4": {
+    "digsENT": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23811,12 +24647,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub4"
+            "name": "digsENT"
           }
         }
       ]
     },
-    "clade1sub7": {
+    "hg-ENT": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23828,12 +24664,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub7"
+            "name": "hg-ENT"
           }
         }
       ]
     },
-    "clade1sub11": {
+    "ENT_1-11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23845,12 +24681,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub11"
+            "name": "ENT_1-11"
           }
         }
       ]
     },
-    "clade1sub12": {
+    "lipabsmENT": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23862,12 +24698,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub12"
+            "name": "lipabsmENT"
           }
         }
       ]
     },
-    "clade1sub13": {
+    "smENT 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23879,12 +24715,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub13"
+            "name": "smENT 1"
           }
         }
       ]
     },
-    "clade1sub14": {
+    "tdigbbENT": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23896,12 +24732,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub14"
+            "name": "tdigbbENT"
           }
         }
       ]
     },
-    "clade1sub16": {
+    "ENT_1-16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23913,12 +24749,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub16"
+            "name": "ENT_1-16"
           }
         }
       ]
     },
-    "clade1sub17": {
+    "smENT 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23930,12 +24766,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub17"
+            "name": "smENT 2"
           }
         }
       ]
     },
-    "clade1sub18": {
+    "smENT 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23947,12 +24783,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub18"
+            "name": "smENT 3"
           }
         }
       ]
     },
-    "clade1sub19": {
+    "eexcarbENT": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23964,12 +24800,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade1sub19"
+            "name": "eexcarbENT"
           }
         }
       ]
     },
-    "clade2sub2": {
+    "GLI_2-2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23981,12 +24817,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade2sub2"
+            "name": "GLI_2-2"
           }
         }
       ]
     },
-    "clade2sub3": {
+    "psypaxGLI": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -23998,12 +24834,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade2sub3"
+            "name": "psypaxGLI"
           }
         }
       ]
     },
-    "clade2sub6": {
+    "GLI_2-6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24015,12 +24851,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade2sub6"
+            "name": "GLI_2-6"
           }
         }
       ]
     },
-    "clade2sub7": {
+    "renimGLI": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24032,12 +24868,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade2sub7"
+            "name": "renimGLI"
           }
         }
       ]
     },
-    "clade2sub8": {
+    "GLI_2-8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24049,12 +24885,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade2sub8"
+            "name": "GLI_2-8"
           }
         }
       ]
     },
-    "clade2sub9": {
+    "GLI_2-9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24066,12 +24902,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade2sub9"
+            "name": "GLI_2-9"
           }
         }
       ]
     },
-    "clade2sub10": {
+    "escaINIM": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24083,12 +24919,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade2sub10"
+            "name": "escaINIM"
           }
         }
       ]
     },
-    "clade2sub12": {
+    "GLI_2-12": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24100,12 +24936,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade2sub12"
+            "name": "GLI_2-12"
           }
         }
       ]
     },
-    "clade3.1sub6": {
+    "MYO_3'1-6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24117,12 +24953,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub6"
+            "name": "MYO_3'1-6"
           }
         }
       ]
     },
-    "clade3.1sub7-16": {
+    "tr-longMYO": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24134,12 +24970,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub7-16"
+            "name": "tr-longMYO"
           }
         }
       ]
     },
-    "clade3.1sub11": {
+    "fg-longMYO": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24151,12 +24987,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub11"
+            "name": "fg-longMYO"
           }
         }
       ]
     },
-    "clade3.1sub14": {
+    "fg-lringphMYO 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24168,12 +25004,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub14"
+            "name": "fg-lringphMYO 1"
           }
         }
       ]
     },
-    "clade3.1sub18": {
+    "hg-ringMYO": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24185,12 +25021,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub18"
+            "name": "hg-ringMYO"
           }
         }
       ]
     },
-    "clade3.1sub23": {
+    "fg-mringMYO": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24202,12 +25038,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub23"
+            "name": "fg-mringMYO"
           }
         }
       ]
     },
-    "clade3.1sub24": {
+    "MYO_3'1-24": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24219,12 +25055,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub24"
+            "name": "MYO_3'1-24"
           }
         }
       ]
     },
-    "clade3.1sub27": {
+    "MYO_3'1-27": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24236,12 +25072,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub27"
+            "name": "MYO_3'1-27"
           }
         }
       ]
     },
-    "clade3.1sub32": {
+    "MYO_3'1-32": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24253,12 +25089,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub32"
+            "name": "MYO_3'1-32"
           }
         }
       ]
     },
-    "clade3.1sub34": {
+    "MYO_3'1-34": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24270,12 +25106,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub34"
+            "name": "MYO_3'1-34"
           }
         }
       ]
     },
-    "clade3.1sub38": {
+    "MYO_3'1-38": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24287,12 +25123,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub38"
+            "name": "MYO_3'1-38"
           }
         }
       ]
     },
-    "clade3.1sub41": {
+    "fg-lringphMYO 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24304,12 +25140,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub41"
+            "name": "fg-lringphMYO 2"
           }
         }
       ]
     },
-    "clade3.1sub42": {
+    "MYO_3'1-42": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24321,12 +25157,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub42"
+            "name": "MYO_3'1-42"
           }
         }
       ]
     },
-    "clade3.1sub44": {
+    "fg-dvringphMYO": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24338,12 +25174,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub44"
+            "name": "fg-dvringphMYO"
           }
         }
       ]
     },
-    "clade3.1sub45": {
+    "MYO_3'1-45": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24355,12 +25191,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub45"
+            "name": "MYO_3'1-45"
           }
         }
       ]
     },
-    "clade3.1sub46": {
+    "MYO_3'1-46": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24372,12 +25208,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub46"
+            "name": "MYO_3'1-46"
           }
         }
       ]
     },
-    "clade3.1sub47": {
+    "MYO_3'1-47": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24389,12 +25225,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub47"
+            "name": "MYO_3'1-47"
           }
         }
       ]
     },
-    "clade3.1sub48": {
+    "MYO_3'1-48": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24406,12 +25242,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub48"
+            "name": "MYO_3'1-48"
           }
         }
       ]
     },
-    "clade3.1sub49": {
+    "MYO_3'1-49": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24423,12 +25259,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub49"
+            "name": "MYO_3'1-49"
           }
         }
       ]
     },
-    "clade3.1sub50": {
+    "py-circanMYO": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24440,12 +25276,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub50"
+            "name": "py-circanMYO"
           }
         }
       ]
     },
-    "clade3.1sub51": {
+    "MYO_3'1-51": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24457,12 +25293,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub51"
+            "name": "MYO_3'1-51"
           }
         }
       ]
     },
-    "clade3.1sub52": {
+    "circorMYO": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24474,12 +25310,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub52"
+            "name": "circorMYO"
           }
         }
       ]
     },
-    "clade3.1sub53": {
+    "MYO_3'1-53": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24491,12 +25327,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub53"
+            "name": "MYO_3'1-53"
           }
         }
       ]
     },
-    "clade3.1sub54": {
+    "MYO_3'1-54": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24508,12 +25344,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub54"
+            "name": "MYO_3'1-54"
           }
         }
       ]
     },
-    "clade3.1sub55": {
+    "MYO_3'1-55": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24525,12 +25361,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub55"
+            "name": "MYO_3'1-55"
           }
         }
       ]
     },
-    "clade3.1sub56": {
+    "MYO_3'1-56": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24542,12 +25378,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub56"
+            "name": "MYO_3'1-56"
           }
         }
       ]
     },
-    "clade3.1sub57": {
+    "MYO_3'1-57": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24559,12 +25395,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub57"
+            "name": "MYO_3'1-57"
           }
         }
       ]
     },
-    "clade3.1sub58": {
+    "MYO_3'1-58": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24576,12 +25412,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.1sub58"
+            "name": "MYO_3'1-58"
           }
         }
       ]
     },
-    "clade3.2sub6-7": {
+    "COE_3'2-6'7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24593,12 +25429,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.2sub6-7"
+            "name": "COE_3'2-6'7"
           }
         }
       ]
     },
-    "clade3.2sub13": {
+    "entSM-MYO": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24610,12 +25446,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.2sub13"
+            "name": "entSM-MYO"
           }
         }
       ]
     },
-    "clade3.2sub14": {
+    "COE_3'2-14": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24627,12 +25463,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.2sub14"
+            "name": "COE_3'2-14"
           }
         }
       ]
     },
-    "clade3.2sub15": {
+    "axoSM-MYO": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24644,12 +25480,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.2sub15"
+            "name": "axoSM-MYO"
           }
         }
       ]
     },
-    "clade3.2sub16": {
+    "COE_3'2-16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24661,12 +25497,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.2sub16"
+            "name": "COE_3'2-16"
           }
         }
       ]
     },
-    "clade3.2sub17": {
+    "imrsCOE": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24678,12 +25514,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.2sub17"
+            "name": "imrsCOE"
           }
         }
       ]
     },
-    "clade3.2sub18": {
+    "manchCOE": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24695,12 +25531,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.2sub18"
+            "name": "manchCOE"
           }
         }
       ]
     },
-    "clade3.2sub20": {
+    "hvSM-MYO": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24712,12 +25548,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.2sub20"
+            "name": "hvSM-MYO"
           }
         }
       ]
     },
-    "clade3.2sub22": {
+    "lipstCOE": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24729,12 +25565,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade3.2sub22"
+            "name": "lipstCOE"
           }
         }
       ]
     },
-    "clade4sub3": {
+    "senMCC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24746,12 +25582,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade4sub3"
+            "name": "senMCC"
           }
         }
       ]
     },
-    "clade4sub5": {
+    "secMCC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24763,12 +25599,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade4sub5"
+            "name": "secMCC"
           }
         }
       ]
     },
-    "clade5sub5": {
+    "enepST": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24780,12 +25616,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade5sub5"
+            "name": "enepST"
           }
         }
       ]
     },
-    "clade5sub7": {
+    "secprimPROG": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24797,12 +25633,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade5sub7"
+            "name": "secprimPROG"
           }
         }
       ]
     },
-    "clade5sub9": {
+    "secmatPROG": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24814,12 +25650,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade5sub9"
+            "name": "secmatPROG"
           }
         }
       ]
     },
-    "clade5sub12": {
+    "chaePROG": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24831,12 +25667,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade5sub12"
+            "name": "chaePROG"
           }
         }
       ]
     },
-    "clade5sub13": {
+    "tustwaGLA": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24848,12 +25684,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade5sub13"
+            "name": "tustwaGLA"
           }
         }
       ]
     },
-    "clade5sub16": {
+    "fg-secPROG": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24865,12 +25701,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade5sub16"
+            "name": "fg-secPROG"
           }
         }
       ]
     },
-    "clade6sub7": {
+    "EPI_6-7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24882,12 +25718,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub7"
+            "name": "EPI_6-7"
           }
         }
       ]
     },
-    "clade6sub9": {
+    "EPI_6-9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24899,12 +25735,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub9"
+            "name": "EPI_6-9"
           }
         }
       ]
     },
-    "clade6sub11": {
+    "EPI_6-11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24916,12 +25752,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub11"
+            "name": "EPI_6-11"
           }
         }
       ]
     },
-    "clade6sub13": {
+    "EPI_6-13": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24933,12 +25769,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub13"
+            "name": "EPI_6-13"
           }
         }
       ]
     },
-    "clade6sub14": {
+    "EPI_6-14": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24950,12 +25786,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub14"
+            "name": "EPI_6-14"
           }
         }
       ]
     },
-    "clade6sub15": {
+    "palpalEP": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24967,12 +25803,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub15"
+            "name": "palpalEP"
           }
         }
       ]
     },
-    "clade6sub16": {
+    "EPI_6-16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -24984,12 +25820,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub16"
+            "name": "EPI_6-16"
           }
         }
       ]
     },
-    "clade6sub17": {
+    "EPI_6-17": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25001,12 +25837,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub17"
+            "name": "EPI_6-17"
           }
         }
       ]
     },
-    "clade6sub19": {
+    "EPI_6-19": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25018,12 +25854,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub19"
+            "name": "EPI_6-19"
           }
         }
       ]
     },
-    "clade6sub21": {
+    "EPI_6-21": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25035,12 +25871,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub21"
+            "name": "EPI_6-21"
           }
         }
       ]
     },
-    "clade6sub22": {
+    "fg-EPI 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25052,12 +25888,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub22"
+            "name": "fg-EPI 1"
           }
         }
       ]
     },
-    "clade6sub23": {
+    "EPI_6-23": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25069,12 +25905,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub23"
+            "name": "EPI_6-23"
           }
         }
       ]
     },
-    "clade6sub24": {
+    "EPI_6-23 (clade6sub24)": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25086,12 +25922,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub24"
+            "name": "EPI_6-23 (clade6sub24)"
           }
         }
       ]
     },
-    "clade6sub25": {
+    "aporemEP": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25103,12 +25939,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub25"
+            "name": "aporemEP"
           }
         }
       ]
     },
-    "clade6sub26": {
+    "metaEP": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25120,12 +25956,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub26"
+            "name": "metaEP"
           }
         }
       ]
     },
-    "clade6sub27": {
+    "strrEP": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25137,12 +25973,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub27"
+            "name": "strrEP"
           }
         }
       ]
     },
-    "clade6sub28": {
+    "cassEP": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25154,12 +25990,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade6sub28"
+            "name": "cassEP"
           }
         }
       ]
     },
-    "clade7sub6": {
+    "ebsINIM": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25171,12 +26007,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade7sub6"
+            "name": "ebsINIM"
           }
         }
       ]
     },
-    "clade7sub7": {
+    "strtrEP": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25188,12 +26024,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade7sub7"
+            "name": "strtrEP"
           }
         }
       ]
     },
-    "clade7sub8": {
+    "sglyrEP": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25205,12 +26041,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade7sub8"
+            "name": "sglyrEP"
           }
         }
       ]
     },
-    "clade7sub10": {
+    "macINIM": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25222,12 +26058,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade7sub10"
+            "name": "macINIM"
           }
         }
       ]
     },
-    "clade8sub60": {
+    "d-cPRC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25239,12 +26075,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade8sub60"
+            "name": "d-cPRC"
           }
         }
       ]
     },
-    "clade8sub63": {
+    "SNSC 13": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25256,12 +26092,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade8sub63"
+            "name": "SNSC 13"
           }
         }
       ]
     },
-    "clade9sub4": {
+    "MBdcvpN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25273,12 +26109,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub4"
+            "name": "MBdcvpN 2"
           }
         }
       ]
     },
-    "clade9sub7": {
+    "compN 7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25290,12 +26126,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub7"
+            "name": "compN 7"
           }
         }
       ]
     },
-    "clade9sub8": {
+    "N_9-8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25307,12 +26143,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub8"
+            "name": "N_9-8"
           }
         }
       ]
     },
-    "clade9sub10": {
+    "MBdcvpN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25324,12 +26160,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub10"
+            "name": "MBdcvpN 1"
           }
         }
       ]
     },
-    "clade9sub11": {
+    "compN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25341,12 +26177,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub11"
+            "name": "compN 1"
           }
         }
       ]
     },
-    "clade9sub12": {
+    "compN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25358,12 +26194,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub12"
+            "name": "compN 2"
           }
         }
       ]
     },
-    "clade9sub13": {
+    "compN 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25375,12 +26211,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub13"
+            "name": "compN 3"
           }
         }
       ]
     },
-    "clade9sub14": {
+    "compN 4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25392,12 +26228,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub14"
+            "name": "compN 4"
           }
         }
       ]
     },
-    "clade9sub15": {
+    "progPRC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25409,12 +26245,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub15"
+            "name": "progPRC"
           }
         }
       ]
     },
-    "clade9sub16": {
+    "SNSC 16": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25426,12 +26262,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub16"
+            "name": "SNSC 16"
           }
         }
       ]
     },
-    "clade9sub17": {
+    "SNSC 17": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25443,12 +26279,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub17"
+            "name": "SNSC 17"
           }
         }
       ]
     },
-    "clade9sub19": {
+    "N_9-19": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25460,12 +26296,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub19"
+            "name": "N_9-19"
           }
         }
       ]
     },
-    "clade9sub20": {
+    "compN 5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25477,12 +26313,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub20"
+            "name": "compN 5"
           }
         }
       ]
     },
-    "clade9sub21": {
+    "compN 6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25494,12 +26330,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub21"
+            "name": "compN 6"
           }
         }
       ]
     },
-    "clade9sub22": {
+    "modpIN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25511,12 +26347,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade9sub22"
+            "name": "modpIN"
           }
         }
       ]
     },
-    "clade10sub3subsub5-9": {
+    "colR": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25528,12 +26364,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub3subsub5-9"
+            "name": "colR"
           }
         }
       ]
     },
-    "clade10sub7subsub4": {
+    "MB-DA-tmecR": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25545,12 +26381,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub7subsub4"
+            "name": "MB-DA-tmecR"
           }
         }
       ]
     },
-    "clade10sub8": {
+    "progmecR 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25562,12 +26398,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub8"
+            "name": "progmecR 3"
           }
         }
       ]
     },
-    "clade10sub9": {
+    "polmmecR": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25579,12 +26415,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub9"
+            "name": "polmmecR"
           }
         }
       ]
     },
-    "clade10sub10": {
+    "ll-tmecR": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25596,12 +26432,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub10"
+            "name": "ll-tmecR"
           }
         }
       ]
     },
-    "clade10sub11": {
+    "vs-tmecR": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25613,12 +26449,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub11"
+            "name": "vs-tmecR"
           }
         }
       ]
     },
-    "clade10sub13": {
+    "emecR 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25630,12 +26466,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub13"
+            "name": "emecR 1"
           }
         }
       ]
     },
-    "clade10sub14": {
+    "m-tmecR": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25647,12 +26483,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub14"
+            "name": "m-tmecR"
           }
         }
       ]
     },
-    "clade10sub15": {
+    "progmecR 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25664,12 +26500,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub15"
+            "name": "progmecR 1"
           }
         }
       ]
     },
-    "clade10sub19": {
+    "emecR 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25681,12 +26517,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub19"
+            "name": "emecR 3"
           }
         }
       ]
     },
-    "clade10sub20": {
+    "emecR 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25698,12 +26534,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub20"
+            "name": "emecR 2"
           }
         }
       ]
     },
-    "clade10sub21": {
+    "progmecR 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25715,12 +26551,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub21"
+            "name": "progmecR 2"
           }
         }
       ]
     },
-    "clade10sub22": {
+    "inhR": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25732,12 +26568,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub22"
+            "name": "inhR"
           }
         }
       ]
     },
-    "clade10sub24": {
+    "actmecR": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25749,12 +26585,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub24"
+            "name": "actmecR"
           }
         }
       ]
     },
-    "clade10sub25": {
+    "fg-tmecR": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25766,12 +26602,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade10sub25"
+            "name": "fg-tmecR"
           }
         }
       ]
     },
-    "clade11sub1subsub9": {
+    "N_11-1-9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25783,12 +26619,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub1subsub9"
+            "name": "N_11-1-9"
           }
         }
       ]
     },
-    "clade11sub1subsub10": {
+    "N_11-1-10": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25800,12 +26636,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub1subsub10"
+            "name": "N_11-1-10"
           }
         }
       ]
     },
-    "clade11sub3subsub7": {
+    "SNSC 4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25817,12 +26653,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub3subsub7"
+            "name": "SNSC 4"
           }
         }
       ]
     },
-    "clade11sub3subsub8": {
+    "SNSC 5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25834,12 +26670,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub3subsub8"
+            "name": "SNSC 5"
           }
         }
       ]
     },
-    "clade11sub3subsub9": {
+    "SNSC 6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25851,12 +26687,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub3subsub9"
+            "name": "SNSC 6"
           }
         }
       ]
     },
-    "clade11sub4subsub2-5-8": {
+    "NOsPRC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25868,12 +26704,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub4subsub2-5-8"
+            "name": "NOsPRC"
           }
         }
       ]
     },
-    "clade11sub4subsub6": {
+    "LLE-cPRC3-4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25885,12 +26721,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub4subsub6"
+            "name": "LLE-cPRC3-4"
           }
         }
       ]
     },
-    "clade11sub4subsub7": {
+    "PRC 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25902,12 +26738,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub4subsub7"
+            "name": "PRC 2"
           }
         }
       ]
     },
-    "clade11sub4subsub9": {
+    "MBpcdpN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25919,12 +26755,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub4subsub9"
+            "name": "MBpcdpN"
           }
         }
       ]
     },
-    "clade11sub5subsub4": {
+    "N_11-5-4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25936,12 +26772,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub5subsub4"
+            "name": "N_11-5-4"
           }
         }
       ]
     },
-    "clade11sub5subsub5": {
+    "N_11-5-5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25953,12 +26789,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub5subsub5"
+            "name": "N_11-5-5"
           }
         }
       ]
     },
-    "clade11sub5subsub8": {
+    "fg-myoMN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25970,12 +26806,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub5subsub8"
+            "name": "fg-myoMN"
           }
         }
       ]
     },
-    "clade11sub5subsub9": {
+    "N_11-5-9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -25987,12 +26823,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub5subsub9"
+            "name": "N_11-5-9"
           }
         }
       ]
     },
-    "clade11sub5subsub10": {
+    "ls-cIN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26004,12 +26840,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub5subsub10"
+            "name": "ls-cIN"
           }
         }
       ]
     },
-    "clade11sub6subsub6": {
+    "pyg-envmcSN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26021,12 +26857,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub6subsub6"
+            "name": "pyg-envmcSN"
           }
         }
       ]
     },
-    "clade11sub6subsub7": {
+    "envmpSN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26038,12 +26874,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub6subsub7"
+            "name": "envmpSN 1"
           }
         }
       ]
     },
-    "clade11sub6subsub8": {
+    "hd-envmcSN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26055,12 +26891,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub6subsub8"
+            "name": "hd-envmcSN"
           }
         }
       ]
     },
-    "clade11sub6subsub9": {
+    "senIN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26072,12 +26908,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub6subsub9"
+            "name": "senIN 2"
           }
         }
       ]
     },
-    "clade11sub6subsub10": {
+    "N_11-6-10": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26089,12 +26925,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub6subsub10"
+            "name": "N_11-6-10"
           }
         }
       ]
     },
-    "clade11sub6subsub11": {
+    "viscmodSN 4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26106,12 +26942,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub6subsub11"
+            "name": "viscmodSN 4"
           }
         }
       ]
     },
-    "clade11sub6subsub12": {
+    "senIN 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26123,12 +26959,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub6subsub12"
+            "name": "senIN 3"
           }
         }
       ]
     },
-    "clade11sub7subsub1-4": {
+    "N_11-7-1'4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26140,12 +26976,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub7subsub1-4"
+            "name": "N_11-7-1'4"
           }
         }
       ]
     },
-    "clade11sub7subsub6": {
+    "scompN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26157,12 +26993,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub7subsub6"
+            "name": "scompN"
           }
         }
       ]
     },
-    "clade11sub7subsub7": {
+    "modSNSC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26174,12 +27010,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub7subsub7"
+            "name": "modSNSC"
           }
         }
       ]
     },
-    "clade11sub7subsub9": {
+    "N_11-7-9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26191,12 +27027,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub7subsub9"
+            "name": "N_11-7-9"
           }
         }
       ]
     },
-    "clade11sub8subsub0": {
+    "N_11-8-0": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26208,12 +27044,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub8subsub0"
+            "name": "N_11-8-0"
           }
         }
       ]
     },
-    "clade11sub8subsub1-4": {
+    "brMN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26225,12 +27061,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub8subsub1-4"
+            "name": "brMN"
           }
         }
       ]
     },
-    "clade11sub8subsub8": {
+    "5HT-MBpdMN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26242,12 +27078,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub8subsub8"
+            "name": "5HT-MBpdMN"
           }
         }
       ]
     },
-    "clade11sub8subsub9": {
+    "N_11-8-9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26259,12 +27095,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub8subsub9"
+            "name": "N_11-8-9"
           }
         }
       ]
     },
-    "clade11sub9subsub3": {
+    "N_11-9-3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26276,12 +27112,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub9subsub3"
+            "name": "N_11-9-3"
           }
         }
       ]
     },
-    "clade11sub9subsub4": {
+    "N_11-9-4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26293,12 +27129,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub9subsub4"
+            "name": "N_11-9-4"
           }
         }
       ]
     },
-    "clade11sub9subsub8": {
+    "N_11-9-8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26310,12 +27146,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub9subsub8"
+            "name": "N_11-9-8"
           }
         }
       ]
     },
-    "clade11sub11subsub0-4": {
+    "intmcSN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26327,12 +27163,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub11subsub0-4"
+            "name": "intmcSN 1"
           }
         }
       ]
     },
-    "clade11sub11subsub1": {
+    "5HT-cMN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26344,12 +27180,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub11subsub1"
+            "name": "5HT-cMN 1"
           }
         }
       ]
     },
-    "clade11sub11subsub2-3": {
+    "intmcSN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26361,12 +27197,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub11subsub2-3"
+            "name": "intmcSN 2"
           }
         }
       ]
     },
-    "clade11sub13subsub3": {
+    "N_11-13-3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26378,12 +27214,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub13subsub3"
+            "name": "N_11-13-3"
           }
         }
       ]
     },
-    "clade11sub13subsub4": {
+    "somMN 9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26395,12 +27231,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub13subsub4"
+            "name": "somMN 9"
           }
         }
       ]
     },
-    "clade11sub13subsub5": {
+    "sencIN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26412,12 +27248,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub13subsub5"
+            "name": "sencIN"
           }
         }
       ]
     },
-    "clade11sub13subsub6": {
+    "senIN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26429,12 +27265,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub13subsub6"
+            "name": "senIN 1"
           }
         }
       ]
     },
-    "clade11sub14subsub8": {
+    "N_11-14-8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26446,12 +27282,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub14subsub8"
+            "name": "N_11-14-8"
           }
         }
       ]
     },
-    "clade11sub14subsub9": {
+    "fg-cIN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26463,12 +27299,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub14subsub9"
+            "name": "fg-cIN 1"
           }
         }
       ]
     },
-    "clade11sub15subsub4": {
+    "N_11-15-4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26480,12 +27316,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub15subsub4"
+            "name": "N_11-15-4"
           }
         }
       ]
     },
-    "clade11sub15subsub6": {
+    "N_11-15-6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26497,12 +27333,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub15subsub6"
+            "name": "N_11-15-6"
           }
         }
       ]
     },
-    "clade11sub15subsub8": {
+    "N_11-15-8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26514,12 +27350,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub15subsub8"
+            "name": "N_11-15-8"
           }
         }
       ]
     },
-    "clade11sub15subsub9": {
+    "N_11-15-9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26531,12 +27367,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub15subsub9"
+            "name": "N_11-15-9"
           }
         }
       ]
     },
-    "clade11sub16subsub6": {
+    "pGABAcIN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26548,12 +27384,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub16subsub6"
+            "name": "pGABAcIN 2"
           }
         }
       ]
     },
-    "clade11sub16subsub7": {
+    "brGABAcIN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26565,12 +27401,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub16subsub7"
+            "name": "brGABAcIN"
           }
         }
       ]
     },
-    "clade11sub16subsub8": {
+    "modpIN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26582,12 +27418,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub16subsub8"
+            "name": "modpIN 1"
           }
         }
       ]
     },
-    "clade11sub16subsub9": {
+    "SNSC 15": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26599,12 +27435,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub16subsub9"
+            "name": "SNSC 15"
           }
         }
       ]
     },
-    "clade11sub17subsub6": {
+    "MBm-empcSN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26616,12 +27452,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub17subsub6"
+            "name": "MBm-empcSN"
           }
         }
       ]
     },
-    "clade11sub18subsub2": {
+    "progSNSC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26633,12 +27469,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub18subsub2"
+            "name": "progSNSC"
           }
         }
       ]
     },
-    "clade11sub18subsub6": {
+    "fg-polmspMN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26650,12 +27486,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub18subsub6"
+            "name": "fg-polmspMN 1"
           }
         }
       ]
     },
-    "clade11sub18subsub7": {
+    "N_11-18-7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26667,12 +27503,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub18subsub7"
+            "name": "N_11-18-7"
           }
         }
       ]
     },
-    "clade11sub18subsub8": {
+    "metupSN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26684,12 +27520,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub18subsub8"
+            "name": "metupSN"
           }
         }
       ]
     },
-    "clade11sub18subsub9": {
+    "photmodSNSC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26701,12 +27537,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub18subsub9"
+            "name": "photmodSNSC"
           }
         }
       ]
     },
-    "clade11sub20subsub0-1-2-4-6": {
+    "5HT-cMN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26718,12 +27554,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub20subsub0-1-2-4-6"
+            "name": "5HT-cMN 2"
           }
         }
       ]
     },
-    "clade11sub20subsub3": {
+    "5HT-cMN 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26735,12 +27571,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub20subsub3"
+            "name": "5HT-cMN 3"
           }
         }
       ]
     },
-    "clade11sub20subsub5": {
+    "5HT-IN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26752,12 +27588,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub20subsub5"
+            "name": "5HT-IN"
           }
         }
       ]
     },
-    "clade11sub21": {
+    "intmpSN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26769,12 +27605,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub21"
+            "name": "intmpSN 1"
           }
         }
       ]
     },
-    "clade11sub22subsub4": {
+    "visccSN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26786,12 +27622,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub22subsub4"
+            "name": "visccSN"
           }
         }
       ]
     },
-    "clade11sub22subsub5": {
+    "viscSN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26803,12 +27639,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub22subsub5"
+            "name": "viscSN"
           }
         }
       ]
     },
-    "clade11sub22subsub6": {
+    "N_11-22-6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26820,12 +27656,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub22subsub6"
+            "name": "N_11-22-6"
           }
         }
       ]
     },
-    "clade11sub22subsub7": {
+    "viscmodSN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26837,12 +27673,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub22subsub7"
+            "name": "viscmodSN 2"
           }
         }
       ]
     },
-    "clade11sub23": {
+    "GABAintpIN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26854,12 +27690,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub23"
+            "name": "GABAintpIN"
           }
         }
       ]
     },
-    "clade11sub25subsub2": {
+    "somMN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26871,12 +27707,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub25subsub2"
+            "name": "somMN 2"
           }
         }
       ]
     },
-    "clade11sub25subsub3": {
+    "ctrMN 4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26888,12 +27724,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub25subsub3"
+            "name": "ctrMN 4"
           }
         }
       ]
     },
-    "clade11sub25subsub5": {
+    "5HT-MN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26905,12 +27741,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub25subsub5"
+            "name": "5HT-MN 2"
           }
         }
       ]
     },
-    "clade11sub25subsub6": {
+    "modpN 4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26922,12 +27758,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub25subsub6"
+            "name": "modpN 4"
           }
         }
       ]
     },
-    "clade11sub25subsub7": {
+    "vismodN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26939,12 +27775,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub25subsub7"
+            "name": "vismodN"
           }
         }
       ]
     },
-    "clade11sub25subsub8": {
+    "intpN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26956,12 +27792,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub25subsub8"
+            "name": "intpN"
           }
         }
       ]
     },
-    "clade11sub27subsub1": {
+    "N_11-27-1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26973,12 +27809,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub27subsub1"
+            "name": "N_11-27-1"
           }
         }
       ]
     },
-    "clade11sub27subsub4": {
+    "N_11-27-4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -26990,12 +27826,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub27subsub4"
+            "name": "N_11-27-4"
           }
         }
       ]
     },
-    "clade11sub27subsub5": {
+    "SNSC 14": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27007,12 +27843,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub27subsub5"
+            "name": "SNSC 14"
           }
         }
       ]
     },
-    "clade11sub27subsub6": {
+    "N_11-27-6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27024,12 +27860,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub27subsub6"
+            "name": "N_11-27-6"
           }
         }
       ]
     },
-    "clade11sub27subsub7": {
+    "SNSC 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27041,12 +27877,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub27subsub7"
+            "name": "SNSC 1"
           }
         }
       ]
     },
-    "clade11sub27subsub8": {
+    "DA-cSN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27058,12 +27894,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub27subsub8"
+            "name": "DA-cSN"
           }
         }
       ]
     },
-    "clade11sub28subsub2": {
+    "N_11-28-2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27075,12 +27911,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub28subsub2"
+            "name": "N_11-28-2"
           }
         }
       ]
     },
-    "clade11sub28subsub3": {
+    "fg-cIN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27092,12 +27928,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub28subsub3"
+            "name": "fg-cIN 2"
           }
         }
       ]
     },
-    "clade11sub28subsub4": {
+    "N_11-28-4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27109,12 +27945,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub28subsub4"
+            "name": "N_11-28-4"
           }
         }
       ]
     },
-    "clade11sub28subsub5": {
+    "N_11-28-5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27126,12 +27962,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub28subsub5"
+            "name": "N_11-28-5"
           }
         }
       ]
     },
-    "clade11sub29subsub3": {
+    "N_11-29-3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27143,12 +27979,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub29subsub3"
+            "name": "N_11-29-3"
           }
         }
       ]
     },
-    "clade11sub29subsub5": {
+    "premintN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27160,12 +27996,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub29subsub5"
+            "name": "premintN"
           }
         }
       ]
     },
-    "clade11sub29subsub6": {
+    "N_11-29-6": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27177,12 +28013,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub29subsub6"
+            "name": "N_11-29-6"
           }
         }
       ]
     },
-    "clade11sub30": {
+    "N_11-30": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27194,12 +28030,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub30"
+            "name": "N_11-30"
           }
         }
       ]
     },
-    "clade11sub32subsub0": {
+    "mtrcN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27211,12 +28047,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub32subsub0"
+            "name": "mtrcN 1"
           }
         }
       ]
     },
-    "clade11sub32subsub1": {
+    "N_11-32-1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27228,12 +28064,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub32subsub1"
+            "name": "N_11-32-1"
           }
         }
       ]
     },
-    "clade11sub32subsub3": {
+    "mctrN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27245,12 +28081,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub32subsub3"
+            "name": "mctrN 2"
           }
         }
       ]
     },
-    "clade11sub32subsub4": {
+    "SNSC 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27262,12 +28098,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub32subsub4"
+            "name": "SNSC 2"
           }
         }
       ]
     },
-    "clade11sub32subsub5": {
+    "mtrcN 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27279,12 +28115,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub32subsub5"
+            "name": "mtrcN 3"
           }
         }
       ]
     },
-    "clade11sub33subsub2-3-4": {
+    "somMN 7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27296,12 +28132,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub33subsub2-3-4"
+            "name": "somMN 7"
           }
         }
       ]
     },
-    "clade11sub34": {
+    "intmpSN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27313,12 +28149,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub34"
+            "name": "intmpSN 2"
           }
         }
       ]
     },
-    "clade11sub35": {
+    "N_11-35": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27330,12 +28166,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub35"
+            "name": "N_11-35"
           }
         }
       ]
     },
-    "clade11sub37": {
+    "ldesccMN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27347,12 +28183,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub37"
+            "name": "ldesccMN"
           }
         }
       ]
     },
-    "clade11sub38": {
+    "SNSC 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27364,12 +28200,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub38"
+            "name": "SNSC 3"
           }
         }
       ]
     },
-    "clade11sub41subsub1": {
+    "N_11-41-1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27381,12 +28217,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub41subsub1"
+            "name": "N_11-41-1"
           }
         }
       ]
     },
-    "clade11sub42": {
+    "N_11-42": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27398,12 +28234,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub42"
+            "name": "N_11-42"
           }
         }
       ]
     },
-    "clade11sub44": {
+    "N_11-44": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27415,12 +28251,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub44"
+            "name": "N_11-44"
           }
         }
       ]
     },
-    "clade11sub45subsub0": {
+    "LLE-rPRC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27432,12 +28268,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub45subsub0"
+            "name": "LLE-rPRC"
           }
         }
       ]
     },
-    "clade11sub45subsub1": {
+    "SNSC 7": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27449,12 +28285,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub45subsub1"
+            "name": "SNSC 7"
           }
         }
       ]
     },
-    "clade11sub45subsub2": {
+    "SNSC 8": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27466,12 +28302,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub45subsub2"
+            "name": "SNSC 8"
           }
         }
       ]
     },
-    "clade11sub48": {
+    "mbdclpN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27483,12 +28319,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub48"
+            "name": "mbdclpN"
           }
         }
       ]
     },
-    "clade11sub49": {
+    "PRC 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27500,12 +28336,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub49"
+            "name": "PRC 1"
           }
         }
       ]
     },
-    "clade11sub51": {
+    "pMN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27517,12 +28353,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub51"
+            "name": "pMN"
           }
         }
       ]
     },
-    "clade11sub52": {
+    "dmunpSNSC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27534,12 +28370,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub52"
+            "name": "dmunpSNSC"
           }
         }
       ]
     },
-    "clade11sub54subsub0": {
+    "somMN 5": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27551,12 +28387,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub54subsub0"
+            "name": "somMN 5"
           }
         }
       ]
     },
-    "clade11sub54subsub1": {
+    "viscmodSN 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27568,12 +28404,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub54subsub1"
+            "name": "viscmodSN 3"
           }
         }
       ]
     },
-    "clade11sub55": {
+    "N_11-55": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27585,12 +28421,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub55"
+            "name": "N_11-55"
           }
         }
       ]
     },
-    "clade11sub56": {
+    "N_11-56": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27602,12 +28438,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub56"
+            "name": "N_11-56"
           }
         }
       ]
     },
-    "clade11sub57": {
+    "SNSC 9": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27619,12 +28455,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub57"
+            "name": "SNSC 9"
           }
         }
       ]
     },
-    "clade11sub58": {
+    "N_11-58": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27636,12 +28472,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub58"
+            "name": "N_11-58"
           }
         }
       ]
     },
-    "clade11sub59": {
+    "PRC 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27653,12 +28489,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub59"
+            "name": "PRC 3"
           }
         }
       ]
     },
-    "clade11sub60": {
+    "SNSC 11": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27670,12 +28506,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub60"
+            "name": "SNSC 11"
           }
         }
       ]
     },
-    "clade11sub63": {
+    "nosIN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27687,12 +28523,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub63"
+            "name": "nosIN"
           }
         }
       ]
     },
-    "clade11sub64": {
+    "nuchR": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27704,12 +28540,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub64"
+            "name": "nuchR"
           }
         }
       ]
     },
-    "clade11sub65": {
+    "N_11-65": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27721,12 +28557,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub65"
+            "name": "N_11-65"
           }
         }
       ]
     },
-    "clade11sub66": {
+    "somMN 4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27738,12 +28574,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade11sub66"
+            "name": "somMN 4"
           }
         }
       ]
     },
-    "clade12sub61": {
+    "N_12-61": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27755,12 +28591,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade12sub61"
+            "name": "N_12-61"
           }
         }
       ]
     },
-    "clade12sub62": {
+    "N_12-62": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27772,12 +28608,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade12sub62"
+            "name": "N_12-62"
           }
         }
       ]
     },
-    "clade12sub64": {
+    "chemSN": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27789,12 +28625,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade12sub64"
+            "name": "chemSN"
           }
         }
       ]
     },
-    "clade13sub3": {
+    "GLA_13-3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27806,12 +28642,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub3"
+            "name": "GLA_13-3"
           }
         }
       ]
     },
-    "clade13sub7": {
+    "mucglycGLA": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27823,12 +28659,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub7"
+            "name": "mucglycGLA"
           }
         }
       ]
     },
-    "clade13sub8": {
+    "glysecGLA": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27840,12 +28676,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub8"
+            "name": "glysecGLA"
           }
         }
       ]
     },
-    "clade13sub9": {
+    "secPROG": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27857,12 +28693,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub9"
+            "name": "secPROG"
           }
         }
       ]
     },
-    "clade13sub11": {
+    "essGLA 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27874,12 +28710,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub11"
+            "name": "essGLA 1"
           }
         }
       ]
     },
-    "clade13sub12": {
+    "essGLA 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27891,12 +28727,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub12"
+            "name": "essGLA 2"
           }
         }
       ]
     },
-    "clade13sub16": {
+    "metamoGLA": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27908,12 +28744,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub16"
+            "name": "metamoGLA"
           }
         }
       ]
     },
-    "clade13sub17": {
+    "tueremGLA": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27925,12 +28761,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub17"
+            "name": "tueremGLA"
           }
         }
       ]
     },
-    "clade13sub18": {
+    "glyproGLA": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27942,12 +28778,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub18"
+            "name": "glyproGLA"
           }
         }
       ]
     },
-    "clade13sub19": {
+    "tustscaGLA": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27959,12 +28795,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub19"
+            "name": "tustscaGLA"
           }
         }
       ]
     },
-    "clade13sub20": {
+    "casGLA": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27976,12 +28812,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub20"
+            "name": "casGLA"
           }
         }
       ]
     },
-    "clade13sub21": {
+    "mosalGLA": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -27993,12 +28829,12 @@
               0.0,
               1000.0
             ],
-            "name": "clade13sub21"
+            "name": "mosalGLA"
           }
         }
       ]
     },
-    "nocladesub1": {
+    "mpgzST": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28010,12 +28846,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub1"
+            "name": "mpgzST"
           }
         }
       ]
     },
-    "nocladesub2": {
+    "lowfg-EPI": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28027,12 +28863,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub2"
+            "name": "lowfg-EPI"
           }
         }
       ]
     },
-    "nocladesub3": {
+    "prog": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28044,12 +28880,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub3"
+            "name": "prog"
           }
         }
       ]
     },
-    "nocladesub4": {
+    "progEPI 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28061,12 +28897,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub4"
+            "name": "progEPI 1"
           }
         }
       ]
     },
-    "nocladesub7": {
+    "ae-rPRC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28078,12 +28914,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub7"
+            "name": "ae-rPRC"
           }
         }
       ]
     },
-    "nocladesub8": {
+    "progEPI 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28095,12 +28931,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub8"
+            "name": "progEPI 2"
           }
         }
       ]
     },
-    "nocladesub9": {
+    "meprCOE": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28112,12 +28948,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub9"
+            "name": "meprCOE"
           }
         }
       ]
     },
-    "nocladesub10": {
+    "upfg-EPI": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28129,12 +28965,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub10"
+            "name": "upfg-EPI"
           }
         }
       ]
     },
-    "nocladesub11": {
+    "gnat": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28146,12 +28982,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub11"
+            "name": "gnat"
           }
         }
       ]
     },
-    "nocladesub12": {
+    "fg-EPI 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28163,12 +28999,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub12"
+            "name": "fg-EPI 2"
           }
         }
       ]
     },
-    "nocladesub15": {
+    "mucpfEP": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28180,12 +29016,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub15"
+            "name": "mucpfEP"
           }
         }
       ]
     },
-    "nocladesub16": {
+    "eensN 1": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28197,12 +29033,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub16"
+            "name": "eensN 1"
           }
         }
       ]
     },
-    "nocladesub18": {
+    "PC": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28214,12 +29050,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub18"
+            "name": "PC"
           }
         }
       ]
     },
-    "nocladesub19": {
+    "MBprog-spolym": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28231,12 +29067,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub19"
+            "name": "MBprog-spolym"
           }
         }
       ]
     },
-    "nocladesub20": {
+    "m-EPI": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28248,12 +29084,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub20"
+            "name": "m-EPI"
           }
         }
       ]
     },
-    "nocladesub21": {
+    "eensN 2": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28265,12 +29101,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub21"
+            "name": "eensN 2"
           }
         }
       ]
     },
-    "nocladesub22": {
+    "fgmg-sphENT": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28282,12 +29118,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub22"
+            "name": "fgmg-sphENT"
           }
         }
       ]
     },
-    "nocladesub24": {
+    "chaeb": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28299,12 +29135,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub24"
+            "name": "chaeb"
           }
         }
       ]
     },
-    "nocladesub25": {
+    "chaes": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28316,12 +29152,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub25"
+            "name": "chaes"
           }
         }
       ]
     },
-    "nocladesub26": {
+    "fg-EPI 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28333,12 +29169,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub26"
+            "name": "fg-EPI 3"
           }
         }
       ]
     },
-    "nocladesub29": {
+    "crdNEPH": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28350,12 +29186,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub29"
+            "name": "crdNEPH"
           }
         }
       ]
     },
-    "nocladesub30": {
+    "eensN 3": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28367,12 +29203,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub30"
+            "name": "eensN 3"
           }
         }
       ]
     },
-    "nocladesub32": {
+    "eensN 4": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28384,12 +29220,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub32"
+            "name": "eensN 4"
           }
         }
       ]
     },
-    "nocladesub33": {
+    "fgmg-sphEPI": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28401,12 +29237,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub33"
+            "name": "fgmg-sphEPI"
           }
         }
       ]
     },
-    "nocladesub35": {
+    "glymfEP": {
       "uiSelectionGroup": "scLocator probabilities",
       "sourceDisplays": [
         {
@@ -28418,46 +29254,12 @@
               0.0,
               1000.0
             ],
-            "name": "nocladesub35"
+            "name": "glymfEP"
           }
         }
       ]
     },
-    "Adult eye": {
-      "uiSelectionGroup": "tissue_differentiation_programmes",
-      "sourceDisplays": [
-        {
-          "imageDisplay": {
-            "sources": [
-              "Adult_eye_proba"
-            ],
-            "contrastLimits": [
-              0.0,
-              1000.0
-            ],
-            "name": "Adult eye"
-          }
-        }
-      ]
-    },
-    "Anterior nervous system": {
-      "uiSelectionGroup": "tissue_differentiation_programmes",
-      "sourceDisplays": [
-        {
-          "imageDisplay": {
-            "sources": [
-              "Anterior_nervous_system_proba"
-            ],
-            "contrastLimits": [
-              0.0,
-              1000.0
-            ],
-            "name": "Anterior nervous system"
-          }
-        }
-      ]
-    },
-    "Cardiovascular system": {
+    "Coelomic support": {
       "uiSelectionGroup": "tissue_differentiation_programmes",
       "sourceDisplays": [
         {
@@ -28469,12 +29271,12 @@
               0.0,
               1000.0
             ],
-            "name": "Cardiovascular system"
+            "name": "Coelomic support"
           }
         }
       ]
     },
-    "Central nervous system": {
+    "Neurons": {
       "uiSelectionGroup": "tissue_differentiation_programmes",
       "sourceDisplays": [
         {
@@ -28486,41 +29288,7 @@
               0.0,
               1000.0
             ],
-            "name": "Central nervous system"
-          }
-        }
-      ]
-    },
-    "Developing neurons": {
-      "uiSelectionGroup": "tissue_differentiation_programmes",
-      "sourceDisplays": [
-        {
-          "imageDisplay": {
-            "sources": [
-              "Developing_neurons_proba"
-            ],
-            "contrastLimits": [
-              0.0,
-              1000.0
-            ],
-            "name": "Developing neurons"
-          }
-        }
-      ]
-    },
-    "Enteric nervous system": {
-      "uiSelectionGroup": "tissue_differentiation_programmes",
-      "sourceDisplays": [
-        {
-          "imageDisplay": {
-            "sources": [
-              "Enteric_nervous_system_proba"
-            ],
-            "contrastLimits": [
-              0.0,
-              1000.0
-            ],
-            "name": "Enteric nervous system"
+            "name": "Neurons"
           }
         }
       ]
@@ -28542,7 +29310,7 @@
         }
       ]
     },
-    "Gland cells": {
+    "Glands": {
       "uiSelectionGroup": "tissue_differentiation_programmes",
       "sourceDisplays": [
         {
@@ -28554,7 +29322,7 @@
               0.0,
               1000.0
             ],
-            "name": "Gland cells"
+            "name": "Glands"
           }
         }
       ]
@@ -28576,41 +29344,7 @@
         }
       ]
     },
-    "Heme/chitin": {
-      "uiSelectionGroup": "tissue_differentiation_programmes",
-      "sourceDisplays": [
-        {
-          "imageDisplay": {
-            "sources": [
-              "Heme_chitin_proba"
-            ],
-            "contrastLimits": [
-              0.0,
-              1000.0
-            ],
-            "name": "Heme/chitin"
-          }
-        }
-      ]
-    },
-    "Macrophage": {
-      "uiSelectionGroup": "tissue_differentiation_programmes",
-      "sourceDisplays": [
-        {
-          "imageDisplay": {
-            "sources": [
-              "Macrophage_proba"
-            ],
-            "contrastLimits": [
-              0.0,
-              1000.0
-            ],
-            "name": "Macrophage"
-          }
-        }
-      ]
-    },
-    "Midgut": {
+    "Enteric epithelium": {
       "uiSelectionGroup": "tissue_differentiation_programmes",
       "sourceDisplays": [
         {
@@ -28622,29 +29356,12 @@
               0.0,
               1000.0
             ],
-            "name": "Midgut"
+            "name": "Enteric epithelium"
           }
         }
       ]
     },
-    "Motile cilia": {
-      "uiSelectionGroup": "tissue_differentiation_programmes",
-      "sourceDisplays": [
-        {
-          "imageDisplay": {
-            "sources": [
-              "Motile_cilia_proba"
-            ],
-            "contrastLimits": [
-              0.0,
-              1000.0
-            ],
-            "name": "Motile cilia"
-          }
-        }
-      ]
-    },
-    "Somatic musculature": {
+    "Sarcomeric musculature": {
       "uiSelectionGroup": "tissue_differentiation_programmes",
       "sourceDisplays": [
         {
@@ -28656,24 +29373,7 @@
               0.0,
               1000.0
             ],
-            "name": "Somatic musculature"
-          }
-        }
-      ]
-    },
-    "Stem cells": {
-      "uiSelectionGroup": "tissue_differentiation_programmes",
-      "sourceDisplays": [
-        {
-          "imageDisplay": {
-            "sources": [
-              "Stem_cells_proba"
-            ],
-            "contrastLimits": [
-              0.0,
-              1000.0
-            ],
-            "name": "Stem cells"
+            "name": "Sarcomeric musculature"
           }
         }
       ]
