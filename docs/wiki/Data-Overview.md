@@ -37,4 +37,5 @@ annotations are propagated to `chromatin`, `cilia` and `traces` through the
 `cells_to_nuclei.tsv` chain, so every segmentation can be coloured by cell type
 in its default view.
 
-<!-- TODO(cyril): table count, cell count, nucleus count — reviewers ask. -->
+<!-- TODO(cyril): cell count and table count — reviewers ask. The nucleus count
+     is ~11,000 (from Fig. 1); confirm the exact number and add it here. -->

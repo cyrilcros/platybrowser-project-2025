@@ -1,5 +1,7 @@
 # PlatyBrowser
 
+![PlatyBrowser overview](docs_images/fig1_submission.png)
+
 PlatyBrowser is a resource for exploring a whole-body electron microscopy (EM)
 volume of a 6-day-old *Platynereis dumerilii* larva, combined with a gene
 expression atlas and tissue, cellular and ultra-structure segmentations.
@@ -25,10 +27,10 @@ electron microscopy volume of an annelid worm", bioRxiv 2025,
 
 | I want to… | Page |
 |---|---|
-| Install the viewer | [Install](Install) |
-| Open the project | [Access](Access) |
+| Install the viewer and open the project | [Access](Access) |
 | Learn the interface and the data | [Using PlatyBrowser](Using-PlatyBrowser) |
 | Understand what the data is | [Data overview](Data-Overview) |
+| Find a file, or understand the naming | [Repository layout](Repository-Layout) |
 
 ## What is in this repository
 
@@ -39,7 +41,7 @@ electron microscopy volume of an annelid worm", bioRxiv 2025,
 - `2025_scripts/`, `2026_views_curated/` — generators and handcrafted views.
 
 The image voxels themselves are **not** in git. They are read from public object
-storage (see [Access](Access)).
+storage (see [Access](Access)). Please note that as of the end of 2026 we are transitioning the S3 backend (with the goal of hosting at EBI Bioimaging), and converting the images from N5 to OME-ZARR v3. This has taken time because 
 
 `data/0.0.0` … `data/1.0.1` are the 2019–2021 publication's frozen datasets,
 kept for reference and no longer updated. `platybrowser_6dpf` supersedes them.

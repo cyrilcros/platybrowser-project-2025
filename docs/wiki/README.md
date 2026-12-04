@@ -7,7 +7,7 @@ project, use it, and what the data is.
 
 - **`DRAFT.md`** — write here freely, in any order, unpolished. It is a
   scratchpad: it is never published, and I fold its content into the pages.
-- **Any page** — edit `Home.md`, `Install.md`, … directly. `<!-- TODO(cyril): -->`
+- **Any page** — edit `Home.md`, `Access.md`, … directly. `<!-- TODO(cyril): -->`
   markers show where a fact, a screenshot, or a decision is still missing.
 
 ## Publishing to the GitHub wiki

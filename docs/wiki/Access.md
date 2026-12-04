@@ -1,9 +1,28 @@
 # Access
 
-There are two ways in: open the published project from its GitHub URL, or point
-MoBIE at a local clone.
+PlatyBrowser is viewed with **MoBIE**, a plugin for [Fiji](https://fiji.sc).
+Install the plugin once, then open the published project from its GitHub URL —
+or, when editing, point MoBIE at a local clone.
 
-## Open the published project
+## 1. Install Fiji
+
+Download Fiji for your platform from <https://fiji.sc> and unpack it. Fiji ships
+its own Java, so no separate JDK is needed.
+
+## 2. Add the MoBIE update site
+
+1. Open Fiji → `Help › Update…`
+2. Click `Manage update sites`
+3. Tick **MoBIE**
+4. Click `Apply changes` and restart Fiji
+
+`Plugins › MoBIE › Open MoBIE Project` should then appear in the menu.
+
+<!-- TODO(cyril): confirm the exact Fiji menu wording for the current release,
+     and whether the update site is still "MoBIE" or "MoBIE-Unstable" for the
+     2025 views. Reviewers may be on an older Fiji. -->
+
+## 3. Open the published project
 
 `Plugins › MoBIE › Open MoBIE Project…` and enter the project URL:
 
@@ -44,6 +63,13 @@ git clone https://github.com/cyrilcros/platybrowser-project-2025.git
 Plugins › MoBIE › Open MoBIE Project…  →  the cloned directory
 ```
 
-<!-- TODO(cyril): does local mode fall back to S3 when the `bdv.n5` local XML
-     points at paths that only exist on EMBL machines? Say what actually happens,
-     including the error a user sees if it does not fall back. -->
+## Troubleshooting
+
+<!-- TODO(cyril): the two or three failures you have actually seen — wrong Java,
+     update site conflict, plugin not appearing, local XML not falling back to S3
+     (what error does the user see?). -->
+
+## Reviewing this resource
+
+<!-- TODO(cyril): the reviewing notes, moved here from the old Reviewing page —
+     what is new versus Vergara 2021, how to check a view, known limitations. -->
