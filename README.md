@@ -8,7 +8,7 @@ It is implemented using [MoBIE](https://github.com/mobie/mobie), a platform for 
 
 **If you are new to MoBIE:**
 
-- Please install the [Fiji plugin](https://github.com/mobie/mobie-viewer-fiji?tab=readme-ov-file#install)
+- Please install the [MoBIE Fiji plugin](https://github.com/mobie/mobie-viewer-fiji?tab=readme-ov-file#install)
 - Please enter this Github repo URL (https://github.com/cyrilcros/platybrowser-project-2025) as your MoBIE project
 
 The default Platybrowser MoBIE dataset is https://github.com/mobie/platybrowser-project. What you have here is currently a fork of this repository.
