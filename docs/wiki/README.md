@@ -17,7 +17,7 @@ so these pages cannot be published by pushing `improving_docs_reviewers`. The
 wiki is populated by copying this directory over:
 
 ```bash
-git clone https://github.com/cyrilcros/platybrowser-project-2025.wiki.git /tmp/pb-wiki
+git clone https://github.com/mobie/platybrowser-project.wiki.git /tmp/pb-wiki
 cp docs/wiki/*.md /tmp/pb-wiki/             # DRAFT.md and this README excluded
 cp -r docs/wiki/docs_images /tmp/pb-wiki/
 cd /tmp/pb-wiki && git add -A && git commit -m "Sync wiki from docs/wiki" && git push

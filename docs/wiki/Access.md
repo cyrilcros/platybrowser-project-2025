@@ -11,31 +11,30 @@ its own Java, so no separate JDK is needed.
 
 ## 2. Add the MoBIE update site
 
-1. Open Fiji → `Help › Update…`
-2. Click `Manage update sites`
-3. Tick **MoBIE**
-4. Click `Apply changes` and restart Fiji
+In Fiji: `Help › Update…`, then:
 
-`Plugins › MoBIE › Open MoBIE Project` should then appear in the menu.
+1. Click `Manage Update Sites`
+2. Tick **MoBIE**
+3. Click `Apply and Close`
+4. Restart Fiji
 
-<!-- TODO(cyril): confirm the exact Fiji menu wording for the current release,
-     and whether the update site is still "MoBIE" or "MoBIE-Unstable" for the
-     2025 views. Reviewers may be on an older Fiji. -->
+![Help › Update…, Manage Update Sites, tick MoBIE](docs_images/installing_mobie.png)
+
+`Plugins › MoBIE › Open MoBIE Project…` should then appear in the menu.
+
+<!-- TODO(cyril): minimum MoBIE version the project needs. Reviewers may be on an
+     older Fiji from their institution's mirror. -->
 
 ## 3. Open the published project
 
 `Plugins › MoBIE › Open MoBIE Project…` and enter the project URL:
 
 ```
-https://github.com/cyrilcros/platybrowser-project-2025
+https://github.com/mobie/platybrowser-project
 ```
 
 The default dataset is `platybrowser_6dpf`. MoBIE reads `data/project.json`,
 then the dataset's `dataset.json`, and only then the image voxels.
-
-<!-- TODO(cyril): once we merge into mobie/platybrowser-project, this URL changes
-     to https://github.com/mobie/platybrowser-project and the page must say so —
-     keep the swap in one place. -->
 
 ## Where the voxels come from
 
@@ -56,7 +55,7 @@ EM volume is large.
 Useful when editing views or tables:
 
 ```bash
-git clone https://github.com/cyrilcros/platybrowser-project-2025.git
+git clone https://github.com/mobie/platybrowser-project.git
 ```
 
 ```
@@ -71,5 +70,5 @@ Plugins › MoBIE › Open MoBIE Project…  →  the cloned directory
 
 ## Reviewing this resource
 
-<!-- TODO(cyril): the reviewing notes, moved here from the old Reviewing page —
-     what is new versus Vergara 2021, how to check a view, known limitations. -->
+<!-- TODO(cyril): what is new versus Vergara 2021, how to check a view, known
+     limitations. -->
