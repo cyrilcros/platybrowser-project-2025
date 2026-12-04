@@ -15,14 +15,21 @@ In Fiji: `Help › Update…` → `Manage Update Sites` → tick **MoBIE** →
 
 ## 3. Open the project
 
-`Plugins › MoBIE › Open MoBIE Project…` and enter:
+`Plugins › MoBIE › Open › Open MoBIE Project…` and enter:
 
-```
-https://github.com/mobie/platybrowser-project
-```
+| Field | Value |
+|---|---|
+| Project URI | `https://github.com/cyrilcros/platybrowser-project-2025` |
+| Fetch Data Preferentially From | `Remote` |
+| S3 Access key | *leave empty* |
+| S3 Secret key | *leave empty* |
 
 This is the `main` branch of the project — the version that reflects the
-submitted manuscript.
+submitted manuscript. The Fiji menu entry *Open Platybrowser* still opens the
+2021 volume, so use the URI above.
+
+Before publication we will move the data to OME-Zarr v3, host it at EBI
+BioImaging, and serve it from the main PlatyBrowser path.
 
 The default dataset is `platybrowser_6dpf`. Image data is streamed from EMBL
 object storage (`buckets.embl.de`), so the first view of a source takes a
