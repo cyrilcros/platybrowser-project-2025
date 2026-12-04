@@ -2,113 +2,107 @@
 
 # PlatyBrowser
 
-This repository contains the data and the scripts for data generation for the PlatyBrowser, a resource for exploring a full EM volume of a 6 day old Platynereis larva combined with a gene expression atlas and tissue, cellular and ultra-structure segmentations.
-For details, see [Whole-body integration of gene expression and single-cell morphology](https://www.biorxiv.org/content/10.1101/2020.02.26.961037v1).
-It is implemented using [MoBIE](https://github.com/mobie/mobie), a platform for exploring and sharing multi-modal big image data.
+![PlatyBrowser overview](docs/wiki/docs_images/fig1_submission.png)
 
-**If you are new to MoBIE:**
+This repository contains the data, the scripts for data generation and the
+viewer configuration for the PlatyBrowser, a resource for exploring a whole-body
+electron microscopy volume of a 6-day-old *Platynereis dumerilii* larva
+combined with a gene expression atlas and tissue, cellular and ultra-structure
+segmentations.
+For details, see [Vergara *et al.*, *Cell* (2021)](https://doi.org/10.1016/j.cell.2021.07.017);
+the 2025 cell type atlas is
+[Oel, Cros *et al.* (bioRxiv 2025)](https://www.biorxiv.org/content/10.1101/2025.10.30.685666v1).
+The scripts behind the 2021 data are documented in
+[Repository layout](docs/wiki/Repository-Layout.md).
 
-1. Please install the "stable" distribution of Fiji on your computer: 
-- [Download Fiji stable for MacOs](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-macosx-jdk.zip)
-- [Download Fiji stable for Linux](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-linux64-jdk.zip)
-- [Download Fiji stable for Windows](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-win64-jdk.zip)
+It is accessed with [MoBIE](https://github.com/mobie/mobie), a Fiji plugin
+for exploring and sharing multi-modal big image data.
 
-2. After starting Fiji please install the MoBIE update site ([how to install an update site](https://imagej.net/Following_an_update_site#Introduction)).
-    - [X] `MoBIE`
+Documentation: [using PlatyBrowser](docs/wiki/Using-PlatyBrowser.md) ·
+[data overview](docs/wiki/Data-Overview.md) ·
+[repository layout](docs/wiki/Repository-Layout.md)
 
-3. Restart Fiji
+## Install and open
 
-4. In Fiji go to `Plugins › MoBIE › Open › Open MoBIE Project...` and enter:
-- `Project URI`: https://github.com/cyrilcros/platybrowser-project-2025
-- `Fetch Data Preferentially From`: Remote
-- `( S3 Access key )`: _Leave empty_
-- `( S3 Secret key )`: _Leave empty_
+1. Install the **stable** distribution of Fiji:
+   [macOS](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-macosx-jdk.zip) ·
+   [Linux](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-linux64-jdk.zip) ·
+   [Windows](https://mirrors.pasteur.fr/fiji/downloads/stable/fiji-stable-win64-jdk.zip)
 
-Please note that the Fiji Menu entry *Open Platybrowser* will open an old version that does not contain the new unpublished data.
+2. Add the MoBIE update site
+   ([how to install an update site](https://imagej.net/Following_an_update_site#Introduction)):
+   `Help › Update…` → `Manage Update Sites` → tick `MoBIE` → `Apply and Close`
 
-## Data storage - edited August 6th 2025
+3. Restart Fiji.
 
-Image meta-data and derived data is stored in the folder `data`. In order to deal with changes to this data, we previously followed a versioning scheme (see below). A new version would be a new MoBIE dataset. As of August 2025, we are not versioning the data explicitly but instead relying on Git.
-In this fork:
+4. `Plugins › MoBIE › Open › Open MoBIE Project…` and enter:
 
-* the `1.0.1` segmentation is now associated to the main 6dpf EM dataset, named `platybrowser_6dpf`
-* we progressively remove the other datasets as part of clean up efforts
-* we adopt the [MoBIE project specification](https://mobie.github.io/specs/mobie_spec.html)
-* we keep for now the `local` data specification but it won't work unless you use specific repo with the data. I would need to migrate it.
-* I rename the `images/remote` part to `images/bdv-n5-s3`, update those `sources` and leave the current S3 bucket fully untouched.
+   | Field | Value |
+   |---|---|
+   | Project URI | `https://github.com/cyrilcros/platybrowser-project-2025` |
+   | Fetch Data Preferentially From | `Remote` |
+   | S3 Access key | *leave empty* |
+   | S3 Secret key | *leave empty* |
 
-As in MoBIE, we have the following:
-- `images`: Contains meta-data for all images in bigdata-viewer xml format. The actual image data (stored either as hdf5 or n5) is not under version control and can either be read from the local file system (subfolder `local`, would have to change per #1) or a remote object store (subfolder `bdv-n5-s3`, formerly `remote`). In addition, the `images` folder contains a dictionary mapping image names to viewer and storage settings in `images.json`.
-- `misc`: Contains miscellanous data.
-- `tables`: Contains csv tables with additional data derived from the image data.
+The default dataset is `platybrowser_6dpf`. Nothing needs to be downloaded
+first: the image data streams from public EMBL object storage, so no account or
+credentials are involved.
 
-### File naming
+**Note:** the Fiji menu entry *Open Platybrowser* opens the old published
+version, which does not contain the new data. Use the project URI above.
 
-Image names must be prefixed by the header `MODALITY-STAGE-ID-REGION`, where
-- `MODALITY` is a shorthand for the imaging modality used to obtain the data, e.g. `sbem` for serial blockface electron microscopy.
-- `STAGE` is a shorthand for the develpmental stage, e.g. `6dpf` for six days post fertilisation.
-- `ID` is a number that distinguishes individual animals of a given modality and stage or distinguishes different set-ups for averaging based modalities.
-- `REGION` is a shorthand for the region covered by the data, e.g. `parapod` for the parapodium or `whole` for the whole animal.
+Details and troubleshooting: [Access](docs/wiki/Access.md).
 
-### Table storage
+## Before publication
 
-Derived attributes are stored in csv tables, which must be associated with specific image data.
-The tables associated with a given image name must be stored in the sub-directory `tables/image-name`.
-If this directory exists, it must at least contain the file `default.csv` with spatial attributes of the objects in the image. If tables do not change between versions, they can be stored as relative soft-links to the old version.
+Still to do, and the reason the URI above is the 2025 repository rather than the
+published one:
 
-### Version updates - edited August 6th 2025
+- move the image data to **OME-Zarr v3**
+- host it at **EBI BioImaging**
+- switch to the **main PlatyBrowser path**, so that Fiji's *Open Platybrowser*
+  entry opens this data instead of the 2021 volume
 
-Previously, the previous incarnation of Platybrowser was versioned using version numbers for datasets. You would add a new version folder to git and make a release via `git tag -a X.Y.Z -m "DESCRIPTION"`. 
+## Software
 
-The logic was, quoting Constantin Pape:
-- `Z` is increased if the derived data is updated, e.g. due to corrections in a segmentation or new attributes in a table.
-- `Y` is increased if new derived data is added, e.g. a new segmentation or a new table is added.
-- `X` is increased if a new modality is added, e.g. data from a different imaging source or a different specimen.
+The atlas is built from several pieces of code, each in its own repository:
 
-The problem we have is that it is a bit of a special use case that was developped in parallel with [MoBIE](https://github.com/mobie/mobie), and a lot
-of the scripts that were being used this way are outdated. Because there is already a concept of version control in MoBIE, there is a duplication of efforts
-when trying to also version control datasets.
-
-## Scripts
-
-This repository also contains scripts that were used to generate most of the data for [Whole-body integration of gene expression and single-cell morphology](https://www.biorxiv.org/content/10.1101/2020.02.26.961037v1). `mmpb` contains a small python library that bundles most of this functionality as well as helper functions for the version updates.
-
-### Segmentation
-
-The folder `segmentation` contains the scripts used to generate segmentations for cells, nuclei and other tissue derived from the EM data with automated segmentation approaches.
-
-### Registration
-
-The folder `registration` contains the transformations for different registration versions as well as the scripts
-to generate the transformations for a given version. You can use the script `registration/apply_registration.py` to apply a registration transformation to a new input file.
-
-### Analysis
-
-The folder `analysis` contains several scripts used for further data analyss, most notabbly cluster analysis based gene expression and cellular morphology.
-
-### Installation
-
-We provide conda environments to run the python scripts. In order to install the main environment used to run the segmentation scripts and perform version updates, run
-```bash
-conda env create -f software/mmpb_environment.yaml
-conda activate platybrowser
-python setup.py install
-```
-
-To run the network training or prediction scripts a different environment is necessary, which can be installed via
-```bash
-conda env create -f software/train_environment.yaml
-conda activate platybrowser-train
-python setup.py install
-```
+| Tool | Role | Code |
+|---|---|---|
+| **MoBIE** | the viewer, a Fiji plugin | [mobie/mobie](https://github.com/mobie/mobie) · [Pape *et al.*, *Nature Methods* 20:475–476 (2023)](https://doi.org/10.1038/s41592-023-01776-4) |
+| **Matchmaker** | registers HCR volumes to the EM nuclear segmentation, assigning gene expression to individual EM nuclei | [kreshuklab/platy_registration](https://github.com/kreshuklab/platy_registration) |
+| **scLocator** | maps snRNA-seq cell types onto EM nuclei, by Bayesian matching over the imaged genes | [kreshuklab/scLocator](https://github.com/kreshuklab/scLocator) |
+| snRNA-seq integration | scripts and configuration for the single-nucleus atlas | [Buglakova/platy_scrnaseq_integration](https://github.com/Buglakova/platy_scrnaseq_integration) |
 
 ## Citation
 
-If you use this resource, please cite [Whole-body integration of gene expression and single-cell morphology](https://www.biorxiv.org/content/10.1101/2020.02.26.961037v1).
-If you use the segmentation or registration functionality, please also include the appropriate citations, see [segmentation/README.md](https://github.com/platybrowser/platybrowser-backend/blob/master/segmentation/README.md) 
-or [registration/README.md](https://github.com/platybrowser/platybrowser-backend/blob/master/registration/README.md) for details. For the initial gene expression atlas generated by ProSPr, please cite [Whole-organism cellular gene-expression atlas reveals conserved cell types in the ventral nerve cord of Platynereis dumerilii](https://www.pnas.org/content/114/23/5878.short).
+If you use this resource, please cite the cell type atlas:
 
+> Oel, Cros *et al.* (2025). A whole-body cell type atlas mapped into an
+> electron microscopy volume of an annelid worm.
+> [bioRxiv 10.1101/2025.10.30.685666](https://www.biorxiv.org/content/10.1101/2025.10.30.685666v1)
 
-## Contributing data
+and the original EM atlas:
 
-If you want to contribute data to this resource, please raise an issue about this in this repository or contact us at mmplatyb@gmail.com.
+> Vergara *et al.* (2021). Whole-body integration of gene expression and
+> single-cell morphology. *Cell* 184:4819–4837.
+> [doi:10.1016/j.cell.2021.07.017](https://doi.org/10.1016/j.cell.2021.07.017)
+
+If you use segmentation or registration functionality, please also include the
+appropriate citations, see [segmentation/README.md](segmentation/README.md) and
+[registration/README.md](registration/README.md).
+For the initial ProSPr gene expression atlas, cite
+[Achim *et al.* (2017), *PNAS* 114:5878–5885](https://doi.org/10.1073/pnas.1610602114).
+
+## Contact
+
+| Who | Email | Ask about |
+|---|---|---|
+| [Detlev Arendt](mailto:arendt@embl.de) | arendt@embl.de | *Platynereis*, the biology, and questions about the atlas |
+| [Christian Tischer](mailto:christian.tischer@embl.de) | christian.tischer@embl.de | MoBIE, and software feature requests |
+| [Constantin Pape](mailto:constantin.pape@informatik.uni-goettingen.de) | constantin.pape@informatik.uni-goettingen.de | MoBIE, and software feature requests |
+| [Anna Kreshuk](mailto:anna.kreshuk@embl.de) | anna.kreshuk@embl.de | the segmentation pipelines |
+
+If you want to contribute data to this resource, please raise an issue in this
+repository, write to one of the addresses above, or contact us at
+mmplatyb@gmail.com.
