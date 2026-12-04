@@ -4,11 +4,22 @@ PlatyBrowser is a resource for exploring a whole-body electron microscopy (EM)
 volume of a 6-day-old *Platynereis dumerilii* larva, combined with a gene
 expression atlas and tissue, cellular and ultra-structure segmentations.
 
-It is a [MoBIE](https://github.com/mobie/mobie) project: the images, segmentations
-and tables live in this repository, and the MoBIE Fiji plugin is the viewer.
+It is a [MoBIE](https://github.com/mobie/mobie) project. MoBIE is a Fiji plugin:
+a viewer that combines data — EM raw images, segmentations, registered confocal
+images, data tables — into saved views, and lets the user query the data.
 
-<!-- TODO(cyril): one or two sentences on what a reader should do first.
-     Keep this page short — it is the landing page, not the manual. -->
+The Arendt lab produced a first EM atlas in 2021 (Vergara *et al.*, *Cell*,
+[doi:10.1016/j.cell.2021.07.017](https://doi.org/10.1016/j.cell.2021.07.017)).
+The viewer originally built for this project was spun off as its own thing in a
+*Nature Methods* paper (Pape *et al.*, *Nat Methods* 20:475–476, 2023,
+[doi:10.1038/s41592-023-01776-4](https://doi.org/10.1038/s41592-023-01776-4)).
+
+Here we introduce a large update: nuclei have been assigned a cell type identity
+by a spatial transcriptomics approach. We combined the EM atlas with a single
+nucleus transcriptomics atlas, using cleverly registered HCR as a bridging
+modality.
+
+<!-- TODO(cyril): citation for the 2025 update, once it is public. -->
 
 ## Start here
 
@@ -18,7 +29,6 @@ and tables live in this repository, and the MoBIE Fiji plugin is the viewer.
 | Open the project | [Access](Access) |
 | Learn the interface and the data | [Using PlatyBrowser](Using-PlatyBrowser) |
 | Understand what the data is | [Data overview](Data-Overview) |
-| Check what is new versus Vergara et al. 2021 | [For reviewers](Reviewing) |
 
 ## What is in this repository
 
@@ -31,5 +41,5 @@ and tables live in this repository, and the MoBIE Fiji plugin is the viewer.
 The image voxels themselves are **not** in git. They are read from public object
 storage (see [Access](Access)).
 
-<!-- TODO(cyril): decide whether legacy dataset directories (data/0.0.0 … 1.0.1)
-     get a mention here, a footnote, or nothing at all. -->
+`data/0.0.0` … `data/1.0.1` are the 2019–2021 publication's frozen datasets,
+kept for reference and no longer updated. `platybrowser_6dpf` supersedes them.
