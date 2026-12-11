@@ -52,7 +52,8 @@ The producer of a view is marked by a suffix: `_detlev` or `_sam`. Each curated
 cell type produces two view variants, shown in two separate dropdowns
 (uiSelectionGroups):
 
-- `{name}_detlev` / `{name}_sam` — naked views, group `curated_views`:
+- `{name}_detlev` / `{name}_sam` — naked views, group `zz_curated_views`
+  (`zz_` sorts the menu last, see AGENTS.md):
   segmentation only (cells + nuclei + traces if present), no camera transform,
   non-exclusive. Quick toggle for cell positions.
 - `{name}_illustrated_detlev` — illustrated views, group

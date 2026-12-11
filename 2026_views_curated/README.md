@@ -10,9 +10,9 @@ then sync (see AGENTS.md "Syncing handcrafted views").
 
 | File | dataset.json view | Group |
 |---|---|---|
-| `clade*__*_detlev.json` (26 files) | `clade*__*_detlev` | `curated_views` (naked) |
+| `clade*__*_detlev.json` (26 files) | `clade*__*_detlev` | `zz_curated_views` (naked) |
 | `clade*__*_illustrated_detlev.json` (23 files) | `clade*__*_illustrated_detlev` | `curated_views_probes_on` |
-| `clade*_sam.json` (6 files) | `clade*_sam` | `curated_views` (naked, Sam) |
+| `clade*_sam.json` (6 files) | `clade*_sam` | `zz_curated_views` (naked, Sam) |
 
 Producer suffix: `_detlev` (Detlev Arendt) / `_sam` (Sam).
 

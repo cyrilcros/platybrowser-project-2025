@@ -243,27 +243,23 @@ The dataset has views across 12 UI selection groups:
 }
 ```
 
-**6. `Fig2_prediction_brain_ACh_SSN_bsx_Dlx`** — two segmentation displays on one view, with divergent color maps and selected segments:
+**6. `clade11sub48_sam`** — three segmentation displays on one view (cells, nuclei, traces), preselected segments, no camera, additive:
 ```json
 {
-  "uiSelectionGroups": ["2025-paper-cell-type-predictions"],
+  "uiSelectionGroup": "zz_curated_views",
   "sourceDisplays": [
-    {"imageDisplay": {"sources": ["raw"], "color": "r=255,g=255,b=255,a=255", "blendingMode": "sum", ...}},
     {"segmentationDisplay": {
-      "sources": ["cells"], "lut": "blueWhiteRed", "colorByColumn": "source",
-      "selectedSegmentIds": ["cells;0;4817", "cells;0;5507", ...],  // 57 preselected segments
-      "opacity": 0.5, "name": "cells", "randomColorSeed": 50, ...
+      "sources": ["cells"],
+      "selectedSegmentIds": ["cells;0;2587", "cells;0;2922", ...],  // 47 cells
+      "opacityNotSelected": 0.05, "name": "cells"
     }},
     {"segmentationDisplay": {
-      "sources": ["nuclei"], "lut": "viridisZeroTransparent",
-      "colorByColumn": "clade11sub48", "valueLimits": [10.0, 1.0],
-      "additionalTables": ["master_top_10_ranks.tsv"],
-      "opacity": 0.5, "name": "nuclei", ...
+      "sources": ["nuclei"], "selectedSegmentIds": ["nuclei;0;...", ...], "name": "nuclei"
+    }},
+    {"segmentationDisplay": {
+      "sources": ["sbem-6dpf-1-whole-combined-traces"], "selectedSegmentIds": [...], "name": "traces"
     }}
-  ],
-  "sourceTransforms": [],
-  "viewerTransform": {"normalizedAffine": [...], "timepoint": 0},
-  "isExclusive": true
+  ]
 }
 ```
 
@@ -291,7 +287,7 @@ The dataset has views across 12 UI selection groups:
 **9. `david_cells`** — 3D view with `showImagesIn3d` and `selectedSegmentIds`:
 ```json
 {
-  "uiSelectionGroups": ["curated-cell-types"],
+  "uiSelectionGroup": "status_unclear_curated_views",
   "sourceDisplays": [
     {"imageDisplay": {
       "sources": ["raw"], "color": "r=255,g=255,b=255,a=255",
@@ -308,20 +304,23 @@ The dataset has views across 12 UI selection groups:
 }
 ```
 
-**10. `Fig3: coregulons_raw_middle_view`** — nuclei-based clustering with `glasbey` LUT and `colorByColumn` using a text column:
+**10. `Figure1-scLocator-view`** — exclusive figure panel: EM, every nucleus selected and drawn in one flat selection colour, plus a probability image, with a saved camera:
 ```json
 {
-  "uiSelectionGroups": ["2025-paper-cell-type-predictions"],
+  "uiSelectionGroup": "Figures Haury2027",
   "sourceDisplays": [
-    {"imageDisplay": {"sources": ["raw"], "blendingMode": "sum", ...}},
+    {"imageDisplay": {"sources": ["raw"], "contrastLimits": [0.0, 255.0], "name": "raw"}},
     {"segmentationDisplay": {
-      "sources": ["nuclei"], "lut": "glasbey",
-      "colorByColumn": "most probable cluster",
-      "additionalTables": ["cluster_probability.tsv"],
-      "opacity": 1.0, "name": "nuclei", ...
+      "sources": ["nuclei"], "opacity": 1.0, "selectionColor": "r0-g0-b0-a255",
+      "selectedSegmentIds": ["nuclei;0;1", ...],  // all 11497 nuclei
+      "name": "nuclei"
+    }},
+    {"imageDisplay": {
+      "sources": ["clade11sub48_proba"], "color": "r=255,g=255,b=0,a=255",
+      "contrastLimits": [0.0, 1000.0], "name": "clade11sub48"
     }}
   ],
-  "viewerTransform": {"normalizedAffine": [...], "timepoint": 0},
+  "viewerTransform": {"normalizedAffine": [...]},
   "isExclusive": true
 }
 ```
@@ -585,7 +584,7 @@ These views must be:
 
 Each curated cell type produces two view variants, shown in two separate
 dropdowns (uiSelectionGroups), with a producer suffix `_detlev` or `_sam`:
-- `{name}_detlev` / `{name}_sam` — naked views in group `curated_views`:
+- `{name}_detlev` / `{name}_sam` — naked views in group `zz_curated_views`:
   segmentation only (`cells` + `nuclei` + traces where available), no camera,
   for quickly toggling cell positions
 - `{name}_illustrated_detlev` — illustrated views in group
@@ -593,6 +592,10 @@ dropdowns (uiSelectionGroups), with a producer suffix `_detlev` or `_sam`:
   the markers used to annotate the cell type
 
 Unresolved/questionable views live in the `status_unclear_curated_views` group.
+
+The `zz_` prefix on `zz_curated_views` is deliberate: the viewer sorts the
+menus alphabetically (case-insensitive, `UserInterfaceHelper#addViewsToViewSelectionPanel`),
+so `zz_` is the only way to push a group to the bottom of the list.
 
 The `subclade` in the view name comes from the cell type master list (`cell_types_masterlist.tsv`). Views that match the master list are in `2026_views_curated/`. Views with unresolved matches (double assignments, missing CSV entries) are in `2025_scripts/detlev_handcrafted_views_questionable/`.
 

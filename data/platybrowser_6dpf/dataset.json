@@ -6880,7 +6880,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade10sub3subsub5-9__brain_or_ls_pyg_Glu_mechSN_POUVI_Lhx3_detlev": {
       "sourceDisplays": [
@@ -7188,7 +7188,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade10sub3subsub5-9__ls2-3_Glu_SN_Pou4_lbx_detlev": {
       "sourceDisplays": [
@@ -7292,10 +7292,10 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade10sub3subsub5-9_sam": {
-      "uiSelectionGroup": "curated_views",
+      "uiSelectionGroup": "zz_curated_views",
       "sourceDisplays": [
         {
           "segmentationDisplay": {
@@ -7777,7 +7777,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade10sub7subsub4__brain_DA_IN_Emx_Six12_detlev": {
       "sourceDisplays": [
@@ -7879,7 +7879,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade10sub9__brain_Glu_mechSN_FEZF_PouIV_Vsx_Nkx2-1_detlev": {
       "sourceDisplays": [
@@ -8027,7 +8027,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub13subsub5__ls_pyg_Glu_cIN_Evx_detlev": {
       "sourceDisplays": [
@@ -8215,10 +8215,10 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub16subsub7_detlev": {
-      "uiSelectionGroup": "curated_views",
+      "uiSelectionGroup": "zz_curated_views",
       "sourceDisplays": [
         {
           "segmentationDisplay": {
@@ -8672,7 +8672,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub20subsub3__ls2-3_5HT_MN_detlev": {
       "sourceDisplays": [
@@ -8842,7 +8842,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub21__brain_Glu_IN_TAL_lhx3_detlev": {
       "sourceDisplays": [
@@ -9064,7 +9064,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub22subsub4__brain_ls_pyg_ACh_SN_Phox2_HAND_detlev": {
       "sourceDisplays": [
@@ -9305,7 +9305,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub27subsub8__brain_NA_IN_Phox2_Isl_Coe_detlev": {
       "sourceDisplays": [
@@ -9364,7 +9364,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub28subsub3__fg_GABA_SN_Dbx_Ptf1a_detlev": {
       "sourceDisplays": [
@@ -9477,7 +9477,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub29subsub5__ls_ACh_MN_Mnx_Lhx3_Pitx_detlev": {
       "sourceDisplays": [
@@ -9613,7 +9613,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub34__brain_ls_IN_TAL_GATA_Pax258_detlev": {
       "sourceDisplays": [
@@ -9758,7 +9758,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub3subsub9__brain_SSN_bsx_COE_detlev": {
       "sourceDisplays": [
@@ -9847,7 +9847,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub45subsub0__brain_Glu_LLE-PRC2_FEZF_AP2_detlev": {
       "sourceDisplays": [
@@ -9875,7 +9875,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub48__brain_ACh_SSN_bsx_Dlx_detlev": {
       "sourceDisplays": [
@@ -9986,10 +9986,10 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub48_sam": {
-      "uiSelectionGroup": "curated_views",
+      "uiSelectionGroup": "zz_curated_views",
       "sourceDisplays": [
         {
           "segmentationDisplay": {
@@ -10165,7 +10165,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub51__brain_ACh_MN_mnx_phox2_Lhx15_detlev": {
       "sourceDisplays": [
@@ -10227,7 +10227,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub5subsub10__ls_GABA_cSN_Dbx_Ptf1a_detlev": {
       "sourceDisplays": [
@@ -10407,7 +10407,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub60__brain_SSN_six4_PDF_G0-R_detlev": {
       "sourceDisplays": [
@@ -10477,7 +10477,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub6subsub11__ls_HIS_VSN_foxQ2_phox2_detlev": {
       "sourceDisplays": [
@@ -10625,7 +10625,7 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub6subsub6__pyg_Glu_SN_POU4_BarH1_Isl_detlev": {
       "sourceDisplays": [
@@ -10822,10 +10822,10 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "clade11sub6subsub8_sam": {
-      "uiSelectionGroup": "curated_views",
+      "uiSelectionGroup": "zz_curated_views",
       "sourceDisplays": [
         {
           "segmentationDisplay": {
@@ -11033,10 +11033,10 @@
           }
         }
       ],
-      "uiSelectionGroup": "curated_views"
+      "uiSelectionGroup": "zz_curated_views"
     },
     "nocladesub22_sam": {
-      "uiSelectionGroup": "curated_views",
+      "uiSelectionGroup": "zz_curated_views",
       "sourceDisplays": [
         {
           "segmentationDisplay": {
@@ -11172,7 +11172,7 @@
       ]
     },
     "nocladesub7_sam": {
-      "uiSelectionGroup": "curated_views",
+      "uiSelectionGroup": "zz_curated_views",
       "sourceDisplays": [
         {
           "segmentationDisplay": {
@@ -11248,7 +11248,7 @@
       ]
     },
     "plum_unknown_clade_sam": {
-      "uiSelectionGroup": "curated_views",
+      "uiSelectionGroup": "zz_curated_views",
       "sourceDisplays": [
         {
           "segmentationDisplay": {
