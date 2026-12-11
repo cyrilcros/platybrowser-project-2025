@@ -125,9 +125,9 @@ menus in case-insensitive alphabetical order of group name (hard-coded in
 menu in the order they appear in `dataset.json` — so this table is in UI order.
 
 There is no menu-order field in the MoBIE schema, so **the group name is the
-order**: each menu carries a zero-padded numeric prefix (`01 ` … `17 `), plus
-`zz_curated_views` last. Two digits are required — plain `10` would sort before
-`2`. Renumber the following groups when inserting one in the middle.
+order**: each menu carries a zero-padded numeric prefix (`01 ` … `18 `). Two
+digits are required — plain `10` would sort before `2`. Renumber the following
+groups when inserting one in the middle.
 
 | Group | Views | Purpose |
 |-------|------:|---------|
@@ -148,7 +148,7 @@ order**: each menu carries a zero-padded numeric prefix (`01 ` … `17 `), plus
 | `15 status_unclear_curated_views` | 10 | Curated views with unresolved cell-type assignment |
 | `16 traces` | 6 | Neuron trace views |
 | `17 additional_traces` | 12 | Extra neuron traces (big-chain, Hb9 MNs, p0/V0, commissural, …) |
-| `zz_curated_views` | 32 | Curated cell-type toggles (naked); `zz_` forces the menu last |
+| `18 curated_views` | 32 | Curated cell-type toggles (naked) |
 
 Every view belongs to a group; there are no ungrouped views.
 
@@ -262,7 +262,7 @@ Every view belongs to a group; there are no ungrouped views.
 **6. `clade11sub48_sam`** — three segmentation displays on one view (cells, nuclei, traces), preselected segments, no camera, additive:
 ```json
 {
-  "uiSelectionGroup": "zz_curated_views",
+  "uiSelectionGroup": "18 curated_views",
   "sourceDisplays": [
     {"segmentationDisplay": {
       "sources": ["cells"],
@@ -600,7 +600,7 @@ These views must be:
 
 Each curated cell type produces two view variants, shown in two separate
 dropdowns (uiSelectionGroups), with a producer suffix `_detlev` or `_sam`:
-- `{name}_detlev` / `{name}_sam` — naked views in group `zz_curated_views`:
+- `{name}_detlev` / `{name}_sam` — naked views in group `18 curated_views`:
   segmentation only (`cells` + `nuclei` + traces where available), no camera,
   for quickly toggling cell positions
 - `{name}_illustrated_detlev` — illustrated views in group
@@ -608,10 +608,6 @@ dropdowns (uiSelectionGroups), with a producer suffix `_detlev` or `_sam`:
   the markers used to annotate the cell type
 
 Unresolved/questionable views live in the `15 status_unclear_curated_views` group.
-
-The `zz_` prefix on `zz_curated_views` is deliberate: the viewer sorts the
-menus alphabetically (case-insensitive, `UserInterfaceHelper#addViewsToViewSelectionPanel`),
-so `zz_` is the only way to push a group to the bottom of the list.
 
 The `subclade` in the view name comes from the cell type master list (`cell_types_masterlist.tsv`). Views that match the master list are in `2026_views_curated/`. Views with unresolved matches (double assignments, missing CSV entries) are in `2025_scripts/detlev_handcrafted_views_questionable/`.
 
