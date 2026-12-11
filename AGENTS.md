@@ -119,22 +119,33 @@ Two S3 prefixes are in use:
 
 ## Views in `platybrowser_6dpf`
 
-The dataset has views across 12 UI selection groups:
+The dataset has views across 18 UI selection groups. The viewer lists the
+menus in case-insensitive alphabetical order of group name (hard-coded in
+`UserInterfaceHelper#addViewsToViewSelectionPanel`), and the views inside a
+menu in the order they appear in `dataset.json` — so this table is in UI order:
 
-| Group | Purpose |
-|-------|---------|
-| `prospr` | Individual gene expression views (additive) |
-| `Figures Vergara2021` | Figure panels from the original 2021 paper |
-| (no group) | Ungrouped views |
-| `HCR_combined` | Combined HCR-spotiflow stainings |
-| `stainings-2025-paper` | 2025 paper: individual stainings |
-| `sbem` | EM image overlaid views |
-| `prospr-mask` | Gene expression with mask overlays |
-| `sbem-segmentation` | Segmentation-only views (no EM) |
-| `traces` | Neuron trace views |
-| `anatomical-views` | Canonical orientations (coronal, registration) |
-| `Figures Pape2023` | Figure from Pape 2023 paper |
-| `prospr-segmentation` | Segmentation in ProSPr space |
+| Group | Views | Purpose |
+|-------|------:|---------|
+| `additional_traces` | 12 | Extra neuron traces (big-chain, Hb9 MNs, p0/V0, commissural, …) |
+| `anatomical-views` | 2 | Canonical orientations — `registration` (first), `coronal` |
+| `coregulon_probabilities` | 15 | Coregulon / co-expression programmes by anatomical system |
+| `curated_views_probes_on` | 23 | Curated cell types with their marker `imageDisplay`s |
+| `Figures Haury2027` | 1 | Figure panels of the 2026 paper (`Figure1-scLocator-view`) |
+| `Figures Pape2023` | 1 | Figure from Pape 2023 paper |
+| `Figures Vergara2021` | 54 | Figure panels from the original 2021 paper |
+| `HCR_combined` | 27 | Combined HCR-spotiflow stainings |
+| `nuclei_probabilities` | 274 | Per-cell-type probability images (`<type>_proba`) |
+| `prospr` | 206 | Individual gene expression views (additive) |
+| `prospr-mask` | 9 | Gene expression with mask overlays |
+| `prospr-segmentation` | 1 | Segmentation in ProSPr space (`virtual-cells`) |
+| `sbem` | 15 | EM image overlaid views |
+| `sbem-segmentation` | 7 | Segmentation-only views (no EM) |
+| `stainings-2025-paper` | 18 | 2025 paper: individual HCR-spotiflow stainings |
+| `status_unclear_curated_views` | 10 | Curated views with unresolved cell-type assignment |
+| `traces` | 6 | Neuron trace views |
+| `zz_curated_views` | 32 | Curated cell-type toggles (naked); `zz_` forces the menu last |
+
+Every view belongs to a group; there are no ungrouped views.
 
 ### View patterns
 
