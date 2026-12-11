@@ -135,20 +135,20 @@ groups when inserting one in the middle.
 | `02 Figures Haury2027` | 1 | Figure panels of the 2026 paper (`Figure1-scLocator-view`) |
 | `03 Figures Pape2023` | 1 | Figure from Pape 2023 paper |
 | `04 Figures Vergara2021` | 54 | Figure panels from the original 2021 paper |
-| `05 nuclei_probabilities` | 274 | Per-cell-type probability images (`<type>_proba`) |
-| `06 coregulon_probabilities` | 15 | Coregulon / co-expression programmes by anatomical system |
-| `07 curated_views_probes_on` | 23 | Curated cell types with their marker `imageDisplay`s |
-| `08 prospr` | 206 | Individual gene expression views (additive) |
-| `09 prospr-mask` | 9 | Gene expression with mask overlays |
-| `10 prospr-segmentation` | 1 | Segmentation in ProSPr space (`virtual-cells`) |
-| `11 HCR_combined` | 27 | Combined HCR-spotiflow stainings |
-| `12 sbem` | 15 | EM image overlaid views |
-| `13 sbem-segmentation` | 7 | Segmentation-only views (no EM) |
-| `14 stainings-2025-paper` | 18 | 2025 paper: individual HCR-spotiflow stainings |
-| `15 status_unclear_curated_views` | 10 | Curated views with unresolved cell-type assignment |
-| `16 traces` | 6 | Neuron trace views |
-| `17 additional_traces` | 12 | Extra neuron traces (big-chain, Hb9 MNs, p0/V0, commissural, …) |
-| `18 curated_views` | 32 | Curated cell-type toggles (naked) |
+| `05 cell_type_probabilities` | 274 | One view per cluster, labelled `<clade> <fixed cell type name> <acronym>` from the v3 master list (e.g. `clade10sub10 N_10-10 ll-tmecR`); sources stay `<clade>_proba` |
+| `06 curated_views` | 32 | Curated cell-type toggles (naked) |
+| `07 coregulon_probabilities` | 15 | Coregulon / co-expression programmes by anatomical system |
+| `08 curated_views_probes_on` | 23 | Curated cell types with their marker `imageDisplay`s |
+| `09 prospr` | 206 | Individual gene expression views (additive) |
+| `10 prospr-mask` | 9 | Gene expression with mask overlays |
+| `11 prospr-segmentation` | 1 | Segmentation in ProSPr space (`virtual-cells`) |
+| `12 HCR_combined` | 27 | Combined HCR-spotiflow stainings |
+| `13 sbem` | 15 | EM image overlaid views |
+| `14 sbem-segmentation` | 7 | Segmentation-only views (no EM) |
+| `15 stainings-2025-paper` | 18 | 2025 paper: individual HCR-spotiflow stainings |
+| `16 status_unclear_curated_views` | 10 | Curated views with unresolved cell-type assignment |
+| `17 traces` | 6 | Neuron trace views |
+| `18 additional_traces` | 12 | Extra neuron traces (big-chain, Hb9 MNs, p0/V0, commissural, …) |
 
 Every view belongs to a group; there are no ungrouped views.
 
@@ -168,7 +168,7 @@ Every view belongs to a group; there are no ungrouped views.
 **Image display views** (gene expression, additive):
 ```json
 {
-  "uiSelectionGroup": "08 prospr",
+  "uiSelectionGroup": "09 prospr",
   "sourceDisplays": [{
     "imageDisplay": {
       "sources": ["ache"],
@@ -201,7 +201,7 @@ Every view belongs to a group; there are no ungrouped views.
 **2. `ache`** — additive gene expression, using random glasbey color:
 ```json
 {
-  "uiSelectionGroup": "08 prospr",
+  "uiSelectionGroup": "09 prospr",
   "sourceDisplays": [{"imageDisplay": {
     "sources": ["ache"], "color": "randomFromGlasbey",
     "contrastLimits": [0.0, 1000.0], "opacity": 1.0, "name": "ache", "visible": true
@@ -213,7 +213,7 @@ Every view belongs to a group; there are no ungrouped views.
 **3. `cells`** — segmentation-only additive view (no raw EM behind it):
 ```json
 {
-  "uiSelectionGroup": "13 sbem-segmentation",
+  "uiSelectionGroup": "14 sbem-segmentation",
   "sourceDisplays": [{"segmentationDisplay": {
     "sources": ["cells"], "lut": "glasbey", "opacity": 0.5,
     "showTable": true, "visible": true, "name": "cells",
@@ -262,7 +262,7 @@ Every view belongs to a group; there are no ungrouped views.
 **6. `clade11sub48_sam`** — three segmentation displays on one view (cells, nuclei, traces), preselected segments, no camera, additive:
 ```json
 {
-  "uiSelectionGroup": "18 curated_views",
+  "uiSelectionGroup": "06 curated_views",
   "sourceDisplays": [
     {"segmentationDisplay": {
       "sources": ["cells"],
@@ -291,7 +291,7 @@ Every view belongs to a group; there are no ungrouped views.
 **8. `allglands`** — mask overlay view with explicit color:
 ```json
 {
-  "uiSelectionGroup": "09 prospr-mask",
+  "uiSelectionGroup": "10 prospr-mask",
   "sourceDisplays": [{"imageDisplay": {
     "sources": ["allglands"], "color": "magenta",
     "contrastLimits": [0.0, 1000.0], "opacity": 1.0, "name": "allglands", "visible": true
@@ -303,7 +303,7 @@ Every view belongs to a group; there are no ungrouped views.
 **9. `david_cells`** — 3D view with `showImagesIn3d` and `selectedSegmentIds`:
 ```json
 {
-  "uiSelectionGroup": "15 status_unclear_curated_views",
+  "uiSelectionGroup": "16 status_unclear_curated_views",
   "sourceDisplays": [
     {"imageDisplay": {
       "sources": ["raw"], "color": "r=255,g=255,b=255,a=255",
@@ -438,7 +438,7 @@ enforces both on `main`.
 
 ```json
 {
-  "uiSelectionGroup": "08 prospr",
+  "uiSelectionGroup": "09 prospr",
   "sourceDisplays": [{
     "imageDisplay": {
       "sources": ["ache"],
@@ -600,14 +600,14 @@ These views must be:
 
 Each curated cell type produces two view variants, shown in two separate
 dropdowns (uiSelectionGroups), with a producer suffix `_detlev` or `_sam`:
-- `{name}_detlev` / `{name}_sam` — naked views in group `18 curated_views`:
+- `{name}_detlev` / `{name}_sam` — naked views in group `06 curated_views`:
   segmentation only (`cells` + `nuclei` + traces where available), no camera,
   for quickly toggling cell positions
 - `{name}_illustrated_detlev` — illustrated views in group
-  `07 curated_views_probes_on`: marker `imageDisplay`s (no `raw`) for exploring
+  `08 curated_views_probes_on`: marker `imageDisplay`s (no `raw`) for exploring
   the markers used to annotate the cell type
 
-Unresolved/questionable views live in the `15 status_unclear_curated_views` group.
+Unresolved/questionable views live in the `16 status_unclear_curated_views` group.
 
 The `subclade` in the view name comes from the cell type master list (`cell_types_masterlist.tsv`). Views that match the master list are in `2026_views_curated/`. Views with unresolved matches (double assignments, missing CSV entries) are in `2025_scripts/detlev_handcrafted_views_questionable/`.
 
