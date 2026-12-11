@@ -7,7 +7,7 @@
 Reads the score columns from a cluster probability table (or takes an explicit
 --subtypes list) and adds one image source ({name}_proba, bdv.n5 + bdv.n5.s3)
 and one additive view per score column, under a configurable uiSelectionGroup
-(--group, default nuclei_probabilities).
+(--group, default "05 nuclei_probabilities").
 
 Views are named WITHOUT the _proba suffix (view key and display name = {name},
 source = {name}_proba) and the group's views are kept naturally sorted so the
@@ -16,7 +16,7 @@ Dry-run by default; use --write to apply.
 
 Usage:
     ./add_proba_sources_and_views.py --dataset-json <dataset.json> --table <tsv> \
-        [--group coregulon_probabilities] [--s3-prefix images/bdv-n5-s3/coregulon_proba] \
+        [--group "06 coregulon_probabilities"] [--s3-prefix images/bdv-n5-s3/coregulon_proba] \
         [--subtypes a,b,c] [--write]
 """
 
@@ -28,7 +28,7 @@ from pathlib import Path
 
 from generate_nuclei_proba_images import read_subtype_columns, safe_name
 
-DEFAULT_UI_GROUP = "nuclei_probabilities"
+DEFAULT_UI_GROUP = "05 nuclei_probabilities"
 DEFAULT_S3_PREFIX = "images/bdv-n5-s3/celltype_proba"
 
 

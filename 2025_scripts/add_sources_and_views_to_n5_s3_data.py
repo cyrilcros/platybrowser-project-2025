@@ -131,7 +131,7 @@ if __name__ == '__main__':
     parser.add_argument("json_file", help="Path to the dataset.json file.")
     parser.add_argument("image_folder", help="Path to the folder containing XML files (e.g., 'vergara_2021').")
     parser.add_argument("csv_file", help="Path to the CSV file mapping XML filenames to short names.")
-    parser.add_argument("ui_group", help="Name for the new uiSelectionGroup (e.g., 'stainings-2025-paper').")
+    parser.add_argument("ui_group", help="Name for the new uiSelectionGroup, including its sort prefix (e.g., '14 stainings-2025-paper').")
 
     args = parser.parse_args()
 
