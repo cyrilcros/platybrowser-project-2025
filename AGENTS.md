@@ -119,29 +119,45 @@ Two S3 prefixes are in use:
 
 ## Views in `platybrowser_6dpf`
 
-The dataset has views across 12 UI selection groups:
+The dataset has views across 18 UI selection groups. The viewer lists the
+menus in case-insensitive alphabetical order of group name (hard-coded in
+`UserInterfaceHelper#addViewsToViewSelectionPanel`), and the views inside a
+menu in the order they appear in `dataset.json` — so this table is in UI order.
 
-| Group | Purpose |
-|-------|---------|
-| `prospr` | Individual gene expression views (additive) |
-| `Figures Vergara2021` | Figure panels from the original 2021 paper |
-| (no group) | Ungrouped views |
-| `HCR_combined` | Combined HCR-spotiflow stainings |
-| `stainings-2025-paper` | 2025 paper: individual stainings |
-| `sbem` | EM image overlaid views |
-| `prospr-mask` | Gene expression with mask overlays |
-| `sbem-segmentation` | Segmentation-only views (no EM) |
-| `traces` | Neuron trace views |
-| `anatomical-views` | Canonical orientations (coronal, registration) |
-| `Figures Pape2023` | Figure from Pape 2023 paper |
-| `prospr-segmentation` | Segmentation in ProSPr space |
+There is no menu-order field in the MoBIE schema, so **the group name is the
+order**: each menu carries a zero-padded numeric prefix (`01 ` … `18 `). Two
+digits are required — plain `10` would sort before `2`. Renumber the following
+groups when inserting one in the middle.
+
+| Group | Views | Purpose |
+|-------|------:|---------|
+| `01 anatomical-views` | 2 | Canonical orientations — `registration` (first), `coronal` |
+| `02 Figures Haury2027` | 1 | Figure panels of the 2026 paper (`Figure1-scLocator-view`) |
+| `03 Figures Pape2023` | 1 | Figure from Pape 2023 paper |
+| `04 Figures Vergara2021` | 54 | Figure panels from the original 2021 paper |
+| `05 cell_type_probabilities` | 274 | One view per cluster, labelled `<clade> <fixed cell type name> <acronym>` from the v3 master list (e.g. `clade10sub10 N_10-10 ll-tmecR`); sources stay `<clade>_proba` |
+| `06 curated_views` | 32 | Curated cell-type toggles (naked) |
+| `07 coregulon_probabilities` | 15 | Coregulon / co-expression programmes by anatomical system |
+| `08 curated_views_probes_on` | 23 | Curated cell types with their marker `imageDisplay`s |
+| `09 prospr` | 206 | Individual gene expression views (additive) |
+| `10 prospr-mask` | 9 | Gene expression with mask overlays |
+| `11 prospr-segmentation` | 1 | Segmentation in ProSPr space (`virtual-cells`) |
+| `12 HCR_combined` | 27 | Combined HCR-spotiflow stainings |
+| `13 sbem` | 15 | EM image overlaid views |
+| `14 sbem-segmentation` | 7 | Segmentation-only views (no EM) |
+| `15 stainings-2025-paper` | 18 | 2025 paper: individual HCR-spotiflow stainings |
+| `16 status_unclear_curated_views` | 10 | Curated views with unresolved cell-type assignment |
+| `17 traces` | 6 | Neuron trace views |
+| `18 additional_traces` | 12 | Extra neuron traces (big-chain, Hb9 MNs, p0/V0, commissural, …) |
+
+Every view belongs to a group; there are no ungrouped views.
 
 ### View patterns
 
 **Simple navigation view** (no displays, just camera position):
 ```json
 {
-  "uiSelectionGroup": "Figures Vergara2021",
+  "uiSelectionGroup": "04 Figures Vergara2021",
   "viewerTransform": {
     "normalizedAffine": [0.018, -0.039, 0.0, 3.35, 0.039, 0.018, 0.0, -7.74, 0.0, 0.0, 0.043, -2.32]
   },
@@ -152,7 +168,7 @@ The dataset has views across 12 UI selection groups:
 **Image display views** (gene expression, additive):
 ```json
 {
-  "uiSelectionGroup": "prospr",
+  "uiSelectionGroup": "09 prospr",
   "sourceDisplays": [{
     "imageDisplay": {
       "sources": ["ache"],
@@ -173,7 +189,7 @@ The dataset has views across 12 UI selection groups:
 **1. `default`** — simplest exclusive view, sets the initial state:
 ```json
 {
-  "uiSelectionGroup": "Figures Vergara2021",
+  "uiSelectionGroup": "04 Figures Vergara2021",
   "sourceDisplays": [{"imageDisplay": {
     "sources": ["raw"], "color": "white", "contrastLimits": [0.0, 255.0],
     "opacity": 1.0, "name": "raw", "visible": true, "showImagesIn3d": false
@@ -185,7 +201,7 @@ The dataset has views across 12 UI selection groups:
 **2. `ache`** — additive gene expression, using random glasbey color:
 ```json
 {
-  "uiSelectionGroup": "prospr",
+  "uiSelectionGroup": "09 prospr",
   "sourceDisplays": [{"imageDisplay": {
     "sources": ["ache"], "color": "randomFromGlasbey",
     "contrastLimits": [0.0, 1000.0], "opacity": 1.0, "name": "ache", "visible": true
@@ -197,7 +213,7 @@ The dataset has views across 12 UI selection groups:
 **3. `cells`** — segmentation-only additive view (no raw EM behind it):
 ```json
 {
-  "uiSelectionGroup": "sbem-segmentation",
+  "uiSelectionGroup": "14 sbem-segmentation",
   "sourceDisplays": [{"segmentationDisplay": {
     "sources": ["cells"], "lut": "glasbey", "opacity": 0.5,
     "showTable": true, "visible": true, "name": "cells",
@@ -210,7 +226,7 @@ The dataset has views across 12 UI selection groups:
 **4. `Figure 7C: Virtual cell assignment: gene expression level`** — numerical LUT with value limits and additional tables:
 ```json
 {
-  "uiSelectionGroup": "Figures Vergara2021",
+  "uiSelectionGroup": "04 Figures Vergara2021",
   "sourceDisplays": [
     {"imageDisplay": {"sources": ["raw"], "color": "white", "contrastLimits": [0.0, 255.0], "opacity": 1.0, "name": "raw", "visible": true}},
     {"segmentationDisplay": {
@@ -228,7 +244,7 @@ The dataset has views across 12 UI selection groups:
 **5. `Figure 3B: Morphology clustering full body`** — ARGB column color scheme (per-row colors from table):
 ```json
 {
-  "uiSelectionGroup": "Figures Vergara2021",
+  "uiSelectionGroup": "04 Figures Vergara2021",
   "sourceDisplays": [
     {"imageDisplay": {"sources": ["raw"], "color": "r=255,g=255,b=255,a=255", "contrastLimits": [0.0, 255.0], "opacity": 1.0, "name": "raw", "visible": true}},
     {"segmentationDisplay": {
@@ -243,34 +259,30 @@ The dataset has views across 12 UI selection groups:
 }
 ```
 
-**6. `Fig2_prediction_brain_ACh_SSN_bsx_Dlx`** — two segmentation displays on one view, with divergent color maps and selected segments:
+**6. `clade11sub48_sam`** — three segmentation displays on one view (cells, nuclei, traces), preselected segments, no camera, additive:
 ```json
 {
-  "uiSelectionGroups": ["2025-paper-cell-type-predictions"],
+  "uiSelectionGroup": "06 curated_views",
   "sourceDisplays": [
-    {"imageDisplay": {"sources": ["raw"], "color": "r=255,g=255,b=255,a=255", "blendingMode": "sum", ...}},
     {"segmentationDisplay": {
-      "sources": ["cells"], "lut": "blueWhiteRed", "colorByColumn": "source",
-      "selectedSegmentIds": ["cells;0;4817", "cells;0;5507", ...],  // 57 preselected segments
-      "opacity": 0.5, "name": "cells", "randomColorSeed": 50, ...
+      "sources": ["cells"],
+      "selectedSegmentIds": ["cells;0;2587", "cells;0;2922", ...],  // 47 cells
+      "opacityNotSelected": 0.05, "name": "cells"
     }},
     {"segmentationDisplay": {
-      "sources": ["nuclei"], "lut": "viridisZeroTransparent",
-      "colorByColumn": "clade11sub48", "valueLimits": [10.0, 1.0],
-      "additionalTables": ["master_top_10_ranks.tsv"],
-      "opacity": 0.5, "name": "nuclei", ...
+      "sources": ["nuclei"], "selectedSegmentIds": ["nuclei;0;...", ...], "name": "nuclei"
+    }},
+    {"segmentationDisplay": {
+      "sources": ["sbem-6dpf-1-whole-combined-traces"], "selectedSegmentIds": [...], "name": "traces"
     }}
-  ],
-  "sourceTransforms": [],
-  "viewerTransform": {"normalizedAffine": [...], "timepoint": 0},
-  "isExclusive": true
+  ]
 }
 ```
 
 **7. `coronal`** — anatomical orientation (transverse and coronal planes), uses `normalVector` instead of `normalizedAffine`:
 ```json
 {
-  "uiSelectionGroup": "anatomical-views",
+  "uiSelectionGroup": "01 anatomical-views",
   "viewerTransform": {"normalVector": [0.7, 0.56, 0.43]},
   "isExclusive": false
 }
@@ -279,7 +291,7 @@ The dataset has views across 12 UI selection groups:
 **8. `allglands`** — mask overlay view with explicit color:
 ```json
 {
-  "uiSelectionGroup": "prospr-mask",
+  "uiSelectionGroup": "10 prospr-mask",
   "sourceDisplays": [{"imageDisplay": {
     "sources": ["allglands"], "color": "magenta",
     "contrastLimits": [0.0, 1000.0], "opacity": 1.0, "name": "allglands", "visible": true
@@ -291,7 +303,7 @@ The dataset has views across 12 UI selection groups:
 **9. `david_cells`** — 3D view with `showImagesIn3d` and `selectedSegmentIds`:
 ```json
 {
-  "uiSelectionGroups": ["curated-cell-types"],
+  "uiSelectionGroup": "16 status_unclear_curated_views",
   "sourceDisplays": [
     {"imageDisplay": {
       "sources": ["raw"], "color": "r=255,g=255,b=255,a=255",
@@ -308,20 +320,23 @@ The dataset has views across 12 UI selection groups:
 }
 ```
 
-**10. `Fig3: coregulons_raw_middle_view`** — nuclei-based clustering with `glasbey` LUT and `colorByColumn` using a text column:
+**10. `Figure1-scLocator-view`** — exclusive figure panel: EM, every nucleus selected and drawn in one flat selection colour, plus a probability image, with a saved camera:
 ```json
 {
-  "uiSelectionGroups": ["2025-paper-cell-type-predictions"],
+  "uiSelectionGroup": "02 Figures Haury2027",
   "sourceDisplays": [
-    {"imageDisplay": {"sources": ["raw"], "blendingMode": "sum", ...}},
+    {"imageDisplay": {"sources": ["raw"], "contrastLimits": [0.0, 255.0], "name": "raw"}},
     {"segmentationDisplay": {
-      "sources": ["nuclei"], "lut": "glasbey",
-      "colorByColumn": "most probable cluster",
-      "additionalTables": ["cluster_probability.tsv"],
-      "opacity": 1.0, "name": "nuclei", ...
+      "sources": ["nuclei"], "opacity": 1.0, "selectionColor": "r0-g0-b0-a255",
+      "selectedSegmentIds": ["nuclei;0;1", ...],  // all 11497 nuclei
+      "name": "nuclei"
+    }},
+    {"imageDisplay": {
+      "sources": ["clade11sub48_proba"], "color": "r=255,g=255,b=0,a=255",
+      "contrastLimits": [0.0, 1000.0], "name": "clade11sub48"
     }}
   ],
-  "viewerTransform": {"normalizedAffine": [...], "timepoint": 0},
+  "viewerTransform": {"normalizedAffine": [...]},
   "isExclusive": true
 }
 ```
@@ -423,7 +438,7 @@ enforces both on `main`.
 
 ```json
 {
-  "uiSelectionGroup": "prospr",
+  "uiSelectionGroup": "09 prospr",
   "sourceDisplays": [{
     "imageDisplay": {
       "sources": ["ache"],
@@ -585,14 +600,14 @@ These views must be:
 
 Each curated cell type produces two view variants, shown in two separate
 dropdowns (uiSelectionGroups), with a producer suffix `_detlev` or `_sam`:
-- `{name}_detlev` / `{name}_sam` — naked views in group `curated_views`:
+- `{name}_detlev` / `{name}_sam` — naked views in group `06 curated_views`:
   segmentation only (`cells` + `nuclei` + traces where available), no camera,
   for quickly toggling cell positions
 - `{name}_illustrated_detlev` — illustrated views in group
-  `curated_views_probes_on`: marker `imageDisplay`s (no `raw`) for exploring
+  `08 curated_views_probes_on`: marker `imageDisplay`s (no `raw`) for exploring
   the markers used to annotate the cell type
 
-Unresolved/questionable views live in the `status_unclear_curated_views` group.
+Unresolved/questionable views live in the `16 status_unclear_curated_views` group.
 
 The `subclade` in the view name comes from the cell type master list (`cell_types_masterlist.tsv`). Views that match the master list are in `2026_views_curated/`. Views with unresolved matches (double assignments, missing CSV entries) are in `2025_scripts/detlev_handcrafted_views_questionable/`.
 

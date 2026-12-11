@@ -33,8 +33,8 @@ class TestDefinitions(unittest.TestCase):
                          "images/bdv-n5-s3/celltype_proba/clade1sub1_proba.xml")
 
     def test_view_definition_is_concise(self):
-        view = view_definition("clade1sub1", "nuclei_probabilities")
-        self.assertEqual(view["uiSelectionGroup"], "nuclei_probabilities")
+        view = view_definition("clade1sub1", "05 cell_type_probabilities")
+        self.assertEqual(view["uiSelectionGroup"], "05 cell_type_probabilities")
         self.assertNotIn("isExclusive", view)
         self.assertNotIn("viewerTransform", view)
         disp = view["sourceDisplays"][0]["imageDisplay"]

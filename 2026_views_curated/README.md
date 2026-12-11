@@ -10,9 +10,9 @@ then sync (see AGENTS.md "Syncing handcrafted views").
 
 | File | dataset.json view | Group |
 |---|---|---|
-| `clade*__*_detlev.json` (26 files) | `clade*__*_detlev` | `curated_views` (naked) |
-| `clade*__*_illustrated_detlev.json` (23 files) | `clade*__*_illustrated_detlev` | `curated_views_probes_on` |
-| `clade*_sam.json` (6 files) | `clade*_sam` | `curated_views` (naked, Sam) |
+| `clade*__*_detlev.json` (26 files) | `clade*__*_detlev` | `06 curated_views` (naked) |
+| `clade*__*_illustrated_detlev.json` (23 files) | `clade*__*_illustrated_detlev` | `08 curated_views_probes_on` |
+| `clade*_sam.json` (6 files) | `clade*_sam` | `06 curated_views` (naked, Sam) |
 
 Producer suffix: `_detlev` (Detlev Arendt) / `_sam` (Sam).
 
@@ -20,7 +20,7 @@ Producer suffix: `_detlev` (Detlev Arendt) / `_sam` (Sam).
 
 These exist as source JSONs in
 `2025_scripts/detlev_handcrafted_views_questionable/` and are exposed in
-`dataset.json` under the `status_unclear_curated_views` group. They have no
+`dataset.json` under the `16 status_unclear_curated_views` group. They have no
 clear cell-type assignment yet.
 
 | View (dataset.json) | Source file | Cells | Markers | What it could be | Problem |

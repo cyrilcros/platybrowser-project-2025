@@ -63,7 +63,7 @@ Registration accuracy was tested on genes expressed in morphologically distinct 
 
 The **scLocator** algorithm probabilistically matches scRNAseq-defined cell types to segmented EM cells using registered marker gene expression. For every EM cell, a partial gene expression vector is defined from marker genes. For every scRNAseq cell type, both a complete expression profile and a marker-gene-only vector are defined. These are probabilistically matched without enforcing assumptions about the similarity of the gene expression spaces between scRNAseq and spatial marker signals.
 
-Each mapped cell type is then curated manually, taking into account bilateral symmetry and known staining artefacts. Automatically located and curated cell types are visualized in the new PlatyBrowser (as seen in the `2025-paper-cell-type-predictions` UI selection group).
+Each mapped cell type is then curated manually, taking into account bilateral symmetry and known staining artefacts. Automatically located and curated cell types are visualized in the new PlatyBrowser (as seen in the `05 cell_type_probabilities` UI selection group).
 
 ### Cellular differentiation programmes
 
@@ -98,4 +98,4 @@ Both tables share these conventions:
   - `most probable cluster` — the maximum a posteriori (MAP) assignment, i.e. the programme or cell type with the highest probability for that nucleus
 - **Key**: `label_id` matching the nuclei `default.tsv`
 
-In the PlatyBrowser viewer, these tables power views in the `2025-paper-cell-type-predictions` group — for example, `colorByColumn: "most probable cluster"` with `lut: "glasbey"` displays the MAP assignment, while `colorByColumn: "clade11sub48"` with `lut: "viridisZeroTransparent"` shows the probability of a specific subtype across all nuclei.
+In the PlatyBrowser viewer, these tables power the `05 cell_type_probabilities` group, which loads one precomputed probability image per cell type (source `<type>_proba`, e.g. view `clade11sub48 N_11-48 mbdclpN` → source `clade11sub48_proba` with `contrastLimits: [0.0, 1000.0]`). View names are `<cluster> <fixed cell type name> <acronym>` from the master list, e.g. `clade10sub10 N_10-10 ll-tmecR` (the acronym is omitted where the master list has none); the MAP assignment column `most probable cluster` is available for colouring in the viewer's colour-by-column controls.

@@ -175,7 +175,7 @@ Notes:
   MoBIE fetches source XMLs from raw.githubusercontent.com without URL-encoding,
   so a space in a relative path fails with HTTP 400.
 - `add_proba_sources_and_views.py` accepts `--group` and `--s3-prefix` for any
-  probability dropdown (defaults: `nuclei_probabilities` / `celltype_proba`).
+  probability dropdown (defaults: `05 cell_type_probabilities` / `celltype_proba`).
 
 ### Notes
 

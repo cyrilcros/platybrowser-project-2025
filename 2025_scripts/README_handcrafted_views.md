@@ -38,7 +38,7 @@ questionable views and masterlist entries without views).
 | Directory | Count | Content |
 |-----------|-------|---------|
 | `2026_views_curated/` | 55 | Canonical curated views (Detlev `_detlev`/`_illustrated_detlev` + Sam `_sam`), synced to `dataset.json` |
-| `detlev_handcrafted_views_questionable/` | 8 | Unmatched or problematic views (group `status_unclear_curated_views`) |
+| `detlev_handcrafted_views_questionable/` | 8 | Unmatched or problematic views (group `16 status_unclear_curated_views`) |
 
 ## Naming convention
 
@@ -52,15 +52,16 @@ The producer of a view is marked by a suffix: `_detlev` or `_sam`. Each curated
 cell type produces two view variants, shown in two separate dropdowns
 (uiSelectionGroups):
 
-- `{name}_detlev` / `{name}_sam` — naked views, group `curated_views`:
+- `{name}_detlev` / `{name}_sam` — naked views, group `06 curated_views`
+  (numeric prefixes set the menu order, see AGENTS.md):
   segmentation only (cells + nuclei + traces if present), no camera transform,
   non-exclusive. Quick toggle for cell positions.
 - `{name}_illustrated_detlev` — illustrated views, group
-  `curated_views_probes_on`: gene marker imageDisplays (no raw EM) +
+  `08 curated_views_probes_on`: gene marker imageDisplays (no raw EM) +
   segmentation, non-exclusive. For exploring the markers used to annotate the
   cell type. Only created when the view has non-raw markers.
 
-Unresolved/questionable views live in the `status_unclear_curated_views` group.
+Unresolved/questionable views live in the `16 status_unclear_curated_views` group.
 
 ## Syncing
 
